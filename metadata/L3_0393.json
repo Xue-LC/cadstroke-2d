@@ -1,0 +1,48 @@
+{
+  "id": "L3_0393",
+  "legacy_id": "S061",
+  "image": "dataset/L3_完整构件/洞口/L3_0393.png",
+  "sidecar": "dataset/L3_完整构件/洞口/L3_0393.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "洞口",
+  "subtype": "管井半涂黑方框",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "洞口井道标记/S061_管井半涂黑方框.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72d03_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0283",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.391732,
+  "transform_info": null,
+  "sha256": "35d0dbc4de5b425bbe864f6e0886a4b3cd36382b90b5e8ba4cc8a0beafca1e1c",
+  "quality_metrics": {
+    "bbox_ink_density": 0.5117,
+    "vis_512_px": 102801,
+    "vis_256_px": 26310,
+    "vis_128_px": 6771,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

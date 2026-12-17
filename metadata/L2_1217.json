@@ -1,0 +1,48 @@
+{
+  "id": "L2_1217",
+  "legacy_id": "DI037",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1217.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1217.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Orifice",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_023",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0721",
+  "original_aspect": 0.8348,
+  "foreground_bbox": [
+    138,
+    64,
+    886,
+    960
+  ],
+  "foreground_area_ratio": 0.024687,
+  "transform_info": null,
+  "sha256": "8a06b747cda0571684b1a4090ccc6f277c5dd6d6a28b6edce41712b4cd729853",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0386,
+    "vis_512_px": 7286,
+    "vis_256_px": 2121,
+    "vis_128_px": 710,
+    "min_gray_128": 22,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_1084",
+  "legacy_id": "Q152",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1084.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1084.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": "暖通设备",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Ventilation/Zipf-libs/15dampfbe.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_011",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0659",
+  "original_aspect": 1.7466,
+  "foreground_bbox": [
+    64,
+    255,
+    960,
+    768
+  ],
+  "foreground_area_ratio": 0.013765,
+  "transform_info": null,
+  "sha256": "c7cb5d600cdc021fdbd225ea972a07cc6b5b32578ba4aa1aa4d45cb4c97a7ae2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0314,
+    "vis_512_px": 4872,
+    "vis_256_px": 1776,
+    "vis_128_px": 833,
+    "min_gray_128": 112,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

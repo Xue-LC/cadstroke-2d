@@ -1,0 +1,47 @@
+{
+  "id": "L1_0124",
+  "legacy_id": "B022",
+  "image": "dataset/L1_基础笔画/平行线组/L1_0124.png",
+  "sidecar": "dataset/L1_基础笔画/平行线组/L1_0124.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "平行线组",
+  "subtype": "四等距平行线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "基础线条/B022_四等距平行线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "平行线"
+  ],
+  "template_id": "l1_v5_b022",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0006",
+  "original_aspect": 3.3063,
+  "foreground_bbox": [
+    64,
+    376,
+    960,
+    647
+  ],
+  "foreground_area_ratio": 0.013659,
+  "transform_info": null,
+  "sha256": "7ad2944f2d7e00ec052bf50f68f03d2a3267b7aedcfaa3d0fe1feffc82697bfa",
+  "quality_metrics": {
+    "bbox_ink_density": 0.059,
+    "vis_512_px": 4478,
+    "vis_256_px": 1792,
+    "vis_128_px": 560,
+    "min_gray_128": 155,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

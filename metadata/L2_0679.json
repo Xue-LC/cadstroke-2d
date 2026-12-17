@@ -1,0 +1,47 @@
+{
+  "id": "L2_0679",
+  "legacy_id": "LE1054",
+  "image": "dataset/L2_工程符号/电力工程符号/L2_0679.png",
+  "sidecar": "dataset/L2_工程符号/电力工程符号/L2_0679.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电力工程符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "power_station/ed77.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_98b34_111",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL1567",
+  "original_aspect": 2.4889,
+  "foreground_bbox": [
+    64,
+    332,
+    960,
+    692
+  ],
+  "foreground_area_ratio": 0.013197,
+  "transform_info": null,
+  "sha256": "36f8f253abc7965296a1d948e8d86c5470d33f45ba4beb3408b0d540ce64b7da",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0429,
+    "vis_512_px": 3802,
+    "vis_256_px": 1672,
+    "vis_128_px": 734,
+    "min_gray_128": 97,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

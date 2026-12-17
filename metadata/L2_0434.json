@@ -1,0 +1,47 @@
+{
+  "id": "L2_0434",
+  "legacy_id": "LE0548",
+  "image": "dataset/L2_工程符号/光电元件符号/L2_0434.png",
+  "sidecar": "dataset/L2_工程符号/光电元件符号/L2_0434.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "光电元件符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/opto/ve2.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_766e3_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1171",
+  "original_aspect": 1.4452,
+  "foreground_bbox": [
+    64,
+    202,
+    960,
+    822
+  ],
+  "foreground_area_ratio": 0.03929,
+  "transform_info": null,
+  "sha256": "fe5e8b601c0caa0d8fbdbe0e4e523021220ce684958c93aae5058bcadaaf4a22",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0742,
+    "vis_512_px": 11261,
+    "vis_256_px": 3627,
+    "vis_128_px": 1225,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

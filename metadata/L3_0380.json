@@ -1,0 +1,48 @@
+{
+  "id": "L3_0380",
+  "legacy_id": "S054",
+  "image": "dataset/L3_完整构件/柱/L3_0380.png",
+  "sidecar": "dataset/L3_完整构件/柱/L3_0380.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "柱",
+  "subtype": "工字钢截面",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "结构柱截面/S054_工字钢截面.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_885a8_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0182",
+  "original_aspect": 0.8002,
+  "foreground_bbox": [
+    153,
+    64,
+    870,
+    960
+  ],
+  "foreground_area_ratio": 0.019025,
+  "transform_info": null,
+  "sha256": "b3a2281817ed8333428d518b43f660376bb7ae341a0de3d0741d2df0a17d2efa",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0311,
+    "vis_512_px": 5722,
+    "vis_256_px": 2177,
+    "vis_128_px": 947,
+    "min_gray_128": 115,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

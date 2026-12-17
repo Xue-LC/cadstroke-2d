@@ -1,0 +1,48 @@
+{
+  "id": "L2_0015",
+  "legacy_id": "S022",
+  "image": "dataset/L2_工程符号/定位轴线符号/L2_0015.png",
+  "sidecar": "dataset/L2_工程符号/定位轴线符号/L2_0015.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "定位轴线符号",
+  "subtype": "折引定位轴线圈",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "定位轴线符号/S022_折引定位轴线圈.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_595dd_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0678",
+  "original_aspect": 0.3092,
+  "foreground_bbox": [
+    373,
+    64,
+    650,
+    960
+  ],
+  "foreground_area_ratio": 0.006092,
+  "transform_info": null,
+  "sha256": "a9f44afed2e966aa56bd9144ca8b483086060a18d3910a495279f00adf7f8aec",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0257,
+    "vis_512_px": 1866,
+    "vis_256_px": 715,
+    "vis_128_px": 323,
+    "min_gray_128": 92,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

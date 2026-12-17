@@ -1,0 +1,47 @@
+{
+  "id": "L2_0881",
+  "legacy_id": "LE0112",
+  "image": "dataset/L2_工程符号/电源符号/L2_0881.png",
+  "sidecar": "dataset/L2_工程符号/电源符号/L2_0881.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电源符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/battery/sb2.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b7715_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0920",
+  "original_aspect": 0.8616,
+  "foreground_bbox": [
+    126,
+    64,
+    898,
+    960
+  ],
+  "foreground_area_ratio": 0.020595,
+  "transform_info": null,
+  "sha256": "f3296e91481e3e04a5a1ace014eb195b2d8b0f7b2a9f3146302f96d6ba3c48ba",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0312,
+    "vis_512_px": 5777,
+    "vis_256_px": 1820,
+    "vis_128_px": 581,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

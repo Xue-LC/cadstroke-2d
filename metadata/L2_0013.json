@@ -1,0 +1,48 @@
+{
+  "id": "L2_0013",
+  "legacy_id": "S019",
+  "image": "dataset/L2_工程符号/定位轴线符号/L2_0013.png",
+  "sidecar": "dataset/L2_工程符号/定位轴线符号/L2_0013.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "定位轴线符号",
+  "subtype": "下端定位轴线圈",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "定位轴线符号/S019_下端定位轴线圈.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_595dd_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0676",
+  "original_aspect": 0.3248,
+  "foreground_bbox": [
+    366,
+    64,
+    657,
+    960
+  ],
+  "foreground_area_ratio": 0.005542,
+  "transform_info": null,
+  "sha256": "8520ac6408093199863fc98ca57e5bba265cb193c5da1e2a45435028075fe7bc",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0223,
+    "vis_512_px": 1924,
+    "vis_256_px": 664,
+    "vis_128_px": 304,
+    "min_gray_128": 123,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

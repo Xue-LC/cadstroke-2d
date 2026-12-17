@@ -1,0 +1,47 @@
+{
+  "id": "L3_0040",
+  "legacy_id": "AP025",
+  "image": "dataset/L3_完整构件/厨房水槽/L3_0040.png",
+  "sidecar": "dataset/L3_完整构件/厨房水槽/L3_0040.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "厨房水槽",
+  "subtype": "转角单槽水槽",
+  "source": "ArcadaPlanner",
+  "source_member": "kitchen-sink-corner.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_ca815_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0304",
+  "original_aspect": 1.9064,
+  "foreground_bbox": [
+    64,
+    277,
+    960,
+    747
+  ],
+  "foreground_area_ratio": 0.060156,
+  "transform_info": null,
+  "sha256": "93554c5de85f6d424de6e24783218b226fbeef079e020bee88600a1dd6f77b71",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1498,
+    "vis_512_px": 18259,
+    "vis_256_px": 5362,
+    "vis_128_px": 1981,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 7,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_1030",
+  "legacy_id": "LE0096",
+  "image": "dataset/L2_工程符号/音频器件符号/L2_1030.png",
+  "sidecar": "dataset/L2_工程符号/音频器件符号/L2_1030.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "音频器件符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/audio-iso/Tape-head.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_f11f4_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0909",
+  "original_aspect": 2.9767,
+  "foreground_bbox": [
+    64,
+    361,
+    960,
+    662
+  ],
+  "foreground_area_ratio": 0.014228,
+  "transform_info": null,
+  "sha256": "934ed6d11457b00ee524d9643664aaf97fa39e0733dbf92ed3f21beac1d9e1b0",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0553,
+    "vis_512_px": 4767,
+    "vis_256_px": 1650,
+    "vis_128_px": 606,
+    "min_gray_128": 71,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

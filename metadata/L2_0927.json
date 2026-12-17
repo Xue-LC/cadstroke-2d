@@ -1,0 +1,47 @@
+{
+  "id": "L2_0927",
+  "legacy_id": "LE0667",
+  "image": "dataset/L2_工程符号/电源符号/L2_0927.png",
+  "sidecar": "dataset/L2_工程符号/电源符号/L2_0927.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电源符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/source-iso/Battery-Solar-1V5.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b7715_050",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1263",
+  "original_aspect": 0.8895,
+  "foreground_bbox": [
+    113,
+    64,
+    910,
+    960
+  ],
+  "foreground_area_ratio": 0.017819,
+  "transform_info": null,
+  "sha256": "429cc1887ebf7646fbfa6c982d7f9d75823bbb9366dc9fb19595a2cb6c7160c5",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0262,
+    "vis_512_px": 5612,
+    "vis_256_px": 2148,
+    "vis_128_px": 859,
+    "min_gray_128": 89,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

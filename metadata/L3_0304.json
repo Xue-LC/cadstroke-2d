@@ -1,0 +1,47 @@
+{
+  "id": "L3_0304",
+  "legacy_id": "DI215",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0304.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0304.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/driers.xml#Rotary Drum Drier, Tumbling Drier",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_017",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0467",
+  "original_aspect": 0.7165,
+  "foreground_bbox": [
+    191,
+    64,
+    833,
+    960
+  ],
+  "foreground_area_ratio": 0.026884,
+  "transform_info": null,
+  "sha256": "d9b512a174746229c9949666b9fa5a09311f12b5fe64ab68cccd68dac0b4577f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.049,
+    "vis_512_px": 8065,
+    "vis_256_px": 2513,
+    "vis_128_px": 958,
+    "min_gray_128": 41,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

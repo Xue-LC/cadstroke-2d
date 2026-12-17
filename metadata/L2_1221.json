@@ -1,0 +1,48 @@
+{
+  "id": "L2_1221",
+  "legacy_id": "DI041",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1221.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1221.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Pneumatic Operated Butterfly Valve",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_027",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0723",
+  "original_aspect": 0.7511,
+  "foreground_bbox": [
+    175,
+    64,
+    848,
+    960
+  ],
+  "foreground_area_ratio": 0.031315,
+  "transform_info": null,
+  "sha256": "fda4266d012478bb0e3007095875e950f7a85bca782396c6e3c72868f1c5f395",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0545,
+    "vis_512_px": 9186,
+    "vis_256_px": 2652,
+    "vis_128_px": 1086,
+    "min_gray_128": 34,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

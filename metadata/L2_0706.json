@@ -1,0 +1,47 @@
+{
+  "id": "L2_0706",
+  "legacy_id": "LE0275",
+  "image": "dataset/L2_工程符号/电器设备符号/L2_0706.png",
+  "sidecar": "dataset/L2_工程符号/电器设备符号/L2_0706.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电器设备符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/electric_appliances/elk11.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_06179_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1019",
+  "original_aspect": 1.0217,
+  "foreground_bbox": [
+    64,
+    73,
+    960,
+    950
+  ],
+  "foreground_area_ratio": 0.009756,
+  "transform_info": null,
+  "sha256": "eb0e17fa7d04af026475652acd022f70d85d2bd1c00f959fe1e717ead6ea4091",
+  "quality_metrics": {
+    "bbox_ink_density": 0.013,
+    "vis_512_px": 3209,
+    "vis_256_px": 1144,
+    "vis_128_px": 480,
+    "min_gray_128": 95,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

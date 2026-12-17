@@ -1,0 +1,47 @@
+{
+  "id": "L3_0306",
+  "legacy_id": "DI217",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0306.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0306.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/driers.xml#Turbo Drier, Disc Drier, Moving Shelf Drier",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_019",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0468",
+  "original_aspect": 0.7165,
+  "foreground_bbox": [
+    191,
+    64,
+    833,
+    960
+  ],
+  "foreground_area_ratio": 0.030584,
+  "transform_info": null,
+  "sha256": "46a4e46662a9d89321d44f51a2f3906dfb7c921cd90c42383307e5d26d2cb1a3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0558,
+    "vis_512_px": 8957,
+    "vis_256_px": 2711,
+    "vis_128_px": 1106,
+    "min_gray_128": 40,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

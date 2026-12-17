@@ -1,0 +1,47 @@
+{
+  "id": "L3_0120",
+  "legacy_id": "L010",
+  "image": "dataset/L3_完整构件/座椅/L3_0120.png",
+  "sidecar": "dataset/L3_完整构件/座椅/L3_0120.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "座椅",
+  "subtype": "扶手椅",
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/architect/Chair-lounger-E.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_354ac_015",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0499",
+  "original_aspect": 1.3721,
+  "foreground_bbox": [
+    64,
+    185,
+    960,
+    838
+  ],
+  "foreground_area_ratio": 0.016701,
+  "transform_info": null,
+  "sha256": "4b981ca4a3829334c17c6a6defc81aa5a0bf4d1db49bf3e200f844290ba1ac27",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0299,
+    "vis_512_px": 5481,
+    "vis_256_px": 1987,
+    "vis_128_px": 741,
+    "min_gray_128": 95,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

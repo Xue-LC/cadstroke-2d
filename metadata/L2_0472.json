@@ -1,0 +1,47 @@
+{
+  "id": "L2_0472",
+  "legacy_id": "LE0077",
+  "image": "dataset/L2_工程符号/天线符号/L2_0472.png",
+  "sidecar": "dataset/L2_工程符号/天线符号/L2_0472.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "天线符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/antenna/ant19.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_826fe_015",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0894",
+  "original_aspect": 1.7884,
+  "foreground_bbox": [
+    64,
+    261,
+    960,
+    762
+  ],
+  "foreground_area_ratio": 0.019226,
+  "transform_info": null,
+  "sha256": "286ef013107e3a30654cdab9fc746386d01375e52a3757dbe4f0505064e10352",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0449,
+    "vis_512_px": 6049,
+    "vis_256_px": 1607,
+    "vis_128_px": 601,
+    "min_gray_128": 23,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

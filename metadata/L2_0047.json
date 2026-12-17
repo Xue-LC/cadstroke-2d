@@ -1,0 +1,47 @@
+{
+  "id": "L2_0047",
+  "legacy_id": "S009",
+  "image": "dataset/L2_工程符号/索引详图符号/L2_0047.png",
+  "sidecar": "dataset/L2_工程符号/索引详图符号/L2_0047.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "索引详图符号",
+  "subtype": "双圈详图符号",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "索引详图符号/S009_双圈详图符号.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_22279_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0028",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.027398,
+  "transform_info": null,
+  "sha256": "f87ef4c11f05be363e0fa8b85e24969abd213ae4fc195e3af5c7ce604b7e8616",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0358,
+    "vis_512_px": 8529,
+    "vis_256_px": 2930,
+    "vis_128_px": 1193,
+    "min_gray_128": 76,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

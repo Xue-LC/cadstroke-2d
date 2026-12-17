@@ -1,0 +1,48 @@
+{
+  "id": "L3_0058",
+  "legacy_id": "Q033",
+  "image": "dataset/L3_完整构件/洗手盆/L3_0058.png",
+  "sidecar": "dataset/L3_完整构件/洗手盆/L3_0058.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "洗手盆",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Bathroom/sink.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95501_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0235",
+  "original_aspect": 1.3314,
+  "foreground_bbox": [
+    64,
+    175,
+    960,
+    848
+  ],
+  "foreground_area_ratio": 0.02997,
+  "transform_info": null,
+  "sha256": "8e1a8371045301e750dccdb8ab514c3e2a0e14daeb58dc80450aa5b9b9357eb4",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0521,
+    "vis_512_px": 9633,
+    "vis_256_px": 3402,
+    "vis_128_px": 1462,
+    "min_gray_128": 45,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

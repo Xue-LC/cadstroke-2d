@@ -1,0 +1,48 @@
+{
+  "id": "L2_0118",
+  "legacy_id": "E264",
+  "image": "dataset/L2_工程符号/灯具符号/L2_0118.png",
+  "sidecar": "dataset/L2_工程符号/灯具符号/L2_0118.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "灯具符号",
+  "subtype": "条形灯具",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/shoumei/12f43.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_11cf6_018",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0601",
+  "original_aspect": 5.8947,
+  "foreground_bbox": [
+    64,
+    436,
+    960,
+    588
+  ],
+  "foreground_area_ratio": 0.009928,
+  "transform_info": null,
+  "sha256": "49c6ccb449b72e5d823ba3e2f21fbc2abbd4591ee83713db83b7b249c22a4496",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0764,
+    "vis_512_px": 3608,
+    "vis_256_px": 1238,
+    "vis_128_px": 364,
+    "min_gray_128": 92,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

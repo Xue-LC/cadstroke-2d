@@ -1,0 +1,47 @@
+{
+  "id": "L3_0224",
+  "legacy_id": "DI108",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0224.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0224.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Tank (Conical Roof and Bottom)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_033",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0412",
+  "original_aspect": 0.6685,
+  "foreground_bbox": [
+    212,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.024321,
+  "transform_info": null,
+  "sha256": "0bfc2e2705ce5ab3747646fe69a5e94b0211199c129cd7bdc6f81880bcfec464",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0475,
+    "vis_512_px": 7300,
+    "vis_256_px": 2224,
+    "vis_128_px": 848,
+    "min_gray_128": 10,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

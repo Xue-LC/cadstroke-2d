@@ -1,0 +1,48 @@
+{
+  "id": "L3_0169",
+  "legacy_id": "L014",
+  "image": "dataset/L3_完整构件/沙发/L3_0169.png",
+  "sidecar": "dataset/L3_完整构件/沙发/L3_0169.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "沙发",
+  "subtype": null,
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/architect/Chair-sofa-V.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_9ffb4_011",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0502",
+  "original_aspect": 2.2974,
+  "foreground_bbox": [
+    64,
+    317,
+    960,
+    707
+  ],
+  "foreground_area_ratio": 0.017407,
+  "transform_info": null,
+  "sha256": "094537a061c1a2c67996fe0204c3db6420ef158390aff554fe44e4673c67b308",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0522,
+    "vis_512_px": 5722,
+    "vis_256_px": 1990,
+    "vis_128_px": 1041,
+    "min_gray_128": 91,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

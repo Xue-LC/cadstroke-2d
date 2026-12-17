@@ -1,0 +1,47 @@
+{
+  "id": "L2_0841",
+  "legacy_id": "LE0158",
+  "image": "dataset/L2_工程符号/电感线圈符号/L2_0841.png",
+  "sidecar": "dataset/L2_工程符号/电感线圈符号/L2_0841.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电感线圈符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/coil/trr_1.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_1506b_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0949",
+  "original_aspect": 0.6272,
+  "foreground_bbox": [
+    231,
+    64,
+    793,
+    960
+  ],
+  "foreground_area_ratio": 0.01243,
+  "transform_info": null,
+  "sha256": "4d821b8de53bdee700de5407121e49523b427305bacb0fcb6661513d218e61d9",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0259,
+    "vis_512_px": 4084,
+    "vis_256_px": 1167,
+    "vis_128_px": 499,
+    "min_gray_128": 70,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

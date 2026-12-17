@@ -1,0 +1,48 @@
+{
+  "id": "L3_0113",
+  "legacy_id": "AP039",
+  "image": "dataset/L3_完整构件/床/L3_0113.png",
+  "sidecar": "dataset/L3_完整构件/床/L3_0113.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "床",
+  "subtype": "单人床",
+  "source": "ArcadaPlanner",
+  "source_member": "single-bed.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_1696a_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0312",
+  "original_aspect": 0.5089,
+  "foreground_bbox": [
+    284,
+    64,
+    740,
+    960
+  ],
+  "foreground_area_ratio": 0.034542,
+  "transform_info": null,
+  "sha256": "531e10d1bfc942fcb47d605ea9c614bdd0eb9724444905bd119b52f39b4c4a15",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0886,
+    "vis_512_px": 10260,
+    "vis_256_px": 2932,
+    "vis_128_px": 1136,
+    "min_gray_128": 5,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

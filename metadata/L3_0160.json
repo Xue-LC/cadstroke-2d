@@ -1,0 +1,48 @@
+{
+  "id": "L3_0160",
+  "legacy_id": "DF037",
+  "image": "dataset/L3_完整构件/桌椅组/L3_0160.png",
+  "sidecar": "dataset/L3_完整构件/桌椅组/L3_0160.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌椅组",
+  "subtype": "四人方餐桌椅",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Table 2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_6c4b1_011",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0348",
+  "original_aspect": 0.9806,
+  "foreground_bbox": [
+    183,
+    176,
+    841,
+    847
+  ],
+  "foreground_area_ratio": 0.036032,
+  "transform_info": null,
+  "sha256": "7965c8d55a6500dfa5ee48d6d2386de26f18195366d6591f9d377e562ef99f17",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0856,
+    "vis_512_px": 10371,
+    "vis_256_px": 2991,
+    "vis_128_px": 960,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

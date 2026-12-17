@@ -1,0 +1,47 @@
+{
+  "id": "L3_0254",
+  "legacy_id": "DI056",
+  "image": "dataset/L3_完整构件/换热设备/L3_0254.png",
+  "sidecar": "dataset/L3_完整构件/换热设备/L3_0254.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "换热设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/heat_exchangers.xml#Heat Exchanger (Finned Tubes, Fan)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_7c2f8_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0371",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.045351,
+  "transform_info": null,
+  "sha256": "4943448c5af033a9438a4013ac917389e870fe514ed83358ecef7e02a329bf7e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0592,
+    "vis_512_px": 13575,
+    "vis_256_px": 3783,
+    "vis_128_px": 1608,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

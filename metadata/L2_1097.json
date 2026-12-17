@@ -1,0 +1,47 @@
+{
+  "id": "L2_1097",
+  "legacy_id": "Q019",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1097.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1097.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": "过滤器",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Gas Heating/sieb.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0646",
+  "original_aspect": 2.8088,
+  "foreground_bbox": [
+    64,
+    352,
+    960,
+    671
+  ],
+  "foreground_area_ratio": 0.010736,
+  "transform_info": null,
+  "sha256": "7f9f1c19b2cd30f74bf05be53a0b2541626765d46fb9a1debf0d37bc214b0801",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0394,
+    "vis_512_px": 3447,
+    "vis_256_px": 1283,
+    "vis_128_px": 514,
+    "min_gray_128": 60,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

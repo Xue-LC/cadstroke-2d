@@ -1,0 +1,48 @@
+{
+  "id": "L3_0111",
+  "legacy_id": "Q052",
+  "image": "dataset/L3_完整构件/床/L3_0111.png",
+  "sidecar": "dataset/L3_完整构件/床/L3_0111.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "床",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Furniture/90bed195.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_1696a_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0247",
+  "original_aspect": 0.4654,
+  "foreground_bbox": [
+    303,
+    64,
+    720,
+    960
+  ],
+  "foreground_area_ratio": 0.01669,
+  "transform_info": null,
+  "sha256": "2ab8cb06be76601087b242de8a0f3d393c13902971f7defc0442ba3d89da05cc",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0468,
+    "vis_512_px": 5766,
+    "vis_256_px": 2050,
+    "vis_128_px": 848,
+    "min_gray_128": 77,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

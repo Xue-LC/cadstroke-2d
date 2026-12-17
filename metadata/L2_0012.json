@@ -1,0 +1,47 @@
+{
+  "id": "L2_0012",
+  "legacy_id": "S029",
+  "image": "dataset/L2_工程符号/坡度与方向符号/L2_0012.png",
+  "sidecar": "dataset/L2_工程符号/坡度与方向符号/L2_0012.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "坡度与方向符号",
+  "subtype": "单向实心流向箭头",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "坡度方向符号/S029_单向实心流向箭头.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b8640_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0683",
+  "original_aspect": 6.4928,
+  "foreground_bbox": [
+    64,
+    443,
+    960,
+    581
+  ],
+  "foreground_area_ratio": 0.015528,
+  "transform_info": null,
+  "sha256": "46e0e6f77bed0de96263ddb40e3873e4b06d263bf79d9cd8883aec5d1643f827",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1317,
+    "vis_512_px": 4338,
+    "vis_256_px": 1210,
+    "vis_128_px": 400,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

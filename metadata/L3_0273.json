@@ -1,0 +1,48 @@
+{
+  "id": "L3_0273",
+  "legacy_id": "DI002",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0273.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0273.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Centrifugal Pump 1",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0355",
+  "original_aspect": 1.0443,
+  "foreground_bbox": [
+    64,
+    83,
+    960,
+    941
+  ],
+  "foreground_area_ratio": 0.03372,
+  "transform_info": null,
+  "sha256": "74f7f4bda0f1871c860d6b6110409bd32ad37b03cbddf228e033b84d72684396",
+  "quality_metrics": {
+    "bbox_ink_density": 0.046,
+    "vis_512_px": 10439,
+    "vis_256_px": 3048,
+    "vis_128_px": 1077,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

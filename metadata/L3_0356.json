@@ -1,0 +1,48 @@
+{
+  "id": "L3_0356",
+  "legacy_id": "S057",
+  "image": "dataset/L3_完整构件/墙体节点/L3_0356.png",
+  "sidecar": "dataset/L3_完整构件/墙体节点/L3_0356.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "墙体节点",
+  "subtype": "墙体L形转角双线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "墙体节点/S057_墙体L形转角双线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_e70e5_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0146",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.018135,
+  "transform_info": null,
+  "sha256": "09cf6433109ebd740592ad5bf04339014073d697b8a68afa9f844cbf28210366",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0237,
+    "vis_512_px": 4758,
+    "vis_256_px": 1584,
+    "vis_128_px": 788,
+    "min_gray_128": 76,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

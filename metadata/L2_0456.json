@@ -1,0 +1,47 @@
+{
+  "id": "L2_0456",
+  "legacy_id": "LE0727",
+  "image": "dataset/L2_工程符号/变压器符号/L2_0456.png",
+  "sidecar": "dataset/L2_工程符号/变压器符号/L2_0456.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "变压器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/transformer/t9.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d0928_017",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1311",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.041653,
+  "transform_info": null,
+  "sha256": "a570e0bfc870ba282883030a79a047b91938e230f8087223766e323ba591b361",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0544,
+    "vis_512_px": 12322,
+    "vis_256_px": 3684,
+    "vis_128_px": 1230,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

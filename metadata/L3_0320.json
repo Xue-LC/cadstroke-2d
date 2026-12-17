@@ -1,0 +1,47 @@
+{
+  "id": "L3_0320",
+  "legacy_id": "DI163",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0320.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0320.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/filters.xml#Liquid Filter (Rotary, Drum or Disc)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0439",
+  "original_aspect": 0.5045,
+  "foreground_bbox": [
+    286,
+    64,
+    738,
+    960
+  ],
+  "foreground_area_ratio": 0.031049,
+  "transform_info": null,
+  "sha256": "10520ac85099cd621cadec01513da291ac168a5f0089ac45b28376fbdaa687a4",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0804,
+    "vis_512_px": 9312,
+    "vis_256_px": 3073,
+    "vis_128_px": 1112,
+    "min_gray_128": 29,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

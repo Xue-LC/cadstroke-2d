@@ -1,0 +1,47 @@
+{
+  "id": "L2_0773",
+  "legacy_id": "LE0345",
+  "image": "dataset/L2_工程符号/电子管符号/L2_0773.png",
+  "sidecar": "dataset/L2_工程符号/电子管符号/L2_0773.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电子管符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/electro-vacuum-iso/Valve-BeamTet.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_78ac7_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL1053",
+  "original_aspect": 0.7009,
+  "foreground_bbox": [
+    198,
+    64,
+    826,
+    960
+  ],
+  "foreground_area_ratio": 0.020235,
+  "transform_info": null,
+  "sha256": "8a862e1864eee78ba5c0871cd3c1fa7a8ef770a2002e40b75b416073828f62f7",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0377,
+    "vis_512_px": 6749,
+    "vis_256_px": 2454,
+    "vis_128_px": 1084,
+    "min_gray_128": 87,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 12,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

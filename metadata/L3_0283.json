@@ -1,0 +1,48 @@
+{
+  "id": "L3_0283",
+  "legacy_id": "DI014",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0283.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0283.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Submersible Pump",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0364",
+  "original_aspect": 1.3956,
+  "foreground_bbox": [
+    64,
+    191,
+    960,
+    833
+  ],
+  "foreground_area_ratio": 0.029406,
+  "transform_info": null,
+  "sha256": "b2844f04d5d410f571c468f48b29ddab72e129cb60b6fc77bc99b91ce26e82cd",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0536,
+    "vis_512_px": 8743,
+    "vis_256_px": 2600,
+    "vis_128_px": 934,
+    "min_gray_128": 22,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

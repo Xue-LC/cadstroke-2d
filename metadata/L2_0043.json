@@ -1,0 +1,48 @@
+{
+  "id": "L2_0043",
+  "legacy_id": "S005",
+  "image": "dataset/L2_工程符号/标高符号/L2_0043.png",
+  "sidecar": "dataset/L2_工程符号/标高符号/L2_0043.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "标高符号",
+  "subtype": "室内外双向标高",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "标高符号/S005_室内外双向标高.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_bcc80_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0664",
+  "original_aspect": 2.3394,
+  "foreground_bbox": [
+    64,
+    320,
+    960,
+    703
+  ],
+  "foreground_area_ratio": 0.011173,
+  "transform_info": null,
+  "sha256": "858560fbc1016804a0d019820edbf4f521173fffda7df13c6f206474958cc6fc",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0341,
+    "vis_512_px": 3728,
+    "vis_256_px": 1229,
+    "vis_128_px": 519,
+    "min_gray_128": 94,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

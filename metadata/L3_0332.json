@@ -1,0 +1,47 @@
+{
+  "id": "L3_0332",
+  "legacy_id": "DI183",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0332.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0332.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/separators.xml#Separator (Venturi Scrubber)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_022",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0453",
+  "original_aspect": 0.6685,
+  "foreground_bbox": [
+    212,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.025659,
+  "transform_info": null,
+  "sha256": "42048191de583df89761bf194b165d52b755b539e30dd38d2599a49e6f33ce1f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0501,
+    "vis_512_px": 7606,
+    "vis_256_px": 2054,
+    "vis_128_px": 849,
+    "min_gray_128": 8,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

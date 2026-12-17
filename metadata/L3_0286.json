@@ -1,0 +1,48 @@
+{
+  "id": "L3_0286",
+  "legacy_id": "DI017",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0286.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0286.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Vacuum Pump",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_015",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0367",
+  "original_aspect": 1.9692,
+  "foreground_bbox": [
+    64,
+    284,
+    960,
+    739
+  ],
+  "foreground_area_ratio": 0.018958,
+  "transform_info": null,
+  "sha256": "e79a7e44079a1dbcaea14469a7ff8abcb864cab2d5859d269edab3caca2f30af",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0488,
+    "vis_512_px": 5621,
+    "vis_256_px": 1838,
+    "vis_128_px": 633,
+    "min_gray_128": 29,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

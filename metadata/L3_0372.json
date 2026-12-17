@@ -1,0 +1,48 @@
+{
+  "id": "L3_0372",
+  "legacy_id": "F017",
+  "image": "dataset/L3_完整构件/普通窗/L3_0372.png",
+  "sidecar": "dataset/L3_完整构件/普通窗/L3_0372.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "普通窗",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/DoubleHungWindow.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72549_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0204",
+  "original_aspect": 5.1792,
+  "foreground_bbox": [
+    64,
+    425,
+    960,
+    598
+  ],
+  "foreground_area_ratio": 0.08834,
+  "transform_info": null,
+  "sha256": "3befd65e8776539ed0f4ce89c058ee61040dacfa75c94ded19d8c2c746b4cbe3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.5976,
+    "vis_512_px": 24154,
+    "vis_256_px": 6240,
+    "vis_128_px": 1768,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": true,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

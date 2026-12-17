@@ -1,0 +1,48 @@
+{
+  "id": "L2_0042",
+  "legacy_id": "S004",
+  "image": "dataset/L2_工程符号/标高符号/L2_0042.png",
+  "sidecar": "dataset/L2_工程符号/标高符号/L2_0042.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "标高符号",
+  "subtype": "向下指向倒标高",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "标高符号/S004_向下指向倒标高.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_bcc80_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0663",
+  "original_aspect": 5.0337,
+  "foreground_bbox": [
+    64,
+    423,
+    960,
+    601
+  ],
+  "foreground_area_ratio": 0.007035,
+  "transform_info": null,
+  "sha256": "dcf7f85470f3ada04e273c876c626dfc4ea236087e1b144c6879c2d01b03197a",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0463,
+    "vis_512_px": 2596,
+    "vis_256_px": 875,
+    "vis_128_px": 427,
+    "min_gray_128": 77,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

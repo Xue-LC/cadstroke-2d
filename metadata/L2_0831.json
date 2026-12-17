@@ -1,0 +1,47 @@
+{
+  "id": "L2_0831",
+  "legacy_id": "LE0141",
+  "image": "dataset/L2_工程符号/电感线圈符号/L2_0831.png",
+  "sidecar": "dataset/L2_工程符号/电感线圈符号/L2_0831.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电感线圈符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/coil-iso/Coil-iron-vert.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_1506b_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0939",
+  "original_aspect": 0.6674,
+  "foreground_bbox": [
+    213,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.022304,
+  "transform_info": null,
+  "sha256": "1a523cf3cfea3cc4e12a1668ecdebd38eed19fad37f6bc3afcb614284d265d3d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0436,
+    "vis_512_px": 7613,
+    "vis_256_px": 2648,
+    "vis_128_px": 1230,
+    "min_gray_128": 87,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

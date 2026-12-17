@@ -1,0 +1,48 @@
+{
+  "id": "L3_0285",
+  "legacy_id": "DI016",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0285.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0285.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Turbine",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0366",
+  "original_aspect": 1.6261,
+  "foreground_bbox": [
+    64,
+    236,
+    960,
+    787
+  ],
+  "foreground_area_ratio": 0.020273,
+  "transform_info": null,
+  "sha256": "c3022b6dc87fa38665f362c93b9fb78701389a4ac2cfd0a2feb0b93511a0333d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0431,
+    "vis_512_px": 6389,
+    "vis_256_px": 1869,
+    "vis_128_px": 692,
+    "min_gray_128": 39,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

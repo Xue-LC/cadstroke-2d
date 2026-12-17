@@ -1,0 +1,47 @@
+{
+  "id": "L3_0213",
+  "legacy_id": "DI094",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0213.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0213.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Mixing Reactor",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_022",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0402",
+  "original_aspect": 0.5223,
+  "foreground_bbox": [
+    278,
+    64,
+    746,
+    960
+  ],
+  "foreground_area_ratio": 0.02787,
+  "transform_info": null,
+  "sha256": "617f59c36d98ad39bbc4ffed43bd6ddace15204003e4953c013ff04a08383f26",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0697,
+    "vis_512_px": 8569,
+    "vis_256_px": 2737,
+    "vis_128_px": 960,
+    "min_gray_128": 6,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

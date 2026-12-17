@@ -1,0 +1,47 @@
+{
+  "id": "L2_1024",
+  "legacy_id": "LE0089",
+  "image": "dataset/L2_工程符号/音频器件符号/L2_1024.png",
+  "sidecar": "dataset/L2_工程符号/音频器件符号/L2_1024.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "音频器件符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/audio-iso/Headphone.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_f11f4_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0904",
+  "original_aspect": 2.7152,
+  "foreground_bbox": [
+    64,
+    347,
+    960,
+    677
+  ],
+  "foreground_area_ratio": 0.010312,
+  "transform_info": null,
+  "sha256": "9a1ecb037743232ddc0a8cb2cac55a3e04cf1acf1a6d911f413c4bafcc598136",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0366,
+    "vis_512_px": 3310,
+    "vis_256_px": 1242,
+    "vis_128_px": 472,
+    "min_gray_128": 99,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

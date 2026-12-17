@@ -1,0 +1,47 @@
+{
+  "id": "L2_0384",
+  "legacy_id": "LE0045",
+  "image": "dataset/L2_工程符号/控制系统框图/L2_0384.png",
+  "sidecar": "dataset/L2_工程符号/控制系统框图/L2_0384.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "流程与控制系统",
+  "category": "控制系统框图",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "block/block18.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_bf934_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0873",
+  "original_aspect": 2.4683,
+  "foreground_bbox": [
+    64,
+    330,
+    960,
+    693
+  ],
+  "foreground_area_ratio": 0.018035,
+  "transform_info": null,
+  "sha256": "5b6cd48a82e5a143bdb5ce16daeec8596cce90231d54104b9728cab2b53ee5a1",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0581,
+    "vis_512_px": 5473,
+    "vis_256_px": 1560,
+    "vis_128_px": 574,
+    "min_gray_128": 6,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

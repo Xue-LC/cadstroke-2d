@@ -1,0 +1,48 @@
+{
+  "id": "L3_0185",
+  "legacy_id": "DI139",
+  "image": "dataset/L3_完整构件/压缩机与风机设备/L3_0185.png",
+  "sidecar": "dataset/L3_完整构件/压缩机与风机设备/L3_0185.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "压缩机与风机设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/compressors.xml#Liquid Ring Compressor",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_b254e_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0435",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.062325,
+  "transform_info": null,
+  "sha256": "a716b63958a5ade9f81ae78f0fd62d9f67b612b5b8686344ff228fda06a05626",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0814,
+    "vis_512_px": 17978,
+    "vis_256_px": 5116,
+    "vis_128_px": 1649,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

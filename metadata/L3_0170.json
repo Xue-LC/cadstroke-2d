@@ -1,0 +1,48 @@
+{
+  "id": "L3_0170",
+  "legacy_id": "Q063",
+  "image": "dataset/L3_完整构件/沙发/L3_0170.png",
+  "sidecar": "dataset/L3_完整构件/沙发/L3_0170.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "沙发",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Furniture/oursofa.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_9ffb4_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0257",
+  "original_aspect": 2.2626,
+  "foreground_bbox": [
+    64,
+    314,
+    960,
+    710
+  ],
+  "foreground_area_ratio": 0.026443,
+  "transform_info": null,
+  "sha256": "51ba25e2ad7c6a5ad1baef4c868bbd817bfa0666dce45166dcbb6593c4e1d471",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0781,
+    "vis_512_px": 8442,
+    "vis_256_px": 3241,
+    "vis_128_px": 1338,
+    "min_gray_128": 70,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

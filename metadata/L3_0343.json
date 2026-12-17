@@ -1,0 +1,48 @@
+{
+  "id": "L3_0343",
+  "legacy_id": "F010",
+  "image": "dataset/L3_完整构件/单开门/L3_0343.png",
+  "sidecar": "dataset/L3_完整构件/单开门/L3_0343.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "单开门",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/ClosetDoor.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_0106b_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0209",
+  "original_aspect": 1.5342,
+  "foreground_bbox": [
+    64,
+    220,
+    960,
+    804
+  ],
+  "foreground_area_ratio": 0.065835,
+  "transform_info": null,
+  "sha256": "a9f5b6141fdc4f35026894f6e57a4ba7041e4bd329e2e1e18d624ed26f0c0668",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1319,
+    "vis_512_px": 17767,
+    "vis_256_px": 4521,
+    "vis_128_px": 1239,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_0495",
+  "legacy_id": "LE0680",
+  "image": "dataset/L2_工程符号/开关符号/L2_0495.png",
+  "sidecar": "dataset/L2_工程符号/开关符号/L2_0495.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "开关符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/switch/s11.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b89c6_016",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1275",
+  "original_aspect": 1.1743,
+  "foreground_bbox": [
+    64,
+    130,
+    960,
+    893
+  ],
+  "foreground_area_ratio": 0.01857,
+  "transform_info": null,
+  "sha256": "35243c900737dfb5b5b665b18ecf75790846b611857460da2023d4ac0895c0e7",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0285,
+    "vis_512_px": 5423,
+    "vis_256_px": 1678,
+    "vis_128_px": 591,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

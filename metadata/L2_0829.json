@@ -1,0 +1,47 @@
+{
+  "id": "L2_0829",
+  "legacy_id": "LE0139",
+  "image": "dataset/L2_工程符号/电感线圈符号/L2_0829.png",
+  "sidecar": "dataset/L2_工程符号/电感线圈符号/L2_0829.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电感线圈符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/coil-iso/Coil-coupled.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_1506b_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0937",
+  "original_aspect": 1.0252,
+  "foreground_bbox": [
+    64,
+    75,
+    960,
+    949
+  ],
+  "foreground_area_ratio": 0.030684,
+  "transform_info": null,
+  "sha256": "8105e47ae5c3f67c5d81039d70dbf199fe98e0b448ab2ad06a121d5d4a48721f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0411,
+    "vis_512_px": 9928,
+    "vis_256_px": 3475,
+    "vis_128_px": 1491,
+    "min_gray_128": 57,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 15,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

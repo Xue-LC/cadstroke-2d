@@ -1,0 +1,47 @@
+{
+  "id": "L2_0209",
+  "legacy_id": "E189",
+  "image": "dataset/L2_工程符号/配电箱符号/L2_0209.png",
+  "sidecar": "dataset/L2_工程符号/配电箱符号/L2_0209.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "配电箱符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/kansen/01ban5.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_49b9e_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0554",
+  "original_aspect": 1.9955,
+  "foreground_bbox": [
+    64,
+    287,
+    960,
+    736
+  ],
+  "foreground_area_ratio": 0.013976,
+  "transform_info": null,
+  "sha256": "d1f00e7f6e88bd7a8069d35218897c24fdb30aa24c5fa391f25c0177bca7d983",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0364,
+    "vis_512_px": 4273,
+    "vis_256_px": 1662,
+    "vis_128_px": 880,
+    "min_gray_128": 85,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

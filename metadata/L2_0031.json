@@ -1,0 +1,47 @@
+{
+  "id": "L2_0031",
+  "legacy_id": "S044",
+  "image": "dataset/L2_工程符号/引出线符号/L2_0031.png",
+  "sidecar": "dataset/L2_工程符号/引出线符号/L2_0031.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "引出线符号",
+  "subtype": "黑点起点单折引出线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "引出线符号/S044_黑点起点单折引出线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_53fb8_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0696",
+  "original_aspect": 2.0789,
+  "foreground_bbox": [
+    64,
+    296,
+    960,
+    727
+  ],
+  "foreground_area_ratio": 0.008941,
+  "transform_info": null,
+  "sha256": "52b89c5c861a1f98b5b553d9fe61c751244ba5fe4524d4887a256ed97970bbb8",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0243,
+    "vis_512_px": 2494,
+    "vis_256_px": 822,
+    "vis_128_px": 310,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

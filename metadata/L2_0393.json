@@ -1,0 +1,48 @@
+{
+  "id": "L2_0393",
+  "legacy_id": "E124",
+  "image": "dataset/L2_工程符号/消防工程符号/L2_0393.png",
+  "sidecar": "dataset/L2_工程符号/消防工程符号/L2_0393.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "消防工程",
+  "category": "消防工程符号",
+  "subtype": "火灾探测器",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/interphone/02ip2.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_e66fb_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0547",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.024223,
+  "transform_info": null,
+  "sha256": "6787a9153f2cd5324b397d70147f80d0821b04a0f19360dfa3032eeeda1024da",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0316,
+    "vis_512_px": 8176,
+    "vis_256_px": 2863,
+    "vis_128_px": 1250,
+    "min_gray_128": 88,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

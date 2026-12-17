@@ -1,0 +1,48 @@
+{
+  "id": "L3_0070",
+  "legacy_id": "QE113",
+  "image": "dataset/L3_完整构件/洗手盆/L3_0070.png",
+  "sidecar": "dataset/L3_完整构件/洗手盆/L3_0070.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "洗手盆",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Bathroom/wb46x26.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95501_015",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0238",
+  "original_aspect": 1.7603,
+  "foreground_bbox": [
+    64,
+    257,
+    960,
+    766
+  ],
+  "foreground_area_ratio": 0.031811,
+  "transform_info": null,
+  "sha256": "9438419e4588b7f591761e2020629ca4ab71e7dc60035cfd70b0dcf8bc7431d8",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0731,
+    "vis_512_px": 9539,
+    "vis_256_px": 3026,
+    "vis_128_px": 1032,
+    "min_gray_128": 47,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

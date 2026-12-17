@@ -1,0 +1,48 @@
+{
+  "id": "L3_0408",
+  "legacy_id": "QE200",
+  "image": "dataset/L3_完整构件/景观植物/L3_0408.png",
+  "sidecar": "dataset/L3_完整构件/景观植物/L3_0408.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "景观绿化",
+  "category": "景观植物",
+  "subtype": "柏树树冠",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Plants/cyp360.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_83e5b_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0028",
+  "original_aspect": 0.9989,
+  "foreground_bbox": [
+    64,
+    64,
+    959,
+    960
+  ],
+  "foreground_area_ratio": 0.039544,
+  "transform_info": null,
+  "sha256": "e66205d8e5a757968307a57e9d4a0b448552347f57d59876a44f4fb24db792fc",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0517,
+    "vis_512_px": 12105,
+    "vis_256_px": 3719,
+    "vis_128_px": 1429,
+    "min_gray_128": 33,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 72,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

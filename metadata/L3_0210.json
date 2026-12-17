@@ -1,0 +1,47 @@
+{
+  "id": "L3_0210",
+  "legacy_id": "DI090",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0210.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0210.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Induced-Draft Cooling Tower",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_019",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0399",
+  "original_aspect": 1.3956,
+  "foreground_bbox": [
+    64,
+    191,
+    960,
+    833
+  ],
+  "foreground_area_ratio": 0.023983,
+  "transform_info": null,
+  "sha256": "db397eb8e428f0adde95af177ce832b513bf8920b5697fa2cb78cbe910e89bf2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0437,
+    "vis_512_px": 7128,
+    "vis_256_px": 2420,
+    "vis_128_px": 838,
+    "min_gray_128": 26,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "L3_0353",
+  "legacy_id": "Q006",
+  "image": "dataset/L3_完整构件/双开门/L3_0353.png",
+  "sidecar": "dataset/L3_完整构件/双开门/L3_0353.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "双开门",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Doors/door_d/10x4simple.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_55d8f_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0228",
+  "original_aspect": 1.8211,
+  "foreground_bbox": [
+    64,
+    266,
+    960,
+    758
+  ],
+  "foreground_area_ratio": 0.016668,
+  "transform_info": null,
+  "sha256": "351aad07572df321ea50112ac43e6ec0385152c784eedc6bf5f21db0252e348d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0396,
+    "vis_512_px": 4822,
+    "vis_256_px": 1844,
+    "vis_128_px": 904,
+    "min_gray_128": 87,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

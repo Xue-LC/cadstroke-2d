@@ -1,0 +1,47 @@
+{
+  "id": "L2_0983",
+  "legacy_id": "LE0168",
+  "image": "dataset/L2_工程符号/连接器符号/L2_0983.png",
+  "sidecar": "dataset/L2_工程符号/连接器符号/L2_0983.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "连接器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/connector-iso/Junction-double1.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_6b907_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0958",
+  "original_aspect": 1.8983,
+  "foreground_bbox": [
+    64,
+    276,
+    960,
+    748
+  ],
+  "foreground_area_ratio": 0.007888,
+  "transform_info": null,
+  "sha256": "347a49330f14b7ad7bef62717e1339d234a4d26f46b55cdf7f30d06e9ccd0c75",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0196,
+    "vis_512_px": 2218,
+    "vis_256_px": 989,
+    "vis_128_px": 356,
+    "min_gray_128": 90,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

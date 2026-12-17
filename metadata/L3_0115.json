@@ -1,0 +1,48 @@
+{
+  "id": "L3_0115",
+  "legacy_id": "DF004",
+  "image": "dataset/L3_完整构件/床/L3_0115.png",
+  "sidecar": "dataset/L3_完整构件/床/L3_0115.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "床",
+  "subtype": "单人床",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Bed Single",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_1696a_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0323",
+  "original_aspect": 0.5592,
+  "foreground_bbox": [
+    261,
+    64,
+    762,
+    960
+  ],
+  "foreground_area_ratio": 0.029629,
+  "transform_info": null,
+  "sha256": "880bf65250d468f093205025a115dec954dd6603191ac79522300ce5392eb1b8",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0692,
+    "vis_512_px": 8947,
+    "vis_256_px": 2454,
+    "vis_128_px": 1034,
+    "min_gray_128": 29,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

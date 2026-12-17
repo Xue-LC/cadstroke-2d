@@ -1,0 +1,48 @@
+{
+  "id": "L3_0105",
+  "legacy_id": "F033",
+  "image": "dataset/L3_完整构件/床/L3_0105.png",
+  "sidecar": "dataset/L3_完整构件/床/L3_0105.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "床",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/QueenBed.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_1696a_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0216",
+  "original_aspect": 0.875,
+  "foreground_bbox": [
+    120,
+    64,
+    904,
+    960
+  ],
+  "foreground_area_ratio": 0.055084,
+  "transform_info": null,
+  "sha256": "e9a8c1a06aa8966471b24480309674245e288d9b57e337da9dc72aff7a5ca743",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0822,
+    "vis_512_px": 16120,
+    "vis_256_px": 4738,
+    "vis_128_px": 1652,
+    "min_gray_128": 5,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

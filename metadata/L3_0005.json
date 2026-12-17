@@ -1,0 +1,47 @@
+{
+  "id": "L3_0005",
+  "legacy_id": "DF018",
+  "image": "dataset/L3_完整构件/办公设备/L3_0005.png",
+  "sidecar": "dataset/L3_完整构件/办公设备/L3_0005.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "办公与电器",
+  "category": "办公设备",
+  "subtype": "笔记本电脑",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Laptop",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_29bea_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0333",
+  "original_aspect": 1.1399,
+  "foreground_bbox": [
+    64,
+    119,
+    960,
+    905
+  ],
+  "foreground_area_ratio": 0.152628,
+  "transform_info": null,
+  "sha256": "851edc5a1fd252e3d6fc189b7f26125a54000c7c37ee8e1ab7cb01c14d133f10",
+  "quality_metrics": {
+    "bbox_ink_density": 0.2272,
+    "vis_512_px": 43398,
+    "vis_256_px": 12420,
+    "vis_128_px": 3884,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

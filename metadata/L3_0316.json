@@ -1,0 +1,47 @@
+{
+  "id": "L3_0316",
+  "legacy_id": "DI158",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0316.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0316.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/filters.xml#Liquid Filter (Bag, Candle, Cartridge)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0439",
+  "original_aspect": 0.5045,
+  "foreground_bbox": [
+    286,
+    64,
+    738,
+    960
+  ],
+  "foreground_area_ratio": 0.029676,
+  "transform_info": null,
+  "sha256": "7a8ffd710cf2a368bd7b3cf6349d53868d7e078a4c69e2cb3e7230bc7a4fbf41",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0768,
+    "vis_512_px": 9040,
+    "vis_256_px": 2962,
+    "vis_128_px": 1076,
+    "min_gray_128": 29,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

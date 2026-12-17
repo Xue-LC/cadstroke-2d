@@ -1,0 +1,48 @@
+{
+  "id": "L3_0155",
+  "legacy_id": "Q062",
+  "image": "dataset/L3_完整构件/桌椅组/L3_0155.png",
+  "sidecar": "dataset/L3_完整构件/桌椅组/L3_0155.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌椅组",
+  "subtype": "餐桌椅组",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Furniture/dine6_80x180.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_6c4b1_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0256",
+  "original_aspect": 0.8962,
+  "foreground_bbox": [
+    110,
+    64,
+    913,
+    960
+  ],
+  "foreground_area_ratio": 0.029359,
+  "transform_info": null,
+  "sha256": "23b35218a72b31fec49de63d7ae76997ec92d13d7ce92ebfb4fc7f6a95d7f338",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0428,
+    "vis_512_px": 9381,
+    "vis_256_px": 3349,
+    "vis_128_px": 1554,
+    "min_gray_128": 107,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

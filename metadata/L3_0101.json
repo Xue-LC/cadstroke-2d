@@ -1,0 +1,47 @@
+{
+  "id": "L3_0101",
+  "legacy_id": "DF024",
+  "image": "dataset/L3_完整构件/灶台/L3_0101.png",
+  "sidecar": "dataset/L3_完整构件/灶台/L3_0101.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "灶台",
+  "subtype": "带烤盘四眼灶台",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Range 2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_69118_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0339",
+  "original_aspect": 1.2075,
+  "foreground_bbox": [
+    64,
+    141,
+    960,
+    883
+  ],
+  "foreground_area_ratio": 0.056437,
+  "transform_info": null,
+  "sha256": "db6a994a362b7fbeed7f38fafd19a3e73ac37b47d3032ff426c66b79169aa998",
+  "quality_metrics": {
+    "bbox_ink_density": 0.089,
+    "vis_512_px": 16608,
+    "vis_256_px": 4818,
+    "vis_128_px": 1859,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 6,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_1085",
+  "legacy_id": "Q153",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1085.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1085.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": "热交换器",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Ventilation/Zipf-libs/16waermetausch.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0654",
+  "original_aspect": 1.4983,
+  "foreground_bbox": [
+    64,
+    213,
+    960,
+    811
+  ],
+  "foreground_area_ratio": 0.015988,
+  "transform_info": null,
+  "sha256": "c9793984fea979d5fd4f4280337e1ab9de1f008fe2c59d1aa71ff2eb9f05d28c",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0313,
+    "vis_512_px": 5623,
+    "vis_256_px": 1998,
+    "vis_128_px": 797,
+    "min_gray_128": 71,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

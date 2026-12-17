@@ -1,0 +1,48 @@
+{
+  "id": "L3_0151",
+  "legacy_id": "Q058",
+  "image": "dataset/L3_完整构件/桌椅组/L3_0151.png",
+  "sidecar": "dataset/L3_完整构件/桌椅组/L3_0151.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌椅组",
+  "subtype": "餐桌椅组",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Furniture/cafe70circ.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_6c4b1_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0252",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.023902,
+  "transform_info": null,
+  "sha256": "15ac6f8053c273dac500b38b60f89f617809d3ea125d87d5ca6b863b0d765d96",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0312,
+    "vis_512_px": 7726,
+    "vis_256_px": 2557,
+    "vis_128_px": 1178,
+    "min_gray_128": 79,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

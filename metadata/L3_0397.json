@@ -1,0 +1,48 @@
+{
+  "id": "L3_0397",
+  "legacy_id": "DM022",
+  "image": "dataset/L3_完整构件/飘窗/L3_0397.png",
+  "sidecar": "dataset/L3_完整构件/飘窗/L3_0397.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "飘窗",
+  "subtype": "矩形外凸飘窗",
+  "source": "DrawIO_mxFloorplan",
+  "source_member": "shapes/mxFloorplan.js#mxgraph.floorplan.windowGarden",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_99057_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0487",
+  "original_aspect": 3.2701,
+  "foreground_bbox": [
+    64,
+    375,
+    960,
+    649
+  ],
+  "foreground_area_ratio": 0.03202,
+  "transform_info": null,
+  "sha256": "348fa3a5fc9e7a61dfecbcd899cb66ca2ee6b4b9c50ed1f362aa700c385027e6",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1368,
+    "vis_512_px": 9743,
+    "vis_256_px": 2616,
+    "vis_128_px": 969,
+    "min_gray_128": 18,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "L1_0021",
+  "legacy_id": "P129",
+  "image": "dataset/L1_基础笔画/剖面填充纹样/L1_0021.png",
+  "sidecar": "dataset/L1_基础笔画/剖面填充纹样/L1_0021.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "剖面填充纹样",
+  "subtype": "钢筋混凝土双斜线骨料纹样",
+  "source": "ParametricPrimitives",
+  "source_member": "剖面填充纹样/P129_l1_hatch_rc_concrete.dxf",
+  "license": "CC0-1.0 (参数化基础几何笔画自绘，非正式工程图纸扫描)",
+  "license_tier": "main",
+  "geometry_features": [
+    "矩形",
+    "斜线",
+    "骨料符号"
+  ],
+  "template_id": "l1_hatch_rc_concrete",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0168",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.085372,
+  "transform_info": null,
+  "sha256": "6eff0415a1b55406493604710fdcfe651b1e2fa7432e72e83a1c129817f16be2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1115,
+    "vis_512_px": 25351,
+    "vis_256_px": 7154,
+    "vis_128_px": 2454,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

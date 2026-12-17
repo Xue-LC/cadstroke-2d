@@ -1,0 +1,47 @@
+{
+  "id": "L3_0236",
+  "legacy_id": "DI120",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0236.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0236.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Vent (Cover)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_045",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0423",
+  "original_aspect": 0.5134,
+  "foreground_bbox": [
+    282,
+    64,
+    742,
+    960
+  ],
+  "foreground_area_ratio": 0.054872,
+  "transform_info": null,
+  "sha256": "53a90bfd764c472d2106f2703d33ff8ef50516f93eee62eb54c1493efbb1da75",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1396,
+    "vis_512_px": 15420,
+    "vis_256_px": 3846,
+    "vis_128_px": 1158,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

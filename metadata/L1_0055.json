@@ -1,0 +1,47 @@
+{
+  "id": "L1_0055",
+  "legacy_id": "B039",
+  "image": "dataset/L1_基础笔画/圆弧/L1_0055.png",
+  "sidecar": "dataset/L1_基础笔画/圆弧/L1_0055.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "圆弧",
+  "subtype": "三拱连续圆弧",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "基础曲线/B039_三拱连续圆弧.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧"
+  ],
+  "template_id": "l1_v5_b039",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0019",
+  "original_aspect": 5.8562,
+  "foreground_bbox": [
+    64,
+    435,
+    960,
+    588
+  ],
+  "foreground_area_ratio": 0.005711,
+  "transform_info": null,
+  "sha256": "09d93675acd8e5dfa0f73c7c635137d1185705f865587fe59e285aff6c30b77e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0437,
+    "vis_512_px": 1855,
+    "vis_256_px": 624,
+    "vis_128_px": 273,
+    "min_gray_128": 66,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

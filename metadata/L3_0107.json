@@ -1,0 +1,48 @@
+{
+  "id": "L3_0107",
+  "legacy_id": "L008",
+  "image": "dataset/L3_完整构件/床/L3_0107.png",
+  "sidecar": "dataset/L3_完整构件/床/L3_0107.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "床",
+  "subtype": null,
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/architect/Bed-single-V.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_1696a_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0497",
+  "original_aspect": 0.4621,
+  "foreground_bbox": [
+    305,
+    64,
+    719,
+    960
+  ],
+  "foreground_area_ratio": 0.014328,
+  "transform_info": null,
+  "sha256": "5282871077db03ef1c035f33dcec5b44e11e216bce7e09aef2f635488ee94b54",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0405,
+    "vis_512_px": 4911,
+    "vis_256_px": 1736,
+    "vis_128_px": 641,
+    "min_gray_128": 76,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

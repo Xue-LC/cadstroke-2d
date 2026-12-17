@@ -1,0 +1,47 @@
+{
+  "id": "L3_0331",
+  "legacy_id": "DI182",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0331.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0331.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/separators.xml#Separator (Permanent Magnet)2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_021",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0452",
+  "original_aspect": 0.6685,
+  "foreground_bbox": [
+    212,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.023486,
+  "transform_info": null,
+  "sha256": "8496a3e1b367304a06c2edfa46039ccdeba9c898dcc6451e6f08acbcf1a6e60e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0459,
+    "vis_512_px": 6913,
+    "vis_256_px": 1874,
+    "vis_128_px": 791,
+    "min_gray_128": 38,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

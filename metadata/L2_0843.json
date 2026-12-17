@@ -1,0 +1,48 @@
+{
+  "id": "L2_0843",
+  "legacy_id": "LE0531",
+  "image": "dataset/L2_工程符号/电机符号/L2_0843.png",
+  "sidecar": "dataset/L2_工程符号/电机符号/L2_0843.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电机符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/motor-iso/Motor-DC.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_8ffd5_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1157",
+  "original_aspect": 0.3772,
+  "foreground_bbox": [
+    343,
+    64,
+    681,
+    960
+  ],
+  "foreground_area_ratio": 0.009925,
+  "transform_info": null,
+  "sha256": "6c5e00be04792d4a1c3c0486ef8dbad04558f874ab6e823071c71de1523a26d7",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0344,
+    "vis_512_px": 3070,
+    "vis_256_px": 1225,
+    "vis_128_px": 552,
+    "min_gray_128": 94,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

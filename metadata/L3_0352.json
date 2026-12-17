@@ -1,0 +1,48 @@
+{
+  "id": "L3_0352",
+  "legacy_id": "L023",
+  "image": "dataset/L3_完整构件/双开门/L3_0352.png",
+  "sidecar": "dataset/L3_完整构件/双开门/L3_0352.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "双开门",
+  "subtype": null,
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/doors/d1.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_55d8f_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0506",
+  "original_aspect": 1.9269,
+  "foreground_bbox": [
+    64,
+    279,
+    960,
+    744
+  ],
+  "foreground_area_ratio": 0.02554,
+  "transform_info": null,
+  "sha256": "c95121ec1d0c7eef11aea4a319edf7d84dd635fbef1a0a216899707fa6f2f925",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0643,
+    "vis_512_px": 7577,
+    "vis_256_px": 2366,
+    "vis_128_px": 791,
+    "min_gray_128": 23,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

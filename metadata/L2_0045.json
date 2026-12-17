@@ -1,0 +1,47 @@
+{
+  "id": "L2_0045",
+  "legacy_id": "S007",
+  "image": "dataset/L2_工程符号/索引详图符号/L2_0045.png",
+  "sidecar": "dataset/L2_工程符号/索引详图符号/L2_0045.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "索引详图符号",
+  "subtype": "单圈水平分格索引符",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "索引详图符号/S007_单圈水平分格索引符.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_22279_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0666",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.015021,
+  "transform_info": null,
+  "sha256": "6363d1cdc23254d50d4a024be25661f566f0668a9d62bfd6dac4c992683aa108",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0196,
+    "vis_512_px": 4634,
+    "vis_256_px": 1725,
+    "vis_128_px": 760,
+    "min_gray_128": 125,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

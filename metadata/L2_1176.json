@@ -1,0 +1,48 @@
+{
+  "id": "L2_1176",
+  "legacy_id": "AW64",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1176.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1176.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": "给排水阀件",
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/air_water/wt19.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_042",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0825",
+  "original_aspect": 2.3033,
+  "foreground_bbox": [
+    64,
+    317,
+    960,
+    706
+  ],
+  "foreground_area_ratio": 0.019534,
+  "transform_info": null,
+  "sha256": "f31658f1b414f602d86e60271b1d8a44667ecace8d7ea3c10381f9ea32234d7d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0588,
+    "vis_512_px": 6067,
+    "vis_256_px": 1857,
+    "vis_128_px": 625,
+    "min_gray_128": 23,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

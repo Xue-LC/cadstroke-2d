@@ -1,0 +1,47 @@
+{
+  "id": "L2_0805",
+  "legacy_id": "LE0393",
+  "image": "dataset/L2_工程符号/电子管符号/L2_0805.png",
+  "sidecar": "dataset/L2_工程符号/电子管符号/L2_0805.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电子管符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/electro-vacuum/evd8.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_78ac7_035",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1084",
+  "original_aspect": 0.4754,
+  "foreground_bbox": [
+    299,
+    64,
+    725,
+    960
+  ],
+  "foreground_area_ratio": 0.016555,
+  "transform_info": null,
+  "sha256": "dd5a152e5491d141732ec846780567573499706491506a41d419f8aef02a1245",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0455,
+    "vis_512_px": 5422,
+    "vis_256_px": 2042,
+    "vis_128_px": 827,
+    "min_gray_128": 100,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

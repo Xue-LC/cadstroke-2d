@@ -1,0 +1,47 @@
+{
+  "id": "L2_0986",
+  "legacy_id": "LE0171",
+  "image": "dataset/L2_工程符号/连接器符号/L2_0986.png",
+  "sidecar": "dataset/L2_工程符号/连接器符号/L2_0986.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "连接器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/connector-iso/Junction-down2.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_6b907_011",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0961",
+  "original_aspect": 1.9955,
+  "foreground_bbox": [
+    64,
+    287,
+    960,
+    736
+  ],
+  "foreground_area_ratio": 0.005391,
+  "transform_info": null,
+  "sha256": "57307e8af738eda4553fa4d3549583b6dafe693d2dfc1af9a1e0a7a6c95941a5",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0141,
+    "vis_512_px": 1834,
+    "vis_256_px": 718,
+    "vis_128_px": 346,
+    "min_gray_128": 110,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

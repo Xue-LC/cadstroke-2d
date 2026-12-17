@@ -1,0 +1,47 @@
+{
+  "id": "L2_1079",
+  "legacy_id": "Q144",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1079.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1079.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": "暖通设备",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Ventilation/Zipf-libs/07erwaermer.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0654",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.01289,
+  "transform_info": null,
+  "sha256": "063f69f76192ff681a19e4da1cf1b4e9138c415d2648041c47eb925e93903d10",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0168,
+    "vis_512_px": 4434,
+    "vis_256_px": 1620,
+    "vis_128_px": 658,
+    "min_gray_128": 71,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

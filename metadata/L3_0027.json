@@ -1,0 +1,47 @@
+{
+  "id": "L3_0027",
+  "legacy_id": "L018",
+  "image": "dataset/L3_完整构件/厨房水槽/L3_0027.png",
+  "sidecar": "dataset/L3_完整构件/厨房水槽/L3_0027.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "厨房水槽",
+  "subtype": null,
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/architect/Kitchen-sink-V.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_ca815_019",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0270",
+  "original_aspect": 1.9955,
+  "foreground_bbox": [
+    64,
+    287,
+    960,
+    736
+  ],
+  "foreground_area_ratio": 0.026444,
+  "transform_info": null,
+  "sha256": "eb99ea5a3dc7f8f4b609bf56b924c6ada2d2018a064e590dc9c8a03894133f1d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0689,
+    "vis_512_px": 8765,
+    "vis_256_px": 3185,
+    "vis_128_px": 1475,
+    "min_gray_128": 112,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 8,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

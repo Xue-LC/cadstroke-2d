@@ -1,0 +1,47 @@
+{
+  "id": "L2_1080",
+  "legacy_id": "Q145",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1080.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1080.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": "暖通设备",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Ventilation/Zipf-libs/08kuehler.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0654",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.015113,
+  "transform_info": null,
+  "sha256": "d281fd364446b1de541ca702ee4da15620b8ab7b9d8ee4295b2a66f96bea9ac5",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0197,
+    "vis_512_px": 5300,
+    "vis_256_px": 1904,
+    "vis_128_px": 796,
+    "min_gray_128": 71,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

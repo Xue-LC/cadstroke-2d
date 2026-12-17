@@ -1,0 +1,47 @@
+{
+  "id": "L3_0265",
+  "legacy_id": "DI068",
+  "image": "dataset/L3_完整构件/换热设备/L3_0265.png",
+  "sidecar": "dataset/L3_完整构件/换热设备/L3_0265.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "换热设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/heat_exchangers.xml#Thin-Film Evaporator",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_7c2f8_018",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0381",
+  "original_aspect": 0.6685,
+  "foreground_bbox": [
+    212,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.035764,
+  "transform_info": null,
+  "sha256": "640b989526bcc552526b2740272d654c53155e1c4caaba452e04333f923e53ed",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0699,
+    "vis_512_px": 10703,
+    "vis_256_px": 3178,
+    "vis_128_px": 1234,
+    "min_gray_128": 7,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

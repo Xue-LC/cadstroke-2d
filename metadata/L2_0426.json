@@ -1,0 +1,47 @@
+{
+  "id": "L2_0426",
+  "legacy_id": "LE0538",
+  "image": "dataset/L2_工程符号/光电元件符号/L2_0426.png",
+  "sidecar": "dataset/L2_工程符号/光电元件符号/L2_0426.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "光电元件符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/opto-iso/Optocouple-trans.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_766e3_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1163",
+  "original_aspect": 0.875,
+  "foreground_bbox": [
+    120,
+    64,
+    904,
+    960
+  ],
+  "foreground_area_ratio": 0.021637,
+  "transform_info": null,
+  "sha256": "e416866cd4f8e50dd596db06073e5827fe6914545d04e78ac0df9776946fe1b9",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0323,
+    "vis_512_px": 7552,
+    "vis_256_px": 2706,
+    "vis_128_px": 1164,
+    "min_gray_128": 58,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

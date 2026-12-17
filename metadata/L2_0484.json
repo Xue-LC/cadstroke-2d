@@ -1,0 +1,47 @@
+{
+  "id": "L2_0484",
+  "legacy_id": "E331",
+  "image": "dataset/L2_工程符号/开关符号/L2_0484.png",
+  "sidecar": "dataset/L2_工程符号/开关符号/L2_0484.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "开关符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/yobidasi/22bz1.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b89c6_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0631",
+  "original_aspect": 0.6987,
+  "foreground_bbox": [
+    199,
+    64,
+    825,
+    960
+  ],
+  "foreground_area_ratio": 0.011534,
+  "transform_info": null,
+  "sha256": "22a98ff2b71e688f6d2b9773dea10d1d23a83c80107bfcf8d912aacf74385eac",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0216,
+    "vis_512_px": 4094,
+    "vis_256_px": 1328,
+    "vis_128_px": 723,
+    "min_gray_128": 95,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

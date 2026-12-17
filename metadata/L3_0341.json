@@ -1,0 +1,47 @@
+{
+  "id": "L3_0341",
+  "legacy_id": "DI194",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0341.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0341.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/centrifuges.xml#Centrifuge (Separator Disc)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_031",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0459",
+  "original_aspect": 0.9096,
+  "foreground_bbox": [
+    104,
+    64,
+    919,
+    960
+  ],
+  "foreground_area_ratio": 0.0417,
+  "transform_info": null,
+  "sha256": "81ff561128c4a32094acaf5cb3d4095931950136ccc172ee204e4db41715a10c",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0599,
+    "vis_512_px": 12818,
+    "vis_256_px": 3435,
+    "vis_128_px": 1302,
+    "min_gray_128": 36,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

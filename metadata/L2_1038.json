@@ -1,0 +1,47 @@
+{
+  "id": "L2_1038",
+  "legacy_id": "AW01",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1038.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1038.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": null,
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/air_water/aw10.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0784",
+  "original_aspect": 0.6283,
+  "foreground_bbox": [
+    230,
+    64,
+    793,
+    960
+  ],
+  "foreground_area_ratio": 0.028219,
+  "transform_info": null,
+  "sha256": "14729c17f6b015e43fe5db1bf667022b62155825b606891a3b1f6269e94e6e43",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0587,
+    "vis_512_px": 8383,
+    "vis_256_px": 2456,
+    "vis_128_px": 904,
+    "min_gray_128": 11,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

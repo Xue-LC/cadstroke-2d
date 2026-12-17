@@ -1,0 +1,47 @@
+{
+  "id": "L2_0223",
+  "legacy_id": "S070",
+  "image": "dataset/L2_工程符号/机械制图符号/L2_0223.png",
+  "sidecar": "dataset/L2_工程符号/机械制图符号/L2_0223.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "机械制图",
+  "category": "机械制图符号",
+  "subtype": "旋转方向弧箭头符",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "机械工程符号/S070_旋转方向弧箭头符.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_998f5_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0708",
+  "original_aspect": 0.933,
+  "foreground_bbox": [
+    94,
+    64,
+    930,
+    960
+  ],
+  "foreground_area_ratio": 0.019537,
+  "transform_info": null,
+  "sha256": "6507d65801512cf2c98ff374c3eb5c84a0aede79afe8774692599b72e2502bd7",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0273,
+    "vis_512_px": 5689,
+    "vis_256_px": 1689,
+    "vis_128_px": 597,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

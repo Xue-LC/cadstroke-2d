@@ -1,0 +1,47 @@
+{
+  "id": "L3_0209",
+  "legacy_id": "DI089",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0209.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0209.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Half Pipe Mixing Vessel",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_018",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0398",
+  "original_aspect": 0.577,
+  "foreground_bbox": [
+    253,
+    64,
+    770,
+    960
+  ],
+  "foreground_area_ratio": 0.033158,
+  "transform_info": null,
+  "sha256": "4b1cd2b60a468c1b229be91cf895ad185cb8f09923cbff3a3b2dc3668ff132d7",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0751,
+    "vis_512_px": 9876,
+    "vis_256_px": 2895,
+    "vis_128_px": 1065,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

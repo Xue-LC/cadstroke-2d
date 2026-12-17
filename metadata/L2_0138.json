@@ -1,0 +1,48 @@
+{
+  "id": "L2_0138",
+  "legacy_id": "F021",
+  "image": "dataset/L2_工程符号/灯具符号/L2_0138.png",
+  "sidecar": "dataset/L2_工程符号/灯具符号/L2_0138.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "灯具符号",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/ExteriorLight.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_11cf6_038",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0637",
+  "original_aspect": 1.511,
+  "foreground_bbox": [
+    64,
+    215,
+    960,
+    808
+  ],
+  "foreground_area_ratio": 0.165756,
+  "transform_info": null,
+  "sha256": "89f535b246c4524a217d44c2974706c0a28556cee1c08563280a2af9935e4e3c",
+  "quality_metrics": {
+    "bbox_ink_density": 0.3271,
+    "vis_512_px": 43870,
+    "vis_256_px": 11276,
+    "vis_128_px": 2870,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

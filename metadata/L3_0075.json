@@ -1,0 +1,48 @@
+{
+  "id": "L3_0075",
+  "legacy_id": "Q026",
+  "image": "dataset/L3_完整构件/浴缸/L3_0075.png",
+  "sidecar": "dataset/L3_完整构件/浴缸/L3_0075.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "浴缸",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Bathroom/bath.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_cfbdc_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0085",
+  "original_aspect": 2.1695,
+  "foreground_bbox": [
+    64,
+    305,
+    960,
+    718
+  ],
+  "foreground_area_ratio": 0.019689,
+  "transform_info": null,
+  "sha256": "2cdad4d21e1e17a7a44b6b331c3ea5e43561ed98d2f731dbac99c2318c69716c",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0558,
+    "vis_512_px": 6400,
+    "vis_256_px": 2347,
+    "vis_128_px": 957,
+    "min_gray_128": 110,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

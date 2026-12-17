@@ -1,0 +1,47 @@
+{
+  "id": "L2_1074",
+  "legacy_id": "F048",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1074.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1074.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": "暖通风口",
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/Vent.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0085",
+  "original_aspect": 2.5239,
+  "foreground_bbox": [
+    64,
+    334,
+    960,
+    689
+  ],
+  "foreground_area_ratio": 0.108496,
+  "transform_info": null,
+  "sha256": "10db2b197384a123631982b713064e27f215c6b1aa14a1185ddd134fc7fb4080",
+  "quality_metrics": {
+    "bbox_ink_density": 0.3577,
+    "vis_512_px": 29400,
+    "vis_256_px": 7838,
+    "vis_128_px": 2146,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

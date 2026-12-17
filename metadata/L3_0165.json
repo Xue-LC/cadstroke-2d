@@ -1,0 +1,48 @@
+{
+  "id": "L3_0165",
+  "legacy_id": "QE142",
+  "image": "dataset/L3_完整构件/桌椅组/L3_0165.png",
+  "sidecar": "dataset/L3_完整构件/桌椅组/L3_0165.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌椅组",
+  "subtype": "办公桌椅组",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Furniture/wkstn70x100.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_6c4b1_016",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0490",
+  "original_aspect": 1.1532,
+  "foreground_bbox": [
+    64,
+    123,
+    960,
+    900
+  ],
+  "foreground_area_ratio": 0.056308,
+  "transform_info": null,
+  "sha256": "d27790e7852a206276b7862f44ddfc8d6fcf946b8ff193e3079a1079df7d6980",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0848,
+    "vis_512_px": 16955,
+    "vis_256_px": 5340,
+    "vis_128_px": 1933,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

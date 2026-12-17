@@ -1,0 +1,47 @@
+{
+  "id": "L2_1088",
+  "legacy_id": "L028",
+  "image": "dataset/L2_工程符号/燃气与供热符号/L2_1088.png",
+  "sidecar": "dataset/L2_工程符号/燃气与供热符号/L2_1088.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "燃气与供热符号",
+  "subtype": "燃气设备",
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/gasification/ga2.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_50c5d_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0837",
+  "original_aspect": 1.9955,
+  "foreground_bbox": [
+    64,
+    287,
+    960,
+    736
+  ],
+  "foreground_area_ratio": 0.014479,
+  "transform_info": null,
+  "sha256": "e80e9b270aadb79d22c0ec3a907e3a4c8b51bbfa08e190b9fa7567e813ff728b",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0377,
+    "vis_512_px": 4540,
+    "vis_256_px": 1745,
+    "vis_128_px": 888,
+    "min_gray_128": 125,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

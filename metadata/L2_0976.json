@@ -1,0 +1,47 @@
+{
+  "id": "L2_0976",
+  "legacy_id": "LE0160",
+  "image": "dataset/L2_工程符号/连接器符号/L2_0976.png",
+  "sidecar": "dataset/L2_工程符号/连接器符号/L2_0976.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "连接器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/connector-iso/Jack+contact.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_6b907_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0951",
+  "original_aspect": 1.3314,
+  "foreground_bbox": [
+    64,
+    175,
+    960,
+    848
+  ],
+  "foreground_area_ratio": 0.012202,
+  "transform_info": null,
+  "sha256": "b7b49c80a4e9931ad36d61da8a7687408f913f76e4512318fbaebc786b2686fa",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0212,
+    "vis_512_px": 3849,
+    "vis_256_px": 1486,
+    "vis_128_px": 723,
+    "min_gray_128": 99,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

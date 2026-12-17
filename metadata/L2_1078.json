@@ -1,0 +1,47 @@
+{
+  "id": "L2_1078",
+  "legacy_id": "Q143",
+  "image": "dataset/L2_工程符号/暖通空调符号/L2_1078.png",
+  "sidecar": "dataset/L2_工程符号/暖通空调符号/L2_1078.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "暖通空调符号",
+  "subtype": "暖通设备",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Ventilation/Zipf-libs/06schalld.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_8a11a_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0653",
+  "original_aspect": 2.3579,
+  "foreground_bbox": [
+    64,
+    322,
+    960,
+    702
+  ],
+  "foreground_area_ratio": 0.010561,
+  "transform_info": null,
+  "sha256": "08b72cf7b8146ca3940558b596c51ca4aaad6fa6def1f5a0ce4d88cf6b4f5bb0",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0325,
+    "vis_512_px": 2960,
+    "vis_256_px": 1288,
+    "vis_128_px": 500,
+    "min_gray_128": 122,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

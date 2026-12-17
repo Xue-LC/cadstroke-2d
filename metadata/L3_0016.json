@@ -1,0 +1,47 @@
+{
+  "id": "L3_0016",
+  "legacy_id": "F004",
+  "image": "dataset/L3_完整构件/空调与环控设备/L3_0016.png",
+  "sidecar": "dataset/L3_完整构件/空调与环控设备/L3_0016.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "办公与电器",
+  "category": "空调与环控设备",
+  "subtype": "空调",
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/AC.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_b9de5_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0203",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.278259,
+  "transform_info": null,
+  "sha256": "09ac96bc5181e0d464dff43ceaed55e00e50d24bd048b6d072acb633fe0a79c7",
+  "quality_metrics": {
+    "bbox_ink_density": 0.3634,
+    "vis_512_px": 75654,
+    "vis_256_px": 19683,
+    "vis_128_px": 5279,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

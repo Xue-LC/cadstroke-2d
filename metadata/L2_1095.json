@@ -1,0 +1,47 @@
+{
+  "id": "L2_1095",
+  "legacy_id": "QE184",
+  "image": "dataset/L2_工程符号/燃气与供热符号/L2_1095.png",
+  "sidecar": "dataset/L2_工程符号/燃气与供热符号/L2_1095.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "燃气与供热符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Oil Heating/Zipf-libs/kontrflbehael.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_50c5d_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0783",
+  "original_aspect": 0.2913,
+  "foreground_bbox": [
+    381,
+    64,
+    642,
+    960
+  ],
+  "foreground_area_ratio": 0.019306,
+  "transform_info": null,
+  "sha256": "3ab250e676ef9bde81a3e41ac8fea7e7946740e12e4471425c3187ee98d1f4ca",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0866,
+    "vis_512_px": 5773,
+    "vis_256_px": 1683,
+    "vis_128_px": 714,
+    "min_gray_128": 32,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

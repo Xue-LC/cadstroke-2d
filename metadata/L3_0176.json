@@ -1,0 +1,48 @@
+{
+  "id": "L3_0176",
+  "legacy_id": "DF033",
+  "image": "dataset/L3_完整构件/沙发/L3_0176.png",
+  "sidecar": "dataset/L3_完整构件/沙发/L3_0176.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "沙发",
+  "subtype": "单人沙发",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Sofa",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_9ffb4_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0345",
+  "original_aspect": 1.1242,
+  "foreground_bbox": [
+    64,
+    113,
+    960,
+    910
+  ],
+  "foreground_area_ratio": 0.036901,
+  "transform_info": null,
+  "sha256": "a7f1433cd3ce9aee213a8c4bb2a9c50384a77b40d6bc8f8dc4c253e04fbb84f3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0542,
+    "vis_512_px": 11039,
+    "vis_256_px": 2996,
+    "vis_128_px": 1346,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

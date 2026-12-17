@@ -1,0 +1,47 @@
+{
+  "id": "L3_0125",
+  "legacy_id": "AP002",
+  "image": "dataset/L3_完整构件/座椅/L3_0125.png",
+  "sidecar": "dataset/L3_完整构件/座椅/L3_0125.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "座椅",
+  "subtype": "扶手椅",
+  "source": "ArcadaPlanner",
+  "source_member": "armchair.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_354ac_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0285",
+  "original_aspect": 1.1743,
+  "foreground_bbox": [
+    64,
+    130,
+    960,
+    893
+  ],
+  "foreground_area_ratio": 0.033311,
+  "transform_info": null,
+  "sha256": "c7023395071ae4da37033bd4ef6cb5788e70bc52193b65d71265b01354fdc8e2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0511,
+    "vis_512_px": 9838,
+    "vis_256_px": 2913,
+    "vis_128_px": 1009,
+    "min_gray_128": 22,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

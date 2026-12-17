@@ -1,0 +1,48 @@
+{
+  "id": "L3_0051",
+  "legacy_id": "DF041",
+  "image": "dataset/L3_完整构件/坐便器/L3_0051.png",
+  "sidecar": "dataset/L3_完整构件/坐便器/L3_0051.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "坐便器",
+  "subtype": null,
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Toilet",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_e9365_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0352",
+  "original_aspect": 0.7489,
+  "foreground_bbox": [
+    176,
+    64,
+    847,
+    960
+  ],
+  "foreground_area_ratio": 0.056916,
+  "transform_info": null,
+  "sha256": "bc09f292965f8118099e8a3dff98c08a9b962a3972fce43173d5b0d10443ee89",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0993,
+    "vis_512_px": 16272,
+    "vis_256_px": 4514,
+    "vis_128_px": 1503,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

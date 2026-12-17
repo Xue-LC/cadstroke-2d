@@ -1,0 +1,48 @@
+{
+  "id": "L2_0035",
+  "legacy_id": "Q109",
+  "image": "dataset/L2_工程符号/指北针符号/L2_0035.png",
+  "sidecar": "dataset/L2_工程符号/指北针符号/L2_0035.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "指北针符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/north.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_0034f_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0648",
+  "original_aspect": 0.7422,
+  "foreground_bbox": [
+    179,
+    64,
+    844,
+    960
+  ],
+  "foreground_area_ratio": 0.011679,
+  "transform_info": null,
+  "sha256": "020af9208eb30c339c3f77cf30a38352297b26e3bbe2621ba58b6c09c18555fa",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0206,
+    "vis_512_px": 3938,
+    "vis_256_px": 1473,
+    "vis_128_px": 607,
+    "min_gray_128": 86,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 17,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

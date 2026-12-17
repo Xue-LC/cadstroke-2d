@@ -1,0 +1,48 @@
+{
+  "id": "L3_0287",
+  "legacy_id": "DI018",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0287.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0287.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Vertical Pump",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_016",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0368",
+  "original_aspect": 0.8192,
+  "foreground_bbox": [
+    145,
+    64,
+    879,
+    960
+  ],
+  "foreground_area_ratio": 0.026449,
+  "transform_info": null,
+  "sha256": "4367898d527235a38fb284a81f0009c69994586bde0cd0677333c18be8ed6359",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0422,
+    "vis_512_px": 8262,
+    "vis_256_px": 2477,
+    "vis_128_px": 896,
+    "min_gray_128": 13,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

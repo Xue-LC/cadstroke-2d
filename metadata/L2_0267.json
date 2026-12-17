@@ -1,0 +1,47 @@
+{
+  "id": "L2_0267",
+  "legacy_id": "LE0827",
+  "image": "dataset/L2_工程符号/机械运动学符号/L2_0267.png",
+  "sidecar": "dataset/L2_工程符号/机械运动学符号/L2_0267.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "机械制图",
+  "category": "机械运动学符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "kinetics/kin146.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_15101_043",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1378",
+  "original_aspect": 2.3212,
+  "foreground_bbox": [
+    64,
+    319,
+    960,
+    705
+  ],
+  "foreground_area_ratio": 0.026772,
+  "transform_info": null,
+  "sha256": "bcf165c454c1aedea205aee942c659c4022008a40dc40706512799a5d617c048",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0812,
+    "vis_512_px": 7937,
+    "vis_256_px": 2610,
+    "vis_128_px": 965,
+    "min_gray_128": 5,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

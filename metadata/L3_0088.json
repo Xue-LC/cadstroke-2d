@@ -1,0 +1,47 @@
+{
+  "id": "L3_0088",
+  "legacy_id": "DF027",
+  "image": "dataset/L3_完整构件/淋浴间/L3_0088.png",
+  "sidecar": "dataset/L3_完整构件/淋浴间/L3_0088.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "淋浴间",
+  "subtype": null,
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Shower2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_29d6d_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0232",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.049026,
+  "transform_info": null,
+  "sha256": "23c6a3194898684516837b0cdb254273c1d990f81160520ad5ce54107f6b2e25",
+  "quality_metrics": {
+    "bbox_ink_density": 0.064,
+    "vis_512_px": 14689,
+    "vis_256_px": 4426,
+    "vis_128_px": 1771,
+    "min_gray_128": 31,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

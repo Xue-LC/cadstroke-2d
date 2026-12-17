@@ -1,0 +1,47 @@
+{
+  "id": "L3_0178",
+  "legacy_id": "Q067",
+  "image": "dataset/L3_完整构件/钢琴/L3_0178.png",
+  "sidecar": "dataset/L3_完整构件/钢琴/L3_0178.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "钢琴",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Furniture/upright.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_3b4d6_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0261",
+  "original_aspect": 2.2569,
+  "foreground_bbox": [
+    64,
+    313,
+    960,
+    710
+  ],
+  "foreground_area_ratio": 0.0243,
+  "transform_info": null,
+  "sha256": "842edd45e53ae1a03b53fc28fae71e5734d6e9cefbc7778bd3d3e8de42c1cd85",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0716,
+    "vis_512_px": 8142,
+    "vis_256_px": 2885,
+    "vis_128_px": 1007,
+    "min_gray_128": 126,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

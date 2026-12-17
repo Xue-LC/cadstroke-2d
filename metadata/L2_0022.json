@@ -1,0 +1,47 @@
+{
+  "id": "L2_0022",
+  "legacy_id": "S036",
+  "image": "dataset/L2_工程符号/尺寸标注符号/L2_0022.png",
+  "sidecar": "dataset/L2_工程符号/尺寸标注符号/L2_0022.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "尺寸标注符号",
+  "subtype": "45度粗斜短线尺寸线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "尺寸标注符号/S036_45度粗斜短线尺寸线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_22881_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0688",
+  "original_aspect": 2.6509,
+  "foreground_bbox": [
+    64,
+    343,
+    960,
+    681
+  ],
+  "foreground_area_ratio": 0.007933,
+  "transform_info": null,
+  "sha256": "fc384da3c0228afaf605d91b72af942493203d9c55f0e8a947e6b19fac442b13",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0275,
+    "vis_512_px": 2539,
+    "vis_256_px": 962,
+    "vis_128_px": 452,
+    "min_gray_128": 3,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

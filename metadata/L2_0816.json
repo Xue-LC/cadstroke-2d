@@ -1,0 +1,47 @@
+{
+  "id": "L2_0816",
+  "legacy_id": "LE0121",
+  "image": "dataset/L2_工程符号/电容符号/L2_0816.png",
+  "sidecar": "dataset/L2_工程符号/电容符号/L2_0816.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电容符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/capacitor-iso/Crystal.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_5f75d_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0924",
+  "original_aspect": 0.4732,
+  "foreground_bbox": [
+    300,
+    64,
+    724,
+    960
+  ],
+  "foreground_area_ratio": 0.008666,
+  "transform_info": null,
+  "sha256": "d4983a05fc0ecf8a8284f7770fd8adb8fcb37dbd341fe18bb9b200ada775de40",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0239,
+    "vis_512_px": 2475,
+    "vis_256_px": 1080,
+    "vis_128_px": 464,
+    "min_gray_128": 137,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

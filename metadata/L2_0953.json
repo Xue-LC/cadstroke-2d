@@ -1,0 +1,47 @@
+{
+  "id": "L2_0953",
+  "legacy_id": "LE0619",
+  "image": "dataset/L2_工程符号/继电器符号/L2_0953.png",
+  "sidecar": "dataset/L2_工程符号/继电器符号/L2_0953.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "继电器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/relay/n4.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_25fad_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1230",
+  "original_aspect": 1.8248,
+  "foreground_bbox": [
+    64,
+    266,
+    960,
+    757
+  ],
+  "foreground_area_ratio": 0.035798,
+  "transform_info": null,
+  "sha256": "7236a9916f8c588e0d0c49fddb2745737cc80c53893ff64d6e44c0deddfea28b",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0853,
+    "vis_512_px": 11390,
+    "vis_256_px": 3274,
+    "vis_128_px": 1273,
+    "min_gray_128": 13,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L3_0037",
+  "legacy_id": "Q100",
+  "image": "dataset/L3_完整构件/厨房水槽/L3_0037.png",
+  "sidecar": "dataset/L3_完整构件/厨房水槽/L3_0037.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "厨房水槽",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Kitchen/Sinks/SBSDgen.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_ca815_011",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0270",
+  "original_aspect": 1.8863,
+  "foreground_bbox": [
+    64,
+    274,
+    960,
+    749
+  ],
+  "foreground_area_ratio": 0.025764,
+  "transform_info": null,
+  "sha256": "9af8d2398025bd1157be009b1726d8e0263b4f43136df114ea06ad99736a1eb3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0635,
+    "vis_512_px": 8254,
+    "vis_256_px": 3052,
+    "vis_128_px": 1379,
+    "min_gray_128": 136,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 11,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

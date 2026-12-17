@@ -1,0 +1,47 @@
+{
+  "id": "L3_0268",
+  "legacy_id": "DI167",
+  "image": "dataset/L3_完整构件/搅拌与混合设备/L3_0268.png",
+  "sidecar": "dataset/L3_完整构件/搅拌与混合设备/L3_0268.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "搅拌与混合设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/mixers.xml#In-Line Rotary Mixer",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_d8b34_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0445",
+  "original_aspect": 1.8863,
+  "foreground_bbox": [
+    64,
+    274,
+    960,
+    749
+  ],
+  "foreground_area_ratio": 0.033582,
+  "transform_info": null,
+  "sha256": "beb3e1d764b9b03b89dcf57efc4de60d3232c1c70bf4c497b4ce313e2ae6e7ce",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0827,
+    "vis_512_px": 10177,
+    "vis_256_px": 3209,
+    "vis_128_px": 1201,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

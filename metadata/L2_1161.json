@@ -1,0 +1,47 @@
+{
+  "id": "L2_1161",
+  "legacy_id": "DI311",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1161.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1161.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/piping.xml#T-Type Strainer",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_066",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0776",
+  "original_aspect": 0.5949,
+  "foreground_bbox": [
+    245,
+    64,
+    778,
+    960
+  ],
+  "foreground_area_ratio": 0.042119,
+  "transform_info": null,
+  "sha256": "755d0a0549492477ba866e3962816f3a86afd0c22123d4d06ed71b6d726b02ef",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0925,
+    "vis_512_px": 11801,
+    "vis_256_px": 3265,
+    "vis_128_px": 875,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

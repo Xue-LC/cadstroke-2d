@@ -1,0 +1,48 @@
+{
+  "id": "L1_0019",
+  "legacy_id": "P127",
+  "image": "dataset/L1_基础笔画/剖面填充纹样/L1_0019.png",
+  "sidecar": "dataset/L1_基础笔画/剖面填充纹样/L1_0019.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "剖面填充纹样",
+  "subtype": "鱼鳞弧形瓦片纹样",
+  "source": "ParametricPrimitives",
+  "source_member": "剖面填充纹样/P127_l1_hatch_scales.dxf",
+  "license": "CC0-1.0 (参数化基础几何笔画自绘，非正式工程图纸扫描)",
+  "license_tier": "main",
+  "geometry_features": [
+    "矩形",
+    "圆弧阵"
+  ],
+  "template_id": "l1_hatch_scales",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0167",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.084876,
+  "transform_info": null,
+  "sha256": "84f3cfd2107d81a561390c884eda10211aef80280ca39456fd4201e21821d34e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1109,
+    "vis_512_px": 25438,
+    "vis_256_px": 7204,
+    "vis_128_px": 2409,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

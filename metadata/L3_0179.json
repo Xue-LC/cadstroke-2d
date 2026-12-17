@@ -1,0 +1,47 @@
+{
+  "id": "L3_0179",
+  "legacy_id": "DF020",
+  "image": "dataset/L3_完整构件/钢琴/L3_0179.png",
+  "sidecar": "dataset/L3_完整构件/钢琴/L3_0179.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "钢琴",
+  "subtype": "三角钢琴",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Piano",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_3b4d6_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0335",
+  "original_aspect": 0.9431,
+  "foreground_bbox": [
+    89,
+    64,
+    934,
+    960
+  ],
+  "foreground_area_ratio": 0.047523,
+  "transform_info": null,
+  "sha256": "b7ad49f7e99e40687541ade44bc29afcf05d8025057e4a6e743e3737058a2ee0",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0658,
+    "vis_512_px": 13985,
+    "vis_256_px": 4144,
+    "vis_128_px": 1448,
+    "min_gray_128": 19,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

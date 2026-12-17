@@ -1,0 +1,48 @@
+{
+  "id": "L3_0278",
+  "legacy_id": "DI009",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0278.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0278.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Horizontal Pump",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0360",
+  "original_aspect": 1.3849,
+  "foreground_bbox": [
+    64,
+    188,
+    960,
+    835
+  ],
+  "foreground_area_ratio": 0.024911,
+  "transform_info": null,
+  "sha256": "53ca73824027a5b7103251ecce18bf824bd09b11b2a7bb6c2680cc2ffa802bd6",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0451,
+    "vis_512_px": 7829,
+    "vis_256_px": 2141,
+    "vis_128_px": 805,
+    "min_gray_128": 22,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_0178",
+  "legacy_id": "E185",
+  "image": "dataset/L2_工程符号/电气布线符号/L2_0178.png",
+  "sidecar": "dataset/L2_工程符号/电气布线符号/L2_0178.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "电气布线符号",
+  "subtype": "接线盒",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/kansen/01ban1.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_04ad8_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0570",
+  "original_aspect": 1.7708,
+  "foreground_bbox": [
+    64,
+    259,
+    960,
+    765
+  ],
+  "foreground_area_ratio": 0.010787,
+  "transform_info": null,
+  "sha256": "70de52da3c9226c6414ab813025269019883105846c2aa710b32365ea63b366b",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0249,
+    "vis_512_px": 3158,
+    "vis_256_px": 1350,
+    "vis_128_px": 454,
+    "min_gray_128": 110,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

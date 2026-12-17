@@ -1,0 +1,47 @@
+{
+  "id": "L3_0102",
+  "legacy_id": "QE155",
+  "image": "dataset/L3_完整构件/灶台/L3_0102.png",
+  "sidecar": "dataset/L3_完整构件/灶台/L3_0102.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "灶台",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Kitchen/Cookers/znsi_mwcombi.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_69118_013",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0491",
+  "original_aspect": 1.3215,
+  "foreground_bbox": [
+    64,
+    173,
+    960,
+    851
+  ],
+  "foreground_area_ratio": 0.051557,
+  "transform_info": null,
+  "sha256": "cd56246bc293b3cda382372daa3a6bb62e6024c8b71cb5aed90f491a269d0e00",
+  "quality_metrics": {
+    "bbox_ink_density": 0.089,
+    "vis_512_px": 15435,
+    "vis_256_px": 4744,
+    "vis_128_px": 1698,
+    "min_gray_128": 41,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

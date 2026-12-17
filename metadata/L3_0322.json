@@ -1,0 +1,47 @@
+{
+  "id": "L3_0322",
+  "legacy_id": "DI165",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0322.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0322.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/filters.xml#Press Filter",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0444",
+  "original_aspect": 1.9823,
+  "foreground_bbox": [
+    64,
+    286,
+    960,
+    738
+  ],
+  "foreground_area_ratio": 0.039935,
+  "transform_info": null,
+  "sha256": "1fc125d1f16accf820b25f6a4f1134b37eae71456c3541e59380740d7482997a",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1034,
+    "vis_512_px": 11990,
+    "vis_256_px": 3788,
+    "vis_128_px": 1432,
+    "min_gray_128": 26,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 6,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

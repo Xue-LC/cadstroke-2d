@@ -1,0 +1,48 @@
+{
+  "id": "L2_0846",
+  "legacy_id": "LE0534",
+  "image": "dataset/L2_工程符号/电机符号/L2_0846.png",
+  "sidecar": "dataset/L2_工程符号/电机符号/L2_0846.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电机符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/motor/gen3.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_8ffd5_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1160",
+  "original_aspect": 0.8404,
+  "foreground_bbox": [
+    135,
+    64,
+    888,
+    960
+  ],
+  "foreground_area_ratio": 0.029491,
+  "transform_info": null,
+  "sha256": "54e919b9b587bc9458bea714cd43c0c6aa86a654fd852e241d378b701b4d4fd6",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0458,
+    "vis_512_px": 9226,
+    "vis_256_px": 2824,
+    "vis_128_px": 1147,
+    "min_gray_128": 20,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

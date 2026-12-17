@@ -1,0 +1,48 @@
+{
+  "id": "L3_0134",
+  "legacy_id": "AP022",
+  "image": "dataset/L3_完整构件/柜架/L3_0134.png",
+  "sidecar": "dataset/L3_完整构件/柜架/L3_0134.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "柜架",
+  "subtype": "敞开挂衣柜",
+  "source": "ArcadaPlanner",
+  "source_member": "drawer.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_e5fe8_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0301",
+  "original_aspect": 1.0769,
+  "foreground_bbox": [
+    64,
+    96,
+    960,
+    928
+  ],
+  "foreground_area_ratio": 0.126559,
+  "transform_info": null,
+  "sha256": "ec5ce52485b80fe5e0067c9c47fcaa0d9de46dde10708714ec2f05cdf3774697",
+  "quality_metrics": {
+    "bbox_ink_density": 0.178,
+    "vis_512_px": 37527,
+    "vis_256_px": 11050,
+    "vis_128_px": 3991,
+    "min_gray_128": 11,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

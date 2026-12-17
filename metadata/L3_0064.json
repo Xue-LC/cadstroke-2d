@@ -1,0 +1,48 @@
+{
+  "id": "L3_0064",
+  "legacy_id": "AP004",
+  "image": "dataset/L3_完整构件/洗手盆/L3_0064.png",
+  "sidecar": "dataset/L3_完整构件/洗手盆/L3_0064.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "洗手盆",
+  "subtype": "半圆台盆",
+  "source": "ArcadaPlanner",
+  "source_member": "bathroomSink.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95501_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0287",
+  "original_aspect": 1.1621,
+  "foreground_bbox": [
+    64,
+    126,
+    960,
+    897
+  ],
+  "foreground_area_ratio": 0.041103,
+  "transform_info": null,
+  "sha256": "ff0d9d4c0dd4a177a8fb1b701a464ca22024401630e5eeca4d162287cf72a492",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0624,
+    "vis_512_px": 12267,
+    "vis_256_px": 3923,
+    "vis_128_px": 1409,
+    "min_gray_128": 26,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

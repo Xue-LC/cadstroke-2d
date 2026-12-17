@@ -1,0 +1,47 @@
+{
+  "id": "L3_0238",
+  "legacy_id": "DI122",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0238.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0238.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Vessel (Dished Bottom, Surface Indication)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_047",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0425",
+  "original_aspect": 0.4598,
+  "foreground_bbox": [
+    306,
+    64,
+    718,
+    960
+  ],
+  "foreground_area_ratio": 0.023378,
+  "transform_info": null,
+  "sha256": "100e0ca436c985e156f55e8a7242fa2b656f17fb8040e07594c6e8b418e3731d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0664,
+    "vis_512_px": 7197,
+    "vis_256_px": 2325,
+    "vis_128_px": 840,
+    "min_gray_128": 22,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

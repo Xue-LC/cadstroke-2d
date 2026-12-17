@@ -1,0 +1,48 @@
+{
+  "id": "L3_0394",
+  "legacy_id": "S062",
+  "image": "dataset/L3_完整构件/洞口/L3_0394.png",
+  "sidecar": "dataset/L3_完整构件/洞口/L3_0394.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "洞口",
+  "subtype": "排水明沟格栅段",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "洞口井道标记/S062_排水明沟格栅段.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72d03_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0006",
+  "original_aspect": 3.0897,
+  "foreground_bbox": [
+    64,
+    367,
+    960,
+    657
+  ],
+  "foreground_area_ratio": 0.018669,
+  "transform_info": null,
+  "sha256": "9b1fde525dc34c73b3ff6420fb89bc42343a2bee6bc38c7caaacf93f49373def",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0753,
+    "vis_512_px": 6468,
+    "vis_256_px": 2434,
+    "vis_128_px": 1060,
+    "min_gray_128": 105,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

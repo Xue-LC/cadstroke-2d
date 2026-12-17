@@ -1,0 +1,48 @@
+{
+  "id": "L3_0145",
+  "legacy_id": "DF010",
+  "image": "dataset/L3_完整构件/桌台/L3_0145.png",
+  "sidecar": "dataset/L3_完整构件/桌台/L3_0145.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌台",
+  "subtype": "转角办公桌",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Desk Corner",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_5300a_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0328",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.026051,
+  "transform_info": null,
+  "sha256": "7937eb693ee65e07067ca0df6c5fe2636bb4229e583773a10cf793b258ac3637",
+  "quality_metrics": {
+    "bbox_ink_density": 0.034,
+    "vis_512_px": 7825,
+    "vis_256_px": 2079,
+    "vis_128_px": 942,
+    "min_gray_128": 27,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

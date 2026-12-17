@@ -1,0 +1,48 @@
+{
+  "id": "L2_0401",
+  "legacy_id": "QE083",
+  "image": "dataset/L2_工程符号/消防工程符号/L2_0401.png",
+  "sidecar": "dataset/L2_工程符号/消防工程符号/L2_0401.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "消防工程",
+  "category": "消防工程符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/shouka/11sgb.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_e66fb_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0554",
+  "original_aspect": 1.9867,
+  "foreground_bbox": [
+    64,
+    286,
+    960,
+    737
+  ],
+  "foreground_area_ratio": 0.045135,
+  "transform_info": null,
+  "sha256": "1517aac43bfe5c44d32118afc5f3bb4ab69cd4762a4548a731818afce8eaa297",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1171,
+    "vis_512_px": 13826,
+    "vis_256_px": 3894,
+    "vis_128_px": 1386,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

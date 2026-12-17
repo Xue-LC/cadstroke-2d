@@ -1,0 +1,47 @@
+{
+  "id": "L2_1001",
+  "legacy_id": "E091",
+  "image": "dataset/L2_工程符号/防雷接地符号/L2_1001.png",
+  "sidecar": "dataset/L2_工程符号/防雷接地符号/L2_1001.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "防雷接地符号",
+  "subtype": "接地",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/haisen/21stt.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_f5846_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0534",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.017324,
+  "transform_info": null,
+  "sha256": "e46dff1dc9d5277b6a24dd195d11f62775f6a20c40a2ede93c82c30d1cf309b3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0226,
+    "vis_512_px": 5261,
+    "vis_256_px": 1998,
+    "vis_128_px": 946,
+    "min_gray_128": 137,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

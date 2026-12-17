@@ -1,0 +1,48 @@
+{
+  "id": "L3_0143",
+  "legacy_id": "AP031",
+  "image": "dataset/L3_完整构件/桌台/L3_0143.png",
+  "sidecar": "dataset/L3_完整构件/桌台/L3_0143.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌台",
+  "subtype": "床头边柜",
+  "source": "ArcadaPlanner",
+  "source_member": "noptiera.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_5300a_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0309",
+  "original_aspect": 1.2967,
+  "foreground_bbox": [
+    64,
+    166,
+    960,
+    857
+  ],
+  "foreground_area_ratio": 0.053437,
+  "transform_info": null,
+  "sha256": "de806cdb0d2697681f34386eba7247ac4e99013c4abb4d6944616d1497dcd29b",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0905,
+    "vis_512_px": 15310,
+    "vis_256_px": 4724,
+    "vis_128_px": 1571,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

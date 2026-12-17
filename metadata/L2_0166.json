@@ -1,0 +1,47 @@
+{
+  "id": "L2_0166",
+  "legacy_id": "E085",
+  "image": "dataset/L2_工程符号/电气布线符号/L2_0166.png",
+  "sidecar": "dataset/L2_工程符号/电气布线符号/L2_0166.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "电气布线符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/haisen/03tr.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_04ad8_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0531",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.008972,
+  "transform_info": null,
+  "sha256": "95b2fe5aaf2f0d1271904e82c3753c92346647f23cf5921ed1de082eb5514060",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0117,
+    "vis_512_px": 2886,
+    "vis_256_px": 1184,
+    "vis_128_px": 553,
+    "min_gray_128": 73,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

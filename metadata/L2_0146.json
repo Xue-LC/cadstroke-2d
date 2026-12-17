@@ -1,0 +1,48 @@
+{
+  "id": "L2_0146",
+  "legacy_id": "LE0494",
+  "image": "dataset/L2_工程符号/灯具符号/L2_0146.png",
+  "sidecar": "dataset/L2_工程符号/灯具符号/L2_0146.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "灯具符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/lamp-iso/Neon.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_11cf6_046",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1141",
+  "original_aspect": 0.8002,
+  "foreground_bbox": [
+    153,
+    64,
+    870,
+    960
+  ],
+  "foreground_area_ratio": 0.016032,
+  "transform_info": null,
+  "sha256": "5c30d8d3069c82fecf654bc7259a50fd876f375f938a48a65997dbaa66e32cdd",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0262,
+    "vis_512_px": 5682,
+    "vis_256_px": 1993,
+    "vis_128_px": 775,
+    "min_gray_128": 114,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

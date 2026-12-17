@@ -1,0 +1,47 @@
+{
+  "id": "L3_0092",
+  "legacy_id": "Q076",
+  "image": "dataset/L3_完整构件/灶台/L3_0092.png",
+  "sidecar": "dataset/L3_完整构件/灶台/L3_0092.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "灶台",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Interior/Kitchen/Cookers/AEG75300.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_69118_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0265",
+  "original_aspect": 1.5664,
+  "foreground_bbox": [
+    64,
+    226,
+    960,
+    798
+  ],
+  "foreground_area_ratio": 0.040769,
+  "transform_info": null,
+  "sha256": "ad0b84eb9535bb24dfdcdd3be169ed423ff9fabb8018d8776aa05d658948d3dd",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0834,
+    "vis_512_px": 12993,
+    "vis_256_px": 4813,
+    "vis_128_px": 2053,
+    "min_gray_128": 84,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 8,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_1007",
+  "legacy_id": "LE0469",
+  "image": "dataset/L2_工程符号/防雷接地符号/L2_1007.png",
+  "sidecar": "dataset/L2_工程符号/防雷接地符号/L2_1007.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "防雷接地符号",
+  "subtype": "接地",
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/grounding-iso/Terminal-Earth.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_f5846_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1129",
+  "original_aspect": 0.6674,
+  "foreground_bbox": [
+    213,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.008135,
+  "transform_info": null,
+  "sha256": "899d487362bbf3b4d051a95f0f8fdfe5c5775a60dee413d616b34cc7b8a5a9fa",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0159,
+    "vis_512_px": 2809,
+    "vis_256_px": 1066,
+    "vis_128_px": 442,
+    "min_gray_128": 133,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

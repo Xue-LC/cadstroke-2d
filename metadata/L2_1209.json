@@ -1,0 +1,48 @@
+{
+  "id": "L2_1209",
+  "legacy_id": "DI028",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1209.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1209.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Check Valve 2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_015",
+  "is_independent_template": false,
+  "keep_reason": "工程方向/镜像变体(与V6_DI027关联同一模板)",
+  "split": "train",
+  "split_group_id": "CL0716",
+  "original_aspect": 1.5802,
+  "foreground_bbox": [
+    64,
+    228,
+    960,
+    795
+  ],
+  "foreground_area_ratio": 0.016792,
+  "transform_info": null,
+  "sha256": "86911905841f8ccb2c97e5cfee2da491374eb04d01c8d14028f2d0e830a1a700",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0347,
+    "vis_512_px": 5051,
+    "vis_256_px": 1518,
+    "vis_128_px": 567,
+    "min_gray_128": 5,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

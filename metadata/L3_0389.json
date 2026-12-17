@@ -1,0 +1,48 @@
+{
+  "id": "L3_0389",
+  "legacy_id": "DF034",
+  "image": "dataset/L3_完整构件/楼梯/L3_0389.png",
+  "sidecar": "dataset/L3_完整构件/楼梯/L3_0389.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "楼梯",
+  "subtype": "旋转楼梯",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Spiral Stairs",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95a6a_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0346",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.052185,
+  "transform_info": null,
+  "sha256": "c85da8c81117c6d67c46dfac212c97dc2fa9051fee5c71796ee1a16a9a2e6fae",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0682,
+    "vis_512_px": 15170,
+    "vis_256_px": 4308,
+    "vis_128_px": 1659,
+    "min_gray_128": 11,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

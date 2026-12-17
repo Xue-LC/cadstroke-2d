@@ -1,0 +1,48 @@
+{
+  "id": "L3_0080",
+  "legacy_id": "DF001",
+  "image": "dataset/L3_完整构件/浴缸/L3_0080.png",
+  "sidecar": "dataset/L3_完整构件/浴缸/L3_0080.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "浴缸",
+  "subtype": "矩形浴缸",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Bathtub",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_cfbdc_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0321",
+  "original_aspect": 2.9474,
+  "foreground_bbox": [
+    64,
+    360,
+    960,
+    664
+  ],
+  "foreground_area_ratio": 0.031391,
+  "transform_info": null,
+  "sha256": "4c7c52e51c6a30713fbbe0024e8e05c75326f866d8f416ca67f90a8f9af8f84f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1208,
+    "vis_512_px": 9398,
+    "vis_256_px": 2476,
+    "vis_128_px": 939,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

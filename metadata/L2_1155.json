@@ -1,0 +1,47 @@
+{
+  "id": "L2_1155",
+  "legacy_id": "DI299",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1155.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1155.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/piping.xml#Hose Connection",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_060",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0770",
+  "original_aspect": 0.9989,
+  "foreground_bbox": [
+    64,
+    64,
+    959,
+    960
+  ],
+  "foreground_area_ratio": 0.051828,
+  "transform_info": null,
+  "sha256": "9e2a672bfade80f71bd2120efbbc09563efaba673edf5fe41e7d83a9217a8920",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0678,
+    "vis_512_px": 14027,
+    "vis_256_px": 3724,
+    "vis_128_px": 1094,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

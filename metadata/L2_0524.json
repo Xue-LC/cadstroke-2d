@@ -1,0 +1,47 @@
+{
+  "id": "L2_0524",
+  "legacy_id": "LE0741",
+  "image": "dataset/L2_工程符号/晶体管符号/L2_0524.png",
+  "sidecar": "dataset/L2_工程符号/晶体管符号/L2_0524.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "晶体管符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/transistor/vt10.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_e044a_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1318",
+  "original_aspect": 1.6593,
+  "foreground_bbox": [
+    64,
+    242,
+    960,
+    782
+  ],
+  "foreground_area_ratio": 0.018038,
+  "transform_info": null,
+  "sha256": "8aa61cbb9b6a21511fb78d0dbb4a2eacf0d8e15465c60365265cce07c3b4101e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0391,
+    "vis_512_px": 5319,
+    "vis_256_px": 1595,
+    "vis_128_px": 582,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

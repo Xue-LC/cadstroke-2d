@@ -1,0 +1,47 @@
+{
+  "id": "L3_0090",
+  "legacy_id": "L015",
+  "image": "dataset/L3_完整构件/灶台/L3_0090.png",
+  "sidecar": "dataset/L3_完整构件/灶台/L3_0090.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "灶台",
+  "subtype": null,
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/architect/Kitchen-cooker-V.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_69118_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0503",
+  "original_aspect": 0.9609,
+  "foreground_bbox": [
+    81,
+    64,
+    942,
+    960
+  ],
+  "foreground_area_ratio": 0.028757,
+  "transform_info": null,
+  "sha256": "8dd1132c759c4288fb28d293e0f68c86b658b93dfaa4b2a2e58feac492f56b59",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0391,
+    "vis_512_px": 9050,
+    "vis_256_px": 3474,
+    "vis_128_px": 1305,
+    "min_gray_128": 114,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

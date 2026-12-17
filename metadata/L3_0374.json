@@ -1,0 +1,48 @@
+{
+  "id": "L3_0374",
+  "legacy_id": "F025",
+  "image": "dataset/L3_完整构件/普通窗/L3_0374.png",
+  "sidecar": "dataset/L3_完整构件/普通窗/L3_0374.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "普通窗",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/JalousieWindow.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72549_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0204",
+  "original_aspect": 5.8182,
+  "foreground_bbox": [
+    64,
+    435,
+    960,
+    589
+  ],
+  "foreground_area_ratio": 0.08377,
+  "transform_info": null,
+  "sha256": "ba14a5788cf173c784ebba0b3d3452ee8ff3b300e6b61e5a62c13719dba04079",
+  "quality_metrics": {
+    "bbox_ink_density": 0.6366,
+    "vis_512_px": 23231,
+    "vis_256_px": 6134,
+    "vis_128_px": 1699,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": true,
+    "cc_256": 6,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

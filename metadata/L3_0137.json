@@ -1,0 +1,48 @@
+{
+  "id": "L3_0137",
+  "legacy_id": "DF005",
+  "image": "dataset/L3_完整构件/柜架/L3_0137.png",
+  "sidecar": "dataset/L3_完整构件/柜架/L3_0137.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "柜架",
+  "subtype": "书柜",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Bookcase",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_e5fe8_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0006",
+  "original_aspect": 3.9127,
+  "foreground_bbox": [
+    64,
+    397,
+    960,
+    626
+  ],
+  "foreground_area_ratio": 0.048892,
+  "transform_info": null,
+  "sha256": "7aa4786d2f019bb8ac3807554a4d25ef2540c4451713b8c3eb2f30c310965cf4",
+  "quality_metrics": {
+    "bbox_ink_density": 0.2499,
+    "vis_512_px": 14301,
+    "vis_256_px": 4099,
+    "vis_128_px": 1454,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

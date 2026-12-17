@@ -1,0 +1,47 @@
+{
+  "id": "L2_0895",
+  "legacy_id": "LE0569",
+  "image": "dataset/L2_工程符号/电源符号/L2_0895.png",
+  "sidecar": "dataset/L2_工程符号/电源符号/L2_0895.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电源符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/power-iso/Fuse.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b7715_018",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL1187",
+  "original_aspect": 0.3359,
+  "foreground_bbox": [
+    361,
+    64,
+    662,
+    960
+  ],
+  "foreground_area_ratio": 0.009735,
+  "transform_info": null,
+  "sha256": "4c8d525d11e8fb497f0aa220c16007204d2a85caf3f1d28162208843f1604288",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0379,
+    "vis_512_px": 3262,
+    "vis_256_px": 1272,
+    "vis_128_px": 428,
+    "min_gray_128": 112,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "L2_1201",
+  "legacy_id": "DI020",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1201.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1201.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Back Pressure Regulator 1",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0710",
+  "original_aspect": 1.0419,
+  "foreground_bbox": [
+    64,
+    82,
+    960,
+    942
+  ],
+  "foreground_area_ratio": 0.038948,
+  "transform_info": null,
+  "sha256": "e650c55d41a22da68d823fa05e4c6447dc1c8fc4482754f8d3abee2d625c0bb6",
+  "quality_metrics": {
+    "bbox_ink_density": 0.053,
+    "vis_512_px": 11634,
+    "vis_256_px": 3304,
+    "vis_128_px": 1285,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

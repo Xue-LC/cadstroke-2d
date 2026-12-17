@@ -1,0 +1,47 @@
+{
+  "id": "L3_0129",
+  "legacy_id": "AP013",
+  "image": "dataset/L3_完整构件/座椅/L3_0129.png",
+  "sidecar": "dataset/L3_完整构件/座椅/L3_0129.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "座椅",
+  "subtype": "简约靠背椅",
+  "source": "ArcadaPlanner",
+  "source_member": "chair-3.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_354ac_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0293",
+  "original_aspect": 0.6395,
+  "foreground_bbox": [
+    225,
+    64,
+    798,
+    960
+  ],
+  "foreground_area_ratio": 0.067628,
+  "transform_info": null,
+  "sha256": "b37a8735ae3c1e695b378d79334719c250a8cefbab68324282ab1c8656624c9a",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1381,
+    "vis_512_px": 20232,
+    "vis_256_px": 5652,
+    "vis_128_px": 1996,
+    "min_gray_128": 20,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

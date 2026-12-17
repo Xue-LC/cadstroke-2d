@@ -1,0 +1,48 @@
+{
+  "id": "L3_0140",
+  "legacy_id": "F045",
+  "image": "dataset/L3_完整构件/桌台/L3_0140.png",
+  "sidecar": "dataset/L3_完整构件/桌台/L3_0140.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌台",
+  "subtype": "独立桌",
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/Table.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_5300a_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0224",
+  "original_aspect": 1.8474,
+  "foreground_bbox": [
+    64,
+    269,
+    960,
+    754
+  ],
+  "foreground_area_ratio": 0.034487,
+  "transform_info": null,
+  "sha256": "c7e033182e3b1bfa046152fb5e083efdbe44d1b0fd99ad62c2525136074dc638",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0832,
+    "vis_512_px": 9702,
+    "vis_256_px": 2756,
+    "vis_128_px": 909,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

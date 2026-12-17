@@ -1,0 +1,48 @@
+{
+  "id": "L3_0078",
+  "legacy_id": "AP006",
+  "image": "dataset/L3_完整构件/浴缸/L3_0078.png",
+  "sidecar": "dataset/L3_完整构件/浴缸/L3_0078.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "浴缸",
+  "subtype": "椭圆形浴缸",
+  "source": "ArcadaPlanner",
+  "source_member": "bathtub-oval.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_cfbdc_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0289",
+  "original_aspect": 0.6551,
+  "foreground_bbox": [
+    218,
+    64,
+    805,
+    960
+  ],
+  "foreground_area_ratio": 0.050409,
+  "transform_info": null,
+  "sha256": "e2ee85d3b6dd006c79e7192a82cf44f5bbf63405233e84cba07cf6877e641c9f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1005,
+    "vis_512_px": 15123,
+    "vis_256_px": 4563,
+    "vis_128_px": 1711,
+    "min_gray_128": 35,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

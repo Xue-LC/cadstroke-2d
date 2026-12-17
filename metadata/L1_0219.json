@@ -1,0 +1,48 @@
+{
+  "id": "L1_0219",
+  "legacy_id": "P073",
+  "image": "dataset/L1_基础笔画/组合几何/L1_0219.png",
+  "sidecar": "dataset/L1_基础笔画/组合几何/L1_0219.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "组合几何",
+  "subtype": "圆内接正六边形",
+  "source": "ParametricPrimitives",
+  "source_member": "组合几何/P073_l1_combo_hex_in_circle.dxf",
+  "license": "CC0-1.0 (参数化基础几何笔画自绘，非正式工程图纸扫描)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆",
+    "正多边形"
+  ],
+  "template_id": "l1_combo_hex_in_circle",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0028",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.034968,
+  "transform_info": null,
+  "sha256": "8b5a6689deab56a0952a72f7c94729634d383c8511328d8d339b7e713d7d0ca8",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0457,
+    "vis_512_px": 10600,
+    "vis_256_px": 3072,
+    "vis_128_px": 1170,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

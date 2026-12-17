@@ -1,0 +1,48 @@
+{
+  "id": "L2_1211",
+  "legacy_id": "DI030",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1211.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1211.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Four Way Valve",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_017",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0717",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.042866,
+  "transform_info": null,
+  "sha256": "142863315ea56b9bf511ca842bd9931b9e1d87c7911f65270b5d3eb1ce03a552",
+  "quality_metrics": {
+    "bbox_ink_density": 0.056,
+    "vis_512_px": 12840,
+    "vis_256_px": 3592,
+    "vis_128_px": 1424,
+    "min_gray_128": 8,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "L3_0181",
+  "legacy_id": "DI135",
+  "image": "dataset/L3_完整构件/压缩机与风机设备/L3_0181.png",
+  "sidecar": "dataset/L3_完整构件/压缩机与风机设备/L3_0181.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "压缩机与风机设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/compressors.xml#Centrifugal Compressor",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_b254e_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0355",
+  "original_aspect": 1.0443,
+  "foreground_bbox": [
+    64,
+    83,
+    960,
+    941
+  ],
+  "foreground_area_ratio": 0.028708,
+  "transform_info": null,
+  "sha256": "59fc4458a56f682e1f40884dda914eff5bbc0a1193ab2a913ff1b8d274d74158",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0392,
+    "vis_512_px": 8951,
+    "vis_256_px": 2606,
+    "vis_128_px": 921,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

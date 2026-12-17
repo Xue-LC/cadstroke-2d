@@ -1,0 +1,49 @@
+{
+  "id": "L1_0101",
+  "legacy_id": "P158",
+  "image": "dataset/L1_基础笔画/局部工程几何/L1_0101.png",
+  "sidecar": "dataset/L1_基础笔画/局部工程几何/L1_0101.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "局部工程几何",
+  "subtype": "双板螺栓连接局部剖面",
+  "source": "ParametricPrimitives",
+  "source_member": "局部工程几何/P158_l1_local_bolt_joint.dxf",
+  "license": "CC0-1.0 (参数化基础几何笔画自绘，非正式工程图纸扫描)",
+  "license_tier": "main",
+  "geometry_features": [
+    "矩形",
+    "虚线",
+    "点划线"
+  ],
+  "template_id": "l1_local_bolt_joint",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0195",
+  "original_aspect": 1.411,
+  "foreground_bbox": [
+    64,
+    194,
+    960,
+    829
+  ],
+  "foreground_area_ratio": 0.034063,
+  "transform_info": null,
+  "sha256": "90d9ade2c7b5bb25ac940f1ed2354b5e969beeacee2feb6cf80d7acc755846c6",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0628,
+    "vis_512_px": 10427,
+    "vis_256_px": 3150,
+    "vis_128_px": 1174,
+    "min_gray_128": 36,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 9,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

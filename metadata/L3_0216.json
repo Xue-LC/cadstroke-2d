@@ -1,0 +1,47 @@
+{
+  "id": "L3_0216",
+  "legacy_id": "DI099",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0216.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0216.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Settling Tank",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_025",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0404",
+  "original_aspect": 1.2479,
+  "foreground_bbox": [
+    64,
+    153,
+    960,
+    871
+  ],
+  "foreground_area_ratio": 0.013342,
+  "transform_info": null,
+  "sha256": "e901ae238699c61ea3c758accae53630c224e0869bb7e7c653e656bafccce4dd",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0217,
+    "vis_512_px": 3968,
+    "vis_256_px": 1160,
+    "vis_128_px": 466,
+    "min_gray_128": 46,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

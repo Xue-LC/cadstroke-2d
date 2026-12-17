@@ -1,0 +1,47 @@
+{
+  "id": "L2_0217",
+  "legacy_id": "S063",
+  "image": "dataset/L2_工程符号/机械制图符号/L2_0217.png",
+  "sidecar": "dataset/L2_工程符号/机械制图符号/L2_0217.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "机械制图",
+  "category": "机械制图符号",
+  "subtype": "表面粗糙度基本符",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "机械工程符号/S063_表面粗糙度基本符.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_998f5_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0702",
+  "original_aspect": 0.7879,
+  "foreground_bbox": [
+    159,
+    64,
+    865,
+    960
+  ],
+  "foreground_area_ratio": 0.006458,
+  "transform_info": null,
+  "sha256": "3dbc17a99c02b80a32b8cf527ab7b02239d4cc83504b093a3bb2b92bc2af2993",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0107,
+    "vis_512_px": 2077,
+    "vis_256_px": 745,
+    "vis_128_px": 296,
+    "min_gray_128": 96,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

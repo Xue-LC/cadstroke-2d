@@ -1,0 +1,47 @@
+{
+  "id": "L3_0219",
+  "legacy_id": "DI103",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0219.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0219.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Tank",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_028",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0407",
+  "original_aspect": 0.4241,
+  "foreground_bbox": [
+    322,
+    64,
+    702,
+    960
+  ],
+  "foreground_area_ratio": 0.020745,
+  "transform_info": null,
+  "sha256": "01acc8393170d224f4fcca0b19f261c71ad60e0295f67e35c3b1de1844fd611f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0639,
+    "vis_512_px": 6391,
+    "vis_256_px": 2006,
+    "vis_128_px": 738,
+    "min_gray_128": 52,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

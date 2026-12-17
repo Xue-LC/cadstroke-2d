@@ -1,0 +1,47 @@
+{
+  "id": "L3_0340",
+  "legacy_id": "DI192",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0340.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0340.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/centrifuges.xml#Centrifuge (Pusher)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_030",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0458",
+  "original_aspect": 1.0994,
+  "foreground_bbox": [
+    64,
+    104,
+    960,
+    919
+  ],
+  "foreground_area_ratio": 0.041058,
+  "transform_info": null,
+  "sha256": "882c372072c3ac76a4b7ee2490d8fa6db3c3103f78b6b48d87f627e1b439d3ed",
+  "quality_metrics": {
+    "bbox_ink_density": 0.059,
+    "vis_512_px": 12439,
+    "vis_256_px": 3394,
+    "vis_128_px": 1193,
+    "min_gray_128": 35,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

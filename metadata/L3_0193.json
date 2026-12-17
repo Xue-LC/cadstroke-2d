@@ -1,0 +1,47 @@
+{
+  "id": "L3_0193",
+  "legacy_id": "DI073",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0193.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0193.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Barrel, Drum",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0384",
+  "original_aspect": 0.6228,
+  "foreground_bbox": [
+    233,
+    64,
+    791,
+    960
+  ],
+  "foreground_area_ratio": 0.042519,
+  "transform_info": null,
+  "sha256": "dea2a661f0ccceedcf61f23f56aff1d77ab7613426774466de8314150aea3f04",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0892,
+    "vis_512_px": 12273,
+    "vis_256_px": 4004,
+    "vis_128_px": 1500,
+    "min_gray_128": 20,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

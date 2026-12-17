@@ -1,0 +1,48 @@
+{
+  "id": "L2_1210",
+  "legacy_id": "DI029",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1210.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1210.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Diaphragm",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_016",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0715",
+  "original_aspect": 1.6261,
+  "foreground_bbox": [
+    64,
+    236,
+    960,
+    787
+  ],
+  "foreground_area_ratio": 0.024356,
+  "transform_info": null,
+  "sha256": "2381105cef40b304b45aa237e192eda9326b0a083f4ab98a3a6f5db7f97c83a9",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0517,
+    "vis_512_px": 7306,
+    "vis_256_px": 2078,
+    "vis_128_px": 810,
+    "min_gray_128": 24,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

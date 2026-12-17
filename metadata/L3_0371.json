@@ -1,0 +1,48 @@
+{
+  "id": "L3_0371",
+  "legacy_id": "F007",
+  "image": "dataset/L3_完整构件/普通窗/L3_0371.png",
+  "sidecar": "dataset/L3_完整构件/普通窗/L3_0371.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "普通窗",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/CasementWindow.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72549_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0206",
+  "original_aspect": 2.4021,
+  "foreground_bbox": [
+    64,
+    325,
+    960,
+    698
+  ],
+  "foreground_area_ratio": 0.087531,
+  "transform_info": null,
+  "sha256": "dac0a47f8e443e5ccbf4f44a87fdf6d17375deee15c14c4c6d0aef7683245002",
+  "quality_metrics": {
+    "bbox_ink_density": 0.2746,
+    "vis_512_px": 23994,
+    "vis_256_px": 6283,
+    "vis_128_px": 1745,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

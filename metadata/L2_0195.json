@@ -1,0 +1,47 @@
+{
+  "id": "L2_0195",
+  "legacy_id": "E065",
+  "image": "dataset/L2_工程符号/电气通用符号/L2_0195.png",
+  "sidecar": "dataset/L2_工程符号/电气通用符号/L2_0195.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "电气通用符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/douryoku/19kks.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_3dc5b_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0522",
+  "original_aspect": 1.4983,
+  "foreground_bbox": [
+    64,
+    213,
+    960,
+    811
+  ],
+  "foreground_area_ratio": 0.019217,
+  "transform_info": null,
+  "sha256": "b3471cc90238ea2908cb8ccab173220eb9d88b5d31b757c06066840c6204b0e6",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0376,
+    "vis_512_px": 6554,
+    "vis_256_px": 2206,
+    "vis_128_px": 1096,
+    "min_gray_128": 91,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

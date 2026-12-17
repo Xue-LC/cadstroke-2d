@@ -1,0 +1,47 @@
+{
+  "id": "L2_0747",
+  "legacy_id": "LE0395",
+  "image": "dataset/L2_工程符号/电子元件符号/L2_0747.png",
+  "sidecar": "dataset/L2_工程符号/电子元件符号/L2_0747.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电子元件符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/electronics-iso/Logic-AND-IEC.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_69842_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1085",
+  "original_aspect": 1.4983,
+  "foreground_bbox": [
+    64,
+    213,
+    960,
+    811
+  ],
+  "foreground_area_ratio": 0.015355,
+  "transform_info": null,
+  "sha256": "fe7684574f5a5795230cb32136316b7f2a8d7f967e63b5125b55ce86f460dd99",
+  "quality_metrics": {
+    "bbox_ink_density": 0.03,
+    "vis_512_px": 5293,
+    "vis_256_px": 1730,
+    "vis_128_px": 563,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_0032",
+  "legacy_id": "S045",
+  "image": "dataset/L2_工程符号/引出线符号/L2_0032.png",
+  "sidecar": "dataset/L2_工程符号/引出线符号/L2_0032.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "引出线符号",
+  "subtype": "箭头起点单折引出线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "引出线符号/S045_箭头起点单折引出线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_53fb8_003",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0697",
+  "original_aspect": 2.1333,
+  "foreground_bbox": [
+    64,
+    302,
+    960,
+    722
+  ],
+  "foreground_area_ratio": 0.008375,
+  "transform_info": null,
+  "sha256": "7f47b84e38f7b0f005dfb331c532418f3dfc1ad66876d7a8f1015b3da5b9bf73",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0233,
+    "vis_512_px": 2345,
+    "vis_256_px": 790,
+    "vis_128_px": 308,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

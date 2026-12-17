@@ -1,0 +1,47 @@
+{
+  "id": "L2_0561",
+  "legacy_id": "LE0457",
+  "image": "dataset/L2_工程符号/熔断器符号/L2_0561.png",
+  "sidecar": "dataset/L2_工程符号/熔断器符号/L2_0561.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "熔断器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/fuse/fv13.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_82dce_016",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1120",
+  "original_aspect": 1.2479,
+  "foreground_bbox": [
+    64,
+    153,
+    960,
+    871
+  ],
+  "foreground_area_ratio": 0.028424,
+  "transform_info": null,
+  "sha256": "4f8d231a970c9b1f13344322f9379eb7c2902cb4d07eaa45f2b41732e2e8b12a",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0463,
+    "vis_512_px": 8393,
+    "vis_256_px": 2520,
+    "vis_128_px": 825,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

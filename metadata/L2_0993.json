@@ -1,0 +1,47 @@
+{
+  "id": "L2_0993",
+  "legacy_id": "LE0186",
+  "image": "dataset/L2_工程符号/连接器符号/L2_0993.png",
+  "sidecar": "dataset/L2_工程符号/连接器符号/L2_0993.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "连接器符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/connector/c15.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_6b907_018",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0968",
+  "original_aspect": 2.9571,
+  "foreground_bbox": [
+    64,
+    360,
+    960,
+    663
+  ],
+  "foreground_area_ratio": 0.008791,
+  "transform_info": null,
+  "sha256": "2879c9452f8208cdc72b1dc42742b5924b318d47818cc89a8a69e4892061452e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.034,
+    "vis_512_px": 2780,
+    "vis_256_px": 634,
+    "vis_128_px": 296,
+    "min_gray_128": 19,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

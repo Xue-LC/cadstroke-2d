@@ -1,0 +1,48 @@
+{
+  "id": "L3_0350",
+  "legacy_id": "AP020",
+  "image": "dataset/L3_完整构件/单开门/L3_0350.png",
+  "sidecar": "dataset/L3_完整构件/单开门/L3_0350.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "单开门",
+  "subtype": "单开平开门",
+  "source": "ArcadaPlanner",
+  "source_member": "door.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_0106b_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0299",
+  "original_aspect": 0.9475,
+  "foreground_bbox": [
+    87,
+    64,
+    936,
+    960
+  ],
+  "foreground_area_ratio": 0.011961,
+  "transform_info": null,
+  "sha256": "de4de17e11a5f195756340d373d8619745b57c0eeea1175be1633f9c55e2b4d2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0165,
+    "vis_512_px": 3875,
+    "vis_256_px": 1495,
+    "vis_128_px": 750,
+    "min_gray_128": 135,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_1162",
+  "legacy_id": "DI313",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1162.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1162.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/piping.xml#Vent Silencer",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_067",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0777",
+  "original_aspect": 0.2433,
+  "foreground_bbox": [
+    403,
+    64,
+    621,
+    960
+  ],
+  "foreground_area_ratio": 0.01651,
+  "transform_info": null,
+  "sha256": "b32b41097d5efbf5fa739dea05cd8f392470e07faa35c9efc8ec42314a29aa51",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0886,
+    "vis_512_px": 5092,
+    "vis_256_px": 1577,
+    "vis_128_px": 583,
+    "min_gray_128": 38,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

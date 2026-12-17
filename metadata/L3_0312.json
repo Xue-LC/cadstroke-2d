@@ -1,0 +1,47 @@
+{
+  "id": "L3_0312",
+  "legacy_id": "DI153",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0312.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0312.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/filters.xml#Gas Filter (Bag, Candle, Cartridge)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0439",
+  "original_aspect": 0.5045,
+  "foreground_bbox": [
+    286,
+    64,
+    738,
+    960
+  ],
+  "foreground_area_ratio": 0.031363,
+  "transform_info": null,
+  "sha256": "673857d7b849dd94c9184f675ca58e7a319bcd2a10bc19362755fe5bf27cec58",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0812,
+    "vis_512_px": 9538,
+    "vis_256_px": 3042,
+    "vis_128_px": 1106,
+    "min_gray_128": 26,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

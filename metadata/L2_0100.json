@@ -1,0 +1,47 @@
+{
+  "id": "L2_0100",
+  "legacy_id": "F036",
+  "image": "dataset/L2_工程符号/插座符号/L2_0100.png",
+  "sidecar": "dataset/L2_工程符号/插座符号/L2_0100.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "插座符号",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/Single120vReceptacle.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d17c2_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0641",
+  "original_aspect": 1.5059,
+  "foreground_bbox": [
+    64,
+    214,
+    960,
+    809
+  ],
+  "foreground_area_ratio": 0.039501,
+  "transform_info": null,
+  "sha256": "0f11b16c9a1ce2589458548110be27a4e7a760436b06713964f2dcf53e63ac19",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0777,
+    "vis_512_px": 11055,
+    "vis_256_px": 3084,
+    "vis_128_px": 916,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

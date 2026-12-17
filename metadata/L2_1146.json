@@ -1,0 +1,47 @@
+{
+  "id": "L2_1146",
+  "legacy_id": "DI284",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1146.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1146.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/piping.xml#Damper2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_051",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0761",
+  "original_aspect": 2.4615,
+  "foreground_bbox": [
+    64,
+    330,
+    960,
+    694
+  ],
+  "foreground_area_ratio": 0.028948,
+  "transform_info": null,
+  "sha256": "d19f84a520d8b1ba866dbb86ce4762d732d5efb2217ba084152622617d859c33",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0931,
+    "vis_512_px": 8616,
+    "vis_256_px": 2742,
+    "vis_128_px": 972,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

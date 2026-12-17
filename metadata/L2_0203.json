@@ -1,0 +1,47 @@
+{
+  "id": "L2_0203",
+  "legacy_id": "E081",
+  "image": "dataset/L2_工程符号/配电箱符号/L2_0203.png",
+  "sidecar": "dataset/L2_工程符号/配电箱符号/L2_0203.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "配电箱符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/gasumore/05tk1.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_49b9e_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0529",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.017834,
+  "transform_info": null,
+  "sha256": "4177717f572b581f88b0d593e773de1d65ab149569abed802c3fd3757a3d51d2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0233,
+    "vis_512_px": 5118,
+    "vis_256_px": 1885,
+    "vis_128_px": 1164,
+    "min_gray_128": 121,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

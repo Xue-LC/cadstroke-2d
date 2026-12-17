@@ -1,0 +1,47 @@
+{
+  "id": "L3_0041",
+  "legacy_id": "AP027",
+  "image": "dataset/L3_完整构件/厨房水槽/L3_0041.png",
+  "sidecar": "dataset/L3_完整构件/厨房水槽/L3_0041.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "厨房水槽",
+  "subtype": "带沥水台单槽水槽",
+  "source": "ArcadaPlanner",
+  "source_member": "kitchenSink.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_ca815_015",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0270",
+  "original_aspect": 1.6906,
+  "foreground_bbox": [
+    64,
+    247,
+    960,
+    777
+  ],
+  "foreground_area_ratio": 0.094972,
+  "transform_info": null,
+  "sha256": "8cdf28280476be464b14f438650e1d465d95d0ba846d575eb35c7e73a6734fd8",
+  "quality_metrics": {
+    "bbox_ink_density": 0.2097,
+    "vis_512_px": 29659,
+    "vis_256_px": 8747,
+    "vis_128_px": 3111,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

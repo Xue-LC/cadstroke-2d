@@ -1,0 +1,48 @@
+{
+  "id": "L3_0067",
+  "legacy_id": "DF028",
+  "image": "dataset/L3_完整构件/洗手盆/L3_0067.png",
+  "sidecar": "dataset/L3_完整构件/洗手盆/L3_0067.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "洗手盆",
+  "subtype": "弧形洗手盆",
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Sink 1",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95501_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0342",
+  "original_aspect": 1.1399,
+  "foreground_bbox": [
+    64,
+    119,
+    960,
+    905
+  ],
+  "foreground_area_ratio": 0.068967,
+  "transform_info": null,
+  "sha256": "dab1d6dab4edb64394a315e84d32f1f2d7ce6427f1ad594958d7e970f7ae5060",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1027,
+    "vis_512_px": 19434,
+    "vis_256_px": 5522,
+    "vis_128_px": 1636,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

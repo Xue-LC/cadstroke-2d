@@ -1,0 +1,48 @@
+{
+  "id": "L3_0272",
+  "legacy_id": "DI001",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0272.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0272.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/pumps.xml#Cavity Pump",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0006",
+  "original_aspect": 3.4729,
+  "foreground_bbox": [
+    64,
+    383,
+    960,
+    641
+  ],
+  "foreground_area_ratio": 0.02515,
+  "transform_info": null,
+  "sha256": "55a277fff0fc6a1c590ebd94294da4a0451f35367eaef47241058c6eabbf1f3d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1141,
+    "vis_512_px": 7323,
+    "vis_256_px": 2384,
+    "vis_128_px": 810,
+    "min_gray_128": 10,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

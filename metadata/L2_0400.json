@@ -1,0 +1,48 @@
+{
+  "id": "L2_0400",
+  "legacy_id": "QE058",
+  "image": "dataset/L2_工程符号/消防工程符号/L2_0400.png",
+  "sidecar": "dataset/L2_工程符号/消防工程符号/L2_0400.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "消防工程",
+  "category": "消防工程符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/jikahou/22hjs.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_e66fb_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0224",
+  "original_aspect": 1.9867,
+  "foreground_bbox": [
+    64,
+    286,
+    960,
+    737
+  ],
+  "foreground_area_ratio": 0.026546,
+  "transform_info": null,
+  "sha256": "d04da638b4d3304e57d2bb5891745b2f1756503ffa2f58a782316aeb40144bf5",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0689,
+    "vis_512_px": 7942,
+    "vis_256_px": 2428,
+    "vis_128_px": 932,
+    "min_gray_128": 43,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

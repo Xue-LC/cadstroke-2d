@@ -1,0 +1,47 @@
+{
+  "id": "L2_1166",
+  "legacy_id": "LE002",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1166.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1166.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": "三通管件法兰",
+  "source": "LibreCAD_Plan",
+  "source_member": "misc/t-part.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_071",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1587",
+  "original_aspect": 1.7034,
+  "foreground_bbox": [
+    64,
+    249,
+    960,
+    775
+  ],
+  "foreground_area_ratio": 0.04199,
+  "transform_info": null,
+  "sha256": "42488a152490ab736c306bdd6bf03cadadbfc361656c383a7c3577df1ca63d9e",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0934,
+    "vis_512_px": 12549,
+    "vis_256_px": 3768,
+    "vis_128_px": 1343,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

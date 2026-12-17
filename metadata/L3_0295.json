@@ -1,0 +1,47 @@
+{
+  "id": "L3_0295",
+  "legacy_id": "DI204",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0295.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0295.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/crushers_grinding.xml#Mill, Pulverizer",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0042",
+  "original_aspect": 1.6593,
+  "foreground_bbox": [
+    64,
+    242,
+    960,
+    782
+  ],
+  "foreground_area_ratio": 0.020776,
+  "transform_info": null,
+  "sha256": "4ab2b13e9178a75bd1fd49e8160deced1ecf52a7048a58d29d712cf4b841b0a2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.045,
+    "vis_512_px": 6218,
+    "vis_256_px": 2074,
+    "vis_128_px": 724,
+    "min_gray_128": 5,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

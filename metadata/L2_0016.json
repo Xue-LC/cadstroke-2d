@@ -1,0 +1,48 @@
+{
+  "id": "L2_0016",
+  "legacy_id": "S023",
+  "image": "dataset/L2_工程符号/定位轴线符号/L2_0016.png",
+  "sidecar": "dataset/L2_工程符号/定位轴线符号/L2_0016.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "定位轴线符号",
+  "subtype": "正交轴网交汇节点",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "定位轴线符号/S023_正交轴网交汇节点.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_595dd_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0679",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.008847,
+  "transform_info": null,
+  "sha256": "5fe3065e3ca60b7256fcbd83496049255aa45227078521c82a1b5c39abb1239d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0116,
+    "vis_512_px": 3116,
+    "vis_256_px": 1089,
+    "vis_128_px": 385,
+    "min_gray_128": 118,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 15,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

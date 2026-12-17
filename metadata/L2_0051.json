@@ -1,0 +1,47 @@
+{
+  "id": "L2_0051",
+  "legacy_id": "E030",
+  "image": "dataset/L2_工程符号/广播扬声符号/L2_0051.png",
+  "sidecar": "dataset/L2_工程符号/广播扬声符号/L2_0051.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "广播扬声符号",
+  "subtype": null,
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/denwa/42tl2.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_1ce2f_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0515",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.035895,
+  "transform_info": null,
+  "sha256": "6f9019c80822e3ae39018194ac1926102e6450697d202853c064202ebeb1fa9f",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0469,
+    "vis_512_px": 11786,
+    "vis_256_px": 4217,
+    "vis_128_px": 1797,
+    "min_gray_128": 80,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 6,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

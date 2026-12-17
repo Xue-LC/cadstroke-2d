@@ -1,0 +1,48 @@
+{
+  "id": "L2_0158",
+  "legacy_id": "LE0516",
+  "image": "dataset/L2_工程符号/灯具符号/L2_0158.png",
+  "sidecar": "dataset/L2_工程符号/灯具符号/L2_0158.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "灯具符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/lamp/hl_3.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_11cf6_058",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL1151",
+  "original_aspect": 0.4944,
+  "foreground_bbox": [
+    290,
+    64,
+    733,
+    960
+  ],
+  "foreground_area_ratio": 0.010784,
+  "transform_info": null,
+  "sha256": "966a2fc6101e31e701fe92cf02062772c2465df32c0046330d9d6626430dac09",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0285,
+    "vis_512_px": 3606,
+    "vis_256_px": 1307,
+    "vis_128_px": 508,
+    "min_gray_128": 101,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

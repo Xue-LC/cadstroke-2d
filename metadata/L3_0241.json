@@ -1,0 +1,47 @@
+{
+  "id": "L3_0241",
+  "legacy_id": "DI125",
+  "image": "dataset/L3_完整构件/容器与储罐设备/L3_0241.png",
+  "sidecar": "dataset/L3_完整构件/容器与储罐设备/L3_0241.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "容器与储罐设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/vessels.xml#Vessel (Dished Ends, Heating-Cooling Jacket)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_44fb4_050",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0427",
+  "original_aspect": 0.548,
+  "foreground_bbox": [
+    266,
+    64,
+    757,
+    960
+  ],
+  "foreground_area_ratio": 0.030919,
+  "transform_info": null,
+  "sha256": "19f9b4dc5626787e9de6e2269e90d99f50c569e97071de98418f48fdebaf30df",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0737,
+    "vis_512_px": 9407,
+    "vis_256_px": 3128,
+    "vis_128_px": 1114,
+    "min_gray_128": 31,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "L3_0191",
+  "legacy_id": "DI150",
+  "image": "dataset/L3_完整构件/压缩机与风机设备/L3_0191.png",
+  "sidecar": "dataset/L3_完整构件/压缩机与风机设备/L3_0191.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "压缩机与风机设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/engines.xml#Turbine",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_b254e_012",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0438",
+  "original_aspect": 0.702,
+  "foreground_bbox": [
+    197,
+    64,
+    826,
+    960
+  ],
+  "foreground_area_ratio": 0.016865,
+  "transform_info": null,
+  "sha256": "01e8879967b333c2849b332be368f02660bcecf785becd518da86808cafcfce4",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0314,
+    "vis_512_px": 5042,
+    "vis_256_px": 1606,
+    "vis_128_px": 586,
+    "min_gray_128": 53,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

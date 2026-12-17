@@ -1,0 +1,47 @@
+{
+  "id": "L2_0486",
+  "legacy_id": "LE0671",
+  "image": "dataset/L2_工程符号/开关符号/L2_0486.png",
+  "sidecar": "dataset/L2_工程符号/开关符号/L2_0486.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "开关符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/switch-iso/Switch-button-brk.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_b89c6_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1266",
+  "original_aspect": 6.1793,
+  "foreground_bbox": [
+    64,
+    439,
+    960,
+    584
+  ],
+  "foreground_area_ratio": 0.007261,
+  "transform_info": null,
+  "sha256": "12279826c8f33fe5c2afdfc0ae9fd105854edf0b0fcf463eb0279c8bc8435239",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0586,
+    "vis_512_px": 2149,
+    "vis_256_px": 831,
+    "vis_128_px": 378,
+    "min_gray_128": 107,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "L2_0819",
+  "legacy_id": "LE0126",
+  "image": "dataset/L2_工程符号/电容符号/L2_0819.png",
+  "sidecar": "dataset/L2_工程符号/电容符号/L2_0819.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "电容符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/capacitor/cap3.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_5f75d_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0929",
+  "original_aspect": 0.9007,
+  "foreground_bbox": [
+    108,
+    64,
+    915,
+    960
+  ],
+  "foreground_area_ratio": 0.0191,
+  "transform_info": null,
+  "sha256": "9479aef3aea1c4b5e651edd10a4e9313fdacbc45c9d7290fffaae0b6044a39da",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0277,
+    "vis_512_px": 5732,
+    "vis_256_px": 1610,
+    "vis_128_px": 550,
+    "min_gray_128": 36,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

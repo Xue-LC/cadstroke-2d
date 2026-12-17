@@ -1,0 +1,48 @@
+{
+  "id": "L2_0039",
+  "legacy_id": "S001",
+  "image": "dataset/L2_工程符号/标高符号/L2_0039.png",
+  "sidecar": "dataset/L2_工程符号/标高符号/L2_0039.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑与通用制图符号",
+  "category": "标高符号",
+  "subtype": "空心倒三角标高右引",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "标高符号/S001_空心倒三角标高右引.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "圆弧",
+    "直线"
+  ],
+  "template_id": "l2_bcc80_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0661",
+  "original_aspect": 5.2398,
+  "foreground_bbox": [
+    64,
+    426,
+    960,
+    597
+  ],
+  "foreground_area_ratio": 0.006044,
+  "transform_info": null,
+  "sha256": "61bcc60678f26b69949b436439facb2bd0a69f7e47122820e4dcbdbd62ec5100",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0414,
+    "vis_512_px": 1779,
+    "vis_256_px": 735,
+    "vis_128_px": 214,
+    "min_gray_128": 99,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

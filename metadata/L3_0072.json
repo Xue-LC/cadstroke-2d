@@ -1,0 +1,48 @@
+{
+  "id": "L3_0072",
+  "legacy_id": "F047",
+  "image": "dataset/L3_完整构件/浴缸/L3_0072.png",
+  "sidecar": "dataset/L3_完整构件/浴缸/L3_0072.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "浴缸",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/Tub.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_cfbdc_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0085",
+  "original_aspect": 2.18,
+  "foreground_bbox": [
+    64,
+    306,
+    960,
+    717
+  ],
+  "foreground_area_ratio": 0.029393,
+  "transform_info": null,
+  "sha256": "b9f643de8d3d4087d27149f617fb8c840aa0ecd7b44afcfc5b043b6c260cf6c2",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0837,
+    "vis_512_px": 8658,
+    "vis_256_px": 2838,
+    "vis_128_px": 1132,
+    "min_gray_128": 60,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

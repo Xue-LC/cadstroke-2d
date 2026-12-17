@@ -1,0 +1,47 @@
+{
+  "id": "L2_0522",
+  "legacy_id": "LE0737",
+  "image": "dataset/L2_工程符号/晶体管符号/L2_0522.png",
+  "sidecar": "dataset/L2_工程符号/晶体管符号/L2_0522.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "电力与电子工程",
+  "category": "晶体管符号",
+  "subtype": null,
+  "source": "LibreCAD_Engineering",
+  "source_member": "elektro/transistor-iso/Transistor-Unijunc.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_e044a_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL1316",
+  "original_aspect": 1.2602,
+  "foreground_bbox": [
+    64,
+    156,
+    960,
+    867
+  ],
+  "foreground_area_ratio": 0.022821,
+  "transform_info": null,
+  "sha256": "61de2408a910ec93fc55248d2fff8ae2faa46e2d324c03016da81b02a41b28b3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0376,
+    "vis_512_px": 7312,
+    "vis_256_px": 2608,
+    "vis_128_px": 1023,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

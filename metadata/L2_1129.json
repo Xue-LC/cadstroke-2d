@@ -1,0 +1,47 @@
+{
+  "id": "L2_1129",
+  "legacy_id": "DI266",
+  "image": "dataset/L2_工程符号/管道与仪控符号/L2_1129.png",
+  "sidecar": "dataset/L2_工程符号/管道与仪控符号/L2_1129.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "管道与仪控符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/flow_sensors.xml#Target",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d9f48_034",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0511",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.042556,
+  "transform_info": null,
+  "sha256": "8e47a96c72e607f84435b39f79a8a3eb7c486dd58cb524a0a2e98567797033ad",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0556,
+    "vis_512_px": 11613,
+    "vis_256_px": 3567,
+    "vis_128_px": 1148,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

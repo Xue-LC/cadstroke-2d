@@ -1,0 +1,47 @@
+{
+  "id": "L3_0360",
+  "legacy_id": "DF015",
+  "image": "dataset/L3_完整构件/壁炉/L3_0360.png",
+  "sidecar": "dataset/L3_完整构件/壁炉/L3_0360.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "壁炉",
+  "subtype": null,
+  "source": "DrawIO_Floorplan",
+  "source_member": "stencils/floorplan.xml#Fireplace",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_e7c86_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0331",
+  "original_aspect": 1.5135,
+  "foreground_bbox": [
+    64,
+    216,
+    960,
+    808
+  ],
+  "foreground_area_ratio": 0.072866,
+  "transform_info": null,
+  "sha256": "41f2a58820afacfd563c9a1e7eec8e11ae09b2d9e8ee3260a1aea91f52004ff3",
+  "quality_metrics": {
+    "bbox_ink_density": 0.144,
+    "vis_512_px": 22565,
+    "vis_256_px": 6500,
+    "vis_128_px": 2398,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

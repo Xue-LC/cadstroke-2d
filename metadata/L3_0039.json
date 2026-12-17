@@ -1,0 +1,47 @@
+{
+  "id": "L3_0039",
+  "legacy_id": "AP021",
+  "image": "dataset/L3_完整构件/厨房水槽/L3_0039.png",
+  "sidecar": "dataset/L3_完整构件/厨房水槽/L3_0039.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "厨房水槽",
+  "subtype": "双槽水槽",
+  "source": "ArcadaPlanner",
+  "source_member": "double-sink.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_ca815_013",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0300",
+  "original_aspect": 2.041,
+  "foreground_bbox": [
+    64,
+    292,
+    960,
+    731
+  ],
+  "foreground_area_ratio": 0.047068,
+  "transform_info": null,
+  "sha256": "a91a845dc69693e9b56e90ecc493f49bd2cb47e5613356877ffd73c30269bebe",
+  "quality_metrics": {
+    "bbox_ink_density": 0.1255,
+    "vis_512_px": 13948,
+    "vis_256_px": 3963,
+    "vis_128_px": 1614,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

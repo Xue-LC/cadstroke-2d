@@ -1,0 +1,48 @@
+{
+  "id": "L3_0022",
+  "legacy_id": "AP026",
+  "image": "dataset/L3_完整构件/冰箱/L3_0022.png",
+  "sidecar": "dataset/L3_完整构件/冰箱/L3_0022.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "冰箱",
+  "subtype": "雪花标识冰箱",
+  "source": "ArcadaPlanner",
+  "source_member": "kitchenFridge.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_acea2_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0305",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.050081,
+  "transform_info": null,
+  "sha256": "aaf3c334c0becaeed6cb93de7c115becc198905df06ac072247d0dc63c601a66",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0654,
+    "vis_512_px": 14666,
+    "vis_256_px": 3981,
+    "vis_128_px": 1474,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

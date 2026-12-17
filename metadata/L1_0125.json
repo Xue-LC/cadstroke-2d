@@ -1,0 +1,49 @@
+{
+  "id": "L1_0125",
+  "legacy_id": "B024",
+  "image": "dataset/L1_基础笔画/平行线组/L1_0125.png",
+  "sidecar": "dataset/L1_基础笔画/平行线组/L1_0125.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L1",
+  "domain": "通用工程制图",
+  "category": "平行线组",
+  "subtype": "斜向平行双线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "基础线条/B024_斜向平行双线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "平行线"
+  ],
+  "template_id": "l1_parallel_2",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0007",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.009216,
+  "transform_info": {
+    "orientation": "diagonal_45"
+  },
+  "sha256": "a743a4b0260516ee286fce2802b87bdf473148a876b4bc66872b5653aeea866d",
+  "quality_metrics": {
+    "bbox_ink_density": 0.012,
+    "vis_512_px": 3224,
+    "vis_256_px": 808,
+    "vis_128_px": 402,
+    "min_gray_128": 125,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "L3_0024",
+  "legacy_id": "AP009",
+  "image": "dataset/L3_完整构件/净身盆/L3_0024.png",
+  "sidecar": "dataset/L3_完整构件/净身盆/L3_0024.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "厨卫设备",
+  "category": "净身盆",
+  "subtype": null,
+  "source": "ArcadaPlanner",
+  "source_member": "bidet.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_ef5cb_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0291",
+  "original_aspect": 0.6451,
+  "foreground_bbox": [
+    223,
+    64,
+    801,
+    960
+  ],
+  "foreground_area_ratio": 0.045986,
+  "transform_info": null,
+  "sha256": "21b648eed34b67c72aa2138817f82005c7751b6c116c8b9a6be3a6a153d99ba8",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0931,
+    "vis_512_px": 13662,
+    "vis_256_px": 4366,
+    "vis_128_px": 1501,
+    "min_gray_128": 34,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

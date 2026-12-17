@@ -1,0 +1,48 @@
+{
+  "id": "L3_0149",
+  "legacy_id": "L009",
+  "image": "dataset/L3_完整构件/桌椅组/L3_0149.png",
+  "sidecar": "dataset/L3_完整构件/桌椅组/L3_0149.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "家具构件",
+  "category": "桌椅组",
+  "subtype": "吧台椅组",
+  "source": "LibreCAD_Plan",
+  "source_member": "plan/architect/Breakfast-bar-E.dxf",
+  "license": "GPL-2.0 (LibreCAD/LibreCAD)",
+  "license_tier": "gpl",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_6c4b1_017",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0498",
+  "original_aspect": 0.7009,
+  "foreground_bbox": [
+    198,
+    64,
+    826,
+    960
+  ],
+  "foreground_area_ratio": 0.011917,
+  "transform_info": null,
+  "sha256": "dfcd540326d6b5c2fa2c21b9d738196f450a0b459da669f19324ad1365b84bfb",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0222,
+    "vis_512_px": 3818,
+    "vis_256_px": 1463,
+    "vis_128_px": 660,
+    "min_gray_128": 137,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

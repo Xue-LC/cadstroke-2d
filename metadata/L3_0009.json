@@ -1,0 +1,47 @@
+{
+  "id": "L3_0009",
+  "legacy_id": "F044",
+  "image": "dataset/L3_完整构件/电视与显示器/L3_0009.png",
+  "sidecar": "dataset/L3_完整构件/电视与显示器/L3_0009.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "办公与电器",
+  "category": "电视与显示器",
+  "subtype": "电视",
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/TV.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_861bd_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0223",
+  "original_aspect": 10.4186,
+  "foreground_bbox": [
+    64,
+    469,
+    960,
+    555
+  ],
+  "foreground_area_ratio": 0.026855,
+  "transform_info": null,
+  "sha256": "455da17cb72979ab3565a532c570c5d3a7d8f8388e1e8e52713fa6b648334635",
+  "quality_metrics": {
+    "bbox_ink_density": 0.3654,
+    "vis_512_px": 8126,
+    "vis_256_px": 2272,
+    "vis_128_px": 792,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

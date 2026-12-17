@@ -1,0 +1,47 @@
+{
+  "id": "L2_0093",
+  "legacy_id": "E131",
+  "image": "dataset/L2_工程符号/插座符号/L2_0093.png",
+  "sidecar": "dataset/L2_工程符号/插座符号/L2_0093.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "建筑电气照明",
+  "category": "插座符号",
+  "subtype": "壁装插座或壁灯",
+  "source": "QCAD_Architecture",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/jikahou/03to2.dxf",
+  "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l2_d17c2_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0552",
+  "original_aspect": 1.2497,
+  "foreground_bbox": [
+    64,
+    153,
+    960,
+    870
+  ],
+  "foreground_area_ratio": 0.013445,
+  "transform_info": null,
+  "sha256": "b89d0bd1654b32b7eecb1d499a2d41975ba0875cdf45d04e0da5cba957f2507a",
+  "quality_metrics": {
+    "bbox_ink_density": 0.0219,
+    "vis_512_px": 4335,
+    "vis_256_px": 1637,
+    "vis_128_px": 684,
+    "min_gray_128": 129,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}
