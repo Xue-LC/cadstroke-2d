@@ -1,0 +1,21 @@
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 2, June 1991
+
+ Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
+ 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+This repository (CADStroke-2D) aggregates open-source 2D CAD vector-rasterized
+assets from multiple upstream projects, including GPL-2.0 assets from LibreCAD
+alongside permissive assets (Public Domain Mark 1.0, CC0-1.0, MIT, Apache-2.0).
+
+To ensure full compliance under the strictest copyleft terms across the complete
+dataset, the aggregated dataset is distributed under the GNU General Public
+License version 2.0 (GPL-2.0). Full official license text:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+Per-item upstream provenance and original license terms are preserved in
+metadata/<id>.json. Users who require strictly permissive/public-domain assets
+only (excluding GPL-2.0 items) may select the subset indexed by
+indexes/pairs_main.jsonl.

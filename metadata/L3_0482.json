@@ -1,0 +1,49 @@
+{
+  "id": "L3_0482",
+  "legacy_id": "DI191",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0482.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0482.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/centrifuges.xml#Centrifuge (Perforated Shell)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_029",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0456",
+  "original_aspect": 0.9096,
+  "foreground_bbox": [
+    104,
+    64,
+    919,
+    960
+  ],
+  "foreground_area_ratio": 0.036181,
+  "transform_info": null,
+  "sha256": "246579f59e22b174ebd8b0d99cf319184b557f9e79324513a6ae3fd006dca28b",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.95,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.052,
+    "vis_512_px": 11299,
+    "vis_256_px": 2988,
+    "vis_128_px": 1054,
+    "min_gray_128": 36,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

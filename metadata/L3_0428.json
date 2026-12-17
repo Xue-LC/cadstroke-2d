@@ -1,0 +1,49 @@
+{
+  "id": "L3_0428",
+  "legacy_id": "DI213",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0428.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0428.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/driers.xml#Drying Oven, Drying Chamber, Shelf Dryer",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_016",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0464",
+  "original_aspect": 0.7165,
+  "foreground_bbox": [
+    191,
+    64,
+    833,
+    960
+  ],
+  "foreground_area_ratio": 0.027838,
+  "transform_info": null,
+  "sha256": "50b53a3e55dcb00c9555e567b7770a2bdd7bf56fa7c32fe6e21d0504a37f8669",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.71,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0507,
+    "vis_512_px": 8431,
+    "vis_256_px": 2648,
+    "vis_128_px": 1021,
+    "min_gray_128": 46,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

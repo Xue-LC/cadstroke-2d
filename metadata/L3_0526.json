@@ -1,0 +1,50 @@
+{
+  "id": "L3_0526",
+  "legacy_id": "F024",
+  "image": "dataset/L3_完整构件/普通窗/L3_0526.png",
+  "sidecar": "dataset/L3_完整构件/普通窗/L3_0526.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "普通窗",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/HopperWindow.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72549_004",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0204",
+  "original_aspect": 3.1111,
+  "foreground_bbox": [
+    64,
+    368,
+    960,
+    656
+  ],
+  "foreground_area_ratio": 0.084617,
+  "transform_info": null,
+  "sha256": "fc12321d9c58e4f7383dc5cd8274c0eb79536c4054d7fb0745c2770b794c81f8",
+  "quality_metrics": {
+    "mean_stroke_width_px": 27.21,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.3438,
+    "vis_512_px": 23201,
+    "vis_256_px": 6221,
+    "vis_128_px": 1772,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 8,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

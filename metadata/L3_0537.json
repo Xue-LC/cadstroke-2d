@@ -1,0 +1,50 @@
+{
+  "id": "L3_0537",
+  "legacy_id": "F042",
+  "image": "dataset/L3_完整构件/楼梯/L3_0537.png",
+  "sidecar": "dataset/L3_完整构件/楼梯/L3_0537.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "楼梯",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/StraightStairs.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95a6a_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0068",
+  "original_aspect": 0.3984,
+  "foreground_bbox": [
+    333,
+    64,
+    690,
+    960
+  ],
+  "foreground_area_ratio": 0.050385,
+  "transform_info": null,
+  "sha256": "63b6c2de283f1ea4c8452bb0cec2ca06ccc8a464b75a17fea29d413196761f68",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.11,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.1652,
+    "vis_512_px": 15220,
+    "vis_256_px": 5033,
+    "vis_128_px": 2044,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

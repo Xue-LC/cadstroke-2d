@@ -1,0 +1,49 @@
+{
+  "id": "L3_0493",
+  "legacy_id": "DX071",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0493.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0493.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Screening Device, Sieve, Strainer (Rotating Drum)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_040",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0530",
+  "original_aspect": 0.6685,
+  "foreground_bbox": [
+    212,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.023826,
+  "transform_info": null,
+  "sha256": "d097f7ef1ec15f8a5d131248c82a43fd52f42651f94b760728086ff585322f5c",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.77,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0465,
+    "vis_512_px": 7047,
+    "vis_256_px": 1895,
+    "vis_128_px": 791,
+    "min_gray_128": 40,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

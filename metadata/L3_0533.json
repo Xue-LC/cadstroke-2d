@@ -1,0 +1,50 @@
+{
+  "id": "L3_0533",
+  "legacy_id": "S053",
+  "image": "dataset/L3_完整构件/柱/L3_0533.png",
+  "sidecar": "dataset/L3_完整构件/柱/L3_0533.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "柱",
+  "subtype": "十字型钢柱截面",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "结构柱截面/S053_十字型钢柱截面.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_885a8_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0276",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.016975,
+  "transform_info": null,
+  "sha256": "02e341fd5ad07cba5a565c37ce0a5b1d65482800aa66c35ab022f4f8a1f20640",
+  "quality_metrics": {
+    "mean_stroke_width_px": 5.68,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0222,
+    "vis_512_px": 5336,
+    "vis_256_px": 1776,
+    "vis_128_px": 872,
+    "min_gray_128": 100,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

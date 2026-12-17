@@ -1,0 +1,49 @@
+{
+  "id": "L3_0419",
+  "legacy_id": "DI203",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0419.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0419.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/crushers_grinding.xml#Crushing, Grinding Machine",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_007",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0458",
+  "original_aspect": 1.6593,
+  "foreground_bbox": [
+    64,
+    242,
+    960,
+    782
+  ],
+  "foreground_area_ratio": 0.024442,
+  "transform_info": null,
+  "sha256": "71ef1d241d822ed81ae9c5b4685f0008db6e7ffe7cbd8da83c539d82853b7a4e",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.53,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.053,
+    "vis_512_px": 6962,
+    "vis_256_px": 2312,
+    "vis_128_px": 886,
+    "min_gray_128": 32,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

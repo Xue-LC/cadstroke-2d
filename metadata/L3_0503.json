@@ -1,0 +1,50 @@
+{
+  "id": "L3_0503",
+  "legacy_id": "DM009",
+  "image": "dataset/L3_完整构件/单开门/L3_0503.png",
+  "sidecar": "dataset/L3_完整构件/单开门/L3_0503.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "单开门",
+  "subtype": "单开平开门",
+  "source": "DrawIO_mxFloorplan",
+  "source_member": "shapes/mxFloorplan.js#mxgraph.floorplan.doorLeft",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_0106b_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "test",
+  "split_group_id": "CL0474",
+  "original_aspect": 0.9431,
+  "foreground_bbox": [
+    89,
+    64,
+    934,
+    960
+  ],
+  "foreground_area_ratio": 0.034633,
+  "transform_info": null,
+  "sha256": "f9f5b330224834209c258cef562741e9c5bc2373552466fb9b4f34f2e5137f8c",
+  "quality_metrics": {
+    "mean_stroke_width_px": 9.37,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.048,
+    "vis_512_px": 9867,
+    "vis_256_px": 2932,
+    "vis_128_px": 962,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

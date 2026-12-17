@@ -32,6 +32,8 @@
   "transform_info": null,
   "sha256": "8cff0452bcf9e987ba9df5dbc820a75faecb5fcf32e765b0c3f393ee046db340",
   "quality_metrics": {
+    "mean_stroke_width_px": 3.59,
+    "stroke_width_bucket": "medium",
     "bbox_ink_density": 0.0366,
     "vis_512_px": 8207,
     "vis_256_px": 3478,

@@ -1,0 +1,49 @@
+{
+  "id": "L3_0432",
+  "legacy_id": "DI218",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0432.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0432.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/feeders.xml#Feeder (Rotary Table)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_020",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0467",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.027867,
+  "transform_info": null,
+  "sha256": "e2a62491dac289be88e7bb24b86941f8a909c5c98d665fe33ba1597b3705fcba",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.47,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0364,
+    "vis_512_px": 7851,
+    "vis_256_px": 2159,
+    "vis_128_px": 793,
+    "min_gray_128": 2,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

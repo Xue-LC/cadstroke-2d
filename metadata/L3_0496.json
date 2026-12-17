@@ -1,0 +1,50 @@
+{
+  "id": "L3_0496",
+  "legacy_id": "F037",
+  "image": "dataset/L3_完整构件/单开门/L3_0496.png",
+  "sidecar": "dataset/L3_完整构件/单开门/L3_0496.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "单开门",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/SingleDoor-NoWall.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_0106b_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0219",
+  "original_aspect": 1.0604,
+  "foreground_bbox": [
+    64,
+    89,
+    960,
+    934
+  ],
+  "foreground_area_ratio": 0.088744,
+  "transform_info": null,
+  "sha256": "93e47edd1b4ebcbd0a7c00d03033c66f8a4471f6f161d6a9b8008aa97bcb88c4",
+  "quality_metrics": {
+    "mean_stroke_width_px": 41.47,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.1229,
+    "vis_512_px": 23852,
+    "vis_256_px": 6217,
+    "vis_128_px": 1666,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

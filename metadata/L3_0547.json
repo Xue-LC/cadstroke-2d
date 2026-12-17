@@ -1,0 +1,50 @@
+{
+  "id": "L3_0547",
+  "legacy_id": "S060",
+  "image": "dataset/L3_完整构件/洞口/L3_0547.png",
+  "sidecar": "dataset/L3_完整构件/洞口/L3_0547.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "洞口",
+  "subtype": "预留孔洞双叉X框",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "洞口井道标记/S060_预留孔洞双叉X框.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72d03_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0280",
+  "original_aspect": 1.3314,
+  "foreground_bbox": [
+    64,
+    175,
+    960,
+    848
+  ],
+  "foreground_area_ratio": 0.02327,
+  "transform_info": null,
+  "sha256": "2fb77e608d8b99c5f149002b02e1c1ac7879a45293fcf00137ab8c532059561d",
+  "quality_metrics": {
+    "mean_stroke_width_px": 4.36,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0405,
+    "vis_512_px": 7312,
+    "vis_256_px": 2540,
+    "vis_128_px": 1188,
+    "min_gray_128": 53,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

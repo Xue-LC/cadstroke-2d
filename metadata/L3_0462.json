@@ -1,0 +1,49 @@
+{
+  "id": "L3_0462",
+  "legacy_id": "DI161",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0462.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0462.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/filters.xml#Liquid Filter (Fixed Bed)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0440",
+  "original_aspect": 0.5045,
+  "foreground_bbox": [
+    286,
+    64,
+    738,
+    960
+  ],
+  "foreground_area_ratio": 0.032927,
+  "transform_info": null,
+  "sha256": "82cf834e366825f5dbb023ddf7652617684d9656362e5ecea301406da7fa48cf",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.21,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0853,
+    "vis_512_px": 9836,
+    "vis_256_px": 3236,
+    "vis_128_px": 1164,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

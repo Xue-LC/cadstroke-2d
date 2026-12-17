@@ -1,0 +1,49 @@
+{
+  "id": "L3_0423",
+  "legacy_id": "DI207",
+  "image": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0423.png",
+  "sidecar": "dataset/L3_完整构件/破碎干燥与给料设备/L3_0423.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "破碎干燥与给料设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/crushers_grinding.xml#Mill (Roller)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_acc8f_011",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0458",
+  "original_aspect": 1.6593,
+  "foreground_bbox": [
+    64,
+    242,
+    960,
+    782
+  ],
+  "foreground_area_ratio": 0.028236,
+  "transform_info": null,
+  "sha256": "464d8c462ccb0c2b8a43d85bae6e63c988bfa99004aba124bb679a581eaf8245",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.73,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0612,
+    "vis_512_px": 8452,
+    "vis_256_px": 2738,
+    "vis_128_px": 960,
+    "min_gray_128": 5,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

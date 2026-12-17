@@ -1,6 +1,6 @@
 {
   "id": "L2_0736",
-  "legacy_id": "LE0324",
+  "legacy_id": "LE0297",
   "image": "dataset/L2_工程符号/电器设备符号/L2_0736.png",
   "sidecar": "dataset/L2_工程符号/电器设备符号/L2_0736.json",
   "width": 1024,
@@ -10,17 +10,17 @@
   "category": "电器设备符号",
   "subtype": null,
   "source": "LibreCAD_Engineering",
-  "source_member": "elektro/electric_appliances/elk56.dxf",
+  "source_member": "elektro/electric_appliances/elk31.dxf",
   "license": "GPL-2.0 (LibreCAD/LibreCAD)",
   "license_tier": "gpl",
   "geometry_features": [
     "工程线条组合"
   ],
-  "template_id": "l2_06179_033",
+  "template_id": "l2_06179_016",
   "is_independent_template": true,
   "keep_reason": "独立模板",
   "split": "train",
-  "split_group_id": "CL1044",
+  "split_group_id": "CL1173",
   "original_aspect": 1.0,
   "foreground_bbox": [
     64,
@@ -28,19 +28,21 @@
     960,
     960
   ],
-  "foreground_area_ratio": 0.017706,
+  "foreground_area_ratio": 0.019322,
   "transform_info": null,
-  "sha256": "4aa64e0f889d26356268f963f868c6bf79e9de01f966cd7501242c8eae4bf7e2",
+  "sha256": "d645b1667b2d6f4dd8895f444879a0c18e2cdee2ccf420df7568e025ef9b5344",
   "quality_metrics": {
-    "bbox_ink_density": 0.0231,
-    "vis_512_px": 4644,
-    "vis_256_px": 1876,
-    "vis_128_px": 1094,
-    "min_gray_128": 126,
+    "mean_stroke_width_px": 3.76,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0252,
+    "vis_512_px": 5745,
+    "vis_256_px": 2209,
+    "vis_128_px": 1090,
+    "min_gray_128": 36,
     "thin_vanish_128": false,
     "thin_weak_128": false,
     "high_density_flag": false,
-    "cc_256": 2,
+    "cc_256": 1,
     "tiny_specks_256": 0,
     "border_clipped": false
   }

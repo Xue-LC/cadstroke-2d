@@ -1,0 +1,49 @@
+{
+  "id": "L3_0492",
+  "legacy_id": "DX069",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0492.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0492.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Screening Device, Sieve, Strainer (Coarse Rake)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_039",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0528",
+  "original_aspect": 0.6685,
+  "foreground_bbox": [
+    212,
+    64,
+    811,
+    960
+  ],
+  "foreground_area_ratio": 0.027167,
+  "transform_info": null,
+  "sha256": "7d157bc2262df9c080db8cc7b25c6a41758aebcabffb8d72ed6b0d7fea618d97",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.43,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0531,
+    "vis_512_px": 8081,
+    "vis_256_px": 2182,
+    "vis_128_px": 882,
+    "min_gray_128": 6,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

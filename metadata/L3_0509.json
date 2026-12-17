@@ -1,0 +1,50 @@
+{
+  "id": "L3_0509",
+  "legacy_id": "S058",
+  "image": "dataset/L3_完整构件/墙体节点/L3_0509.png",
+  "sidecar": "dataset/L3_完整构件/墙体节点/L3_0509.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "墙体节点",
+  "subtype": "墙体T形交接双线",
+  "source": "StdPrimitivesAndSymbols",
+  "source_member": "墙体节点/S058_墙体T形交接双线.dxf",
+  "license": "CC0-1.0 (参考 GB/T 50001 与 ISO 128 常见制图风格自绘，尚未逐条核对正式标准条文)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_e70e5_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0279",
+  "original_aspect": 1.2141,
+  "foreground_bbox": [
+    64,
+    143,
+    960,
+    881
+  ],
+  "foreground_area_ratio": 0.015587,
+  "transform_info": null,
+  "sha256": "334d7d8787c40ee04cbaed1d252965bc9bcfdcb3717afbe9f84bf6365d0522b9",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.76,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0247,
+    "vis_512_px": 4893,
+    "vis_256_px": 1588,
+    "vis_128_px": 592,
+    "min_gray_128": 79,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

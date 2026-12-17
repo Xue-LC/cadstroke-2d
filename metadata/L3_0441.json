@@ -1,0 +1,49 @@
+{
+  "id": "L3_0441",
+  "legacy_id": "DX019",
+  "image": "dataset/L3_完整构件/输送与起重设备/L3_0441.png",
+  "sidecar": "dataset/L3_完整构件/输送与起重设备/L3_0441.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "输送与起重设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Conveyor (Belt)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_0a769_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0501",
+  "original_aspect": 3.9127,
+  "foreground_bbox": [
+    64,
+    397,
+    960,
+    626
+  ],
+  "foreground_area_ratio": 0.017781,
+  "transform_info": null,
+  "sha256": "49253f345d2b6e624f30f571b69a8c0727fde5dadb6280e04f6e89bb4158f1ed",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.11,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0909,
+    "vis_512_px": 5313,
+    "vis_256_px": 1616,
+    "vis_128_px": 612,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

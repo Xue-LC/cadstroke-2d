@@ -1,0 +1,49 @@
+{
+  "id": "L3_0444",
+  "legacy_id": "DX024",
+  "image": "dataset/L3_完整构件/输送与起重设备/L3_0444.png",
+  "sidecar": "dataset/L3_完整构件/输送与起重设备/L3_0444.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "输送与起重设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Conveyor (Screw, Closed)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_0a769_008",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0503",
+  "original_aspect": 2.7152,
+  "foreground_bbox": [
+    64,
+    347,
+    960,
+    677
+  ],
+  "foreground_area_ratio": 0.027678,
+  "transform_info": null,
+  "sha256": "b22e1e5b188dfd390f0826565b13ea513294f4792d1dffefc359e1cc35f3cd76",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.39,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0982,
+    "vis_512_px": 8187,
+    "vis_256_px": 2546,
+    "vis_128_px": 930,
+    "min_gray_128": 9,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

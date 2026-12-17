@@ -1,0 +1,50 @@
+{
+  "id": "L3_0546",
+  "legacy_id": "FP098",
+  "image": "dataset/L3_完整构件/楼梯/L3_0546.png",
+  "sidecar": "dataset/L3_完整构件/楼梯/L3_0546.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "楼梯",
+  "subtype": "带方向箭头直跑楼梯",
+  "source": "FloorPlanner_CC0",
+  "source_member": "furnishings/stairs.svg",
+  "license": "CC0-1.0 (pjm4github/FloorPlanner furnishings)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95a6a_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0006",
+  "original_aspect": 0.2969,
+  "foreground_bbox": [
+    379,
+    64,
+    645,
+    960
+  ],
+  "foreground_area_ratio": 0.039829,
+  "transform_info": null,
+  "sha256": "bf0dcfc617f6f60baaccde67c41e919527b261359930e88552f469a5e32ba853",
+  "quality_metrics": {
+    "mean_stroke_width_px": 8.19,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.1752,
+    "vis_512_px": 11703,
+    "vis_256_px": 3612,
+    "vis_128_px": 1200,
+    "min_gray_128": 15,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

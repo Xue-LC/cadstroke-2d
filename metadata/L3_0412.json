@@ -1,0 +1,50 @@
+{
+  "id": "L3_0412",
+  "legacy_id": "FP126",
+  "image": "dataset/L3_完整构件/泵类设备/L3_0412.png",
+  "sidecar": "dataset/L3_完整构件/泵类设备/L3_0412.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "泵类设备",
+  "subtype": "井泵机组",
+  "source": "FloorPlanner_CC0",
+  "source_member": "furnishings/well_pump.svg",
+  "license": "CC0-1.0 (pjm4github/FloorPlanner furnishings)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_f18c3_017",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0616",
+  "original_aspect": 0.8996,
+  "foreground_bbox": [
+    109,
+    64,
+    915,
+    960
+  ],
+  "foreground_area_ratio": 0.037416,
+  "transform_info": null,
+  "sha256": "f3cda63f18b97da395208ea3989d3b10981e27e4ecce7b541e88542b8333202b",
+  "quality_metrics": {
+    "mean_stroke_width_px": 9.88,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0543,
+    "vis_512_px": 10803,
+    "vis_256_px": 3043,
+    "vis_128_px": 950,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

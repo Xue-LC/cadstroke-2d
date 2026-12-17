@@ -1,0 +1,50 @@
+{
+  "id": "L3_0568",
+  "legacy_id": "FP082",
+  "image": "dataset/L3_完整构件/景观植物/L3_0568.png",
+  "sidecar": "dataset/L3_完整构件/景观植物/L3_0568.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "景观绿化",
+  "category": "景观植物",
+  "subtype": "落地盆栽植物",
+  "source": "FloorPlanner_CC0",
+  "source_member": "furnishings/plant_floor.svg",
+  "license": "CC0-1.0 (pjm4github/FloorPlanner furnishings)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_83e5b_013",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0587",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.074424,
+  "transform_info": null,
+  "sha256": "85812093289851a92409d4cad306300604c62338c922062ba97059ea94be4e1c",
+  "quality_metrics": {
+    "mean_stroke_width_px": 9.38,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0972,
+    "vis_512_px": 21474,
+    "vis_256_px": 6151,
+    "vis_128_px": 1916,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

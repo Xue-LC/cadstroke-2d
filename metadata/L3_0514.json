@@ -1,0 +1,50 @@
+{
+  "id": "L3_0514",
+  "legacy_id": "F006",
+  "image": "dataset/L3_完整构件/折叠门/L3_0514.png",
+  "sidecar": "dataset/L3_完整构件/折叠门/L3_0514.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "折叠门",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/BifoldDoor.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_da7a9_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0205",
+  "original_aspect": 3.2,
+  "foreground_bbox": [
+    64,
+    372,
+    960,
+    652
+  ],
+  "foreground_area_ratio": 0.067571,
+  "transform_info": null,
+  "sha256": "9d9dc4207335b106912a538367f3b5db2059c111ac6af46884e6b8938d59b376",
+  "quality_metrics": {
+    "mean_stroke_width_px": 60.52,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.2824,
+    "vis_512_px": 17836,
+    "vis_256_px": 4588,
+    "vis_128_px": 1239,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

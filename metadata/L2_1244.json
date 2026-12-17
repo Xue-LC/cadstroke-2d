@@ -1,0 +1,50 @@
+{
+  "id": "L2_1244",
+  "legacy_id": "DI038",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1244.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1244.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Pinch Valve",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_024",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0843",
+  "original_aspect": 1.6261,
+  "foreground_bbox": [
+    64,
+    236,
+    960,
+    787
+  ],
+  "foreground_area_ratio": 0.026707,
+  "transform_info": null,
+  "sha256": "6a86b3098782b872f07470234a548a95f3ede24e1e624de4fa3d0ce53c91b8ce",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.26,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0567,
+    "vis_512_px": 8026,
+    "vis_256_px": 2296,
+    "vis_128_px": 890,
+    "min_gray_128": 24,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

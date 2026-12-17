@@ -1,0 +1,50 @@
+{
+  "id": "L3_0523",
+  "legacy_id": "F005",
+  "image": "dataset/L3_完整构件/普通窗/L3_0523.png",
+  "sidecar": "dataset/L3_完整构件/普通窗/L3_0523.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "普通窗",
+  "subtype": null,
+  "source": "FloorPlanSVGSymbols",
+  "source_member": "FloorPlanSVGSymbols-main/Floor Plan Symbols/AwningWindow.svg",
+  "license": "MIT (1337GameDev/FloorPlanSVGSymbols)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_72549_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0204",
+  "original_aspect": 3.4864,
+  "foreground_bbox": [
+    64,
+    383,
+    960,
+    640
+  ],
+  "foreground_area_ratio": 0.084299,
+  "transform_info": null,
+  "sha256": "a9e8d8f3bbf5fdf6bda59e3592b13c7e7f138d86bfa7e10f0de1ee14cf648eee",
+  "quality_metrics": {
+    "mean_stroke_width_px": 27.66,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.3839,
+    "vis_512_px": 23187,
+    "vis_256_px": 6215,
+    "vis_128_px": 1694,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 8,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

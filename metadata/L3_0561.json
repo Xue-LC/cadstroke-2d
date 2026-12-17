@@ -1,0 +1,50 @@
+{
+  "id": "L3_0561",
+  "legacy_id": "AP028",
+  "image": "dataset/L3_完整构件/景观植物/L3_0561.png",
+  "sidecar": "dataset/L3_完整构件/景观植物/L3_0561.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "景观绿化",
+  "category": "景观植物",
+  "subtype": "枝叶植物",
+  "source": "ArcadaPlanner",
+  "source_member": "large-plant.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_83e5b_006",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0304",
+  "original_aspect": 0.9308,
+  "foreground_bbox": [
+    95,
+    64,
+    929,
+    960
+  ],
+  "foreground_area_ratio": 0.115069,
+  "transform_info": null,
+  "sha256": "9c08a4194e50e00138abcfa67c255ee40a491eefddf7cbb5b460661f422dd65f",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.11,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.1615,
+    "vis_512_px": 33940,
+    "vis_256_px": 9856,
+    "vis_128_px": 3275,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

@@ -20,7 +20,7 @@
   "is_independent_template": true,
   "keep_reason": "独立模板",
   "split": "train",
-  "split_group_id": "CL0683",
+  "split_group_id": "CL0811",
   "original_aspect": 6.4928,
   "foreground_bbox": [
     64,
@@ -32,6 +32,8 @@
   "transform_info": null,
   "sha256": "46e0e6f77bed0de96263ddb40e3873e4b06d263bf79d9cd8883aec5d1643f827",
   "quality_metrics": {
+    "mean_stroke_width_px": 16.92,
+    "stroke_width_bucket": "thick",
     "bbox_ink_density": 0.1317,
     "vis_512_px": 4338,
     "vis_256_px": 1210,

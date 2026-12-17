@@ -1,0 +1,49 @@
+{
+  "id": "L3_0555",
+  "legacy_id": "FP079",
+  "image": "dataset/L3_完整构件/景观构筑物/L3_0555.png",
+  "sidecar": "dataset/L3_完整构件/景观构筑物/L3_0555.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "景观绿化",
+  "category": "景观构筑物",
+  "subtype": "廊架格栅顶视",
+  "source": "FloorPlanner_CC0",
+  "source_member": "furnishings/pergola.svg",
+  "license": "CC0-1.0 (pjm4github/FloorPlanner furnishings)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_15219_001",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0585",
+  "original_aspect": 1.2043,
+  "foreground_bbox": [
+    64,
+    140,
+    960,
+    884
+  ],
+  "foreground_area_ratio": 0.120422,
+  "transform_info": null,
+  "sha256": "2b0b305de3b86ddb897e3af65ee03f79e67211a6b4197a9d6b50d02ee3576007",
+  "quality_metrics": {
+    "mean_stroke_width_px": 8.38,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.1894,
+    "vis_512_px": 35716,
+    "vis_256_px": 10553,
+    "vis_128_px": 3545,
+    "min_gray_128": 23,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

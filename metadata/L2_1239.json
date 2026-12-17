@@ -1,0 +1,50 @@
+{
+  "id": "L2_1239",
+  "legacy_id": "DI032",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1239.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1239.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Gauge",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_019",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0846",
+  "original_aspect": 0.7243,
+  "foreground_bbox": [
+    187,
+    64,
+    836,
+    960
+  ],
+  "foreground_area_ratio": 0.019557,
+  "transform_info": null,
+  "sha256": "f7e5bddcee95ccae100fcccd6545c6493d13acfb45c4509d6fbbba2bad2e530b",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.78,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0353,
+    "vis_512_px": 6064,
+    "vis_256_px": 1885,
+    "vis_128_px": 649,
+    "min_gray_128": 12,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

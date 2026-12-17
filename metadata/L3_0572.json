@@ -1,0 +1,50 @@
+{
+  "id": "L3_0572",
+  "legacy_id": "OC003",
+  "image": "dataset/L3_完整构件/景观植物/L3_0572.png",
+  "sidecar": "dataset/L3_完整构件/景观植物/L3_0572.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "景观绿化",
+  "category": "景观植物",
+  "subtype": "针叶乔木树冠",
+  "source": "OpenCalque_MIT",
+  "source_member": "extensions/outdoor.json#out.tree.conifer",
+  "license": "MIT (laurent512/opencalque)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_83e5b_017",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0622",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.036888,
+  "transform_info": null,
+  "sha256": "8eef0abe47b4a35e1a45465f35fcaf184421c9930ca32d745de52c2c3786a8b0",
+  "quality_metrics": {
+    "mean_stroke_width_px": 5.55,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0482,
+    "vis_512_px": 10860,
+    "vis_256_px": 3612,
+    "vis_128_px": 1444,
+    "min_gray_128": 39,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

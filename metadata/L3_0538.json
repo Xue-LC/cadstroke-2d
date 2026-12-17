@@ -1,0 +1,50 @@
+{
+  "id": "L3_0538",
+  "legacy_id": "AP040",
+  "image": "dataset/L3_完整构件/楼梯/L3_0538.png",
+  "sidecar": "dataset/L3_完整构件/楼梯/L3_0538.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "楼梯",
+  "subtype": "L形转角楼梯",
+  "source": "ArcadaPlanner",
+  "source_member": "stairs-corner.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95a6a_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "val",
+  "split_group_id": "CL0311",
+  "original_aspect": 0.981,
+  "foreground_bbox": [
+    72,
+    64,
+    951,
+    960
+  ],
+  "foreground_area_ratio": 0.058357,
+  "transform_info": null,
+  "sha256": "504859e2037a881089a707abb432f33810cd45f32af3a7df35c44f282f4bb85c",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.24,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0777,
+    "vis_512_px": 17877,
+    "vis_256_px": 4822,
+    "vis_128_px": 1846,
+    "min_gray_128": 15,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

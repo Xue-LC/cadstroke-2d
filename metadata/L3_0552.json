@@ -1,0 +1,50 @@
+{
+  "id": "L3_0552",
+  "legacy_id": "FP039",
+  "image": "dataset/L3_完整构件/电梯/L3_0552.png",
+  "sidecar": "dataset/L3_完整构件/电梯/L3_0552.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "电梯",
+  "subtype": "标准电梯轿厢",
+  "source": "FloorPlanner_CC0",
+  "source_member": "furnishings/elevator.svg",
+  "license": "CC0-1.0 (pjm4github/FloorPlanner furnishings)",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "矩形组合"
+  ],
+  "template_id": "l3_61be0_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0559",
+  "original_aspect": 0.7969,
+  "foreground_bbox": [
+    155,
+    64,
+    869,
+    960
+  ],
+  "foreground_area_ratio": 0.058916,
+  "transform_info": null,
+  "sha256": "2e4680538759451363b5ab30e4993bf4e4101b67db33ee9237468e0d566d6823",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.57,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0966,
+    "vis_512_px": 17182,
+    "vis_256_px": 5304,
+    "vis_128_px": 2024,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 5,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

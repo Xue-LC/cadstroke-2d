@@ -1,0 +1,49 @@
+{
+  "id": "L3_0480",
+  "legacy_id": "DI189",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0480.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0480.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/centrifuges.xml#Centrifuge, Decanter (Screw, Solid Shell)",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_027",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0454",
+  "original_aspect": 1.0994,
+  "foreground_bbox": [
+    64,
+    104,
+    960,
+    919
+  ],
+  "foreground_area_ratio": 0.046835,
+  "transform_info": null,
+  "sha256": "5d2f5d37ec60936d674d17e00cdef0d90a8ccb9971546b506784e22e28874fae",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.6,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0673,
+    "vis_512_px": 14480,
+    "vis_256_px": 3863,
+    "vis_128_px": 1405,
+    "min_gray_128": 7,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

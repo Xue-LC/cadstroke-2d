@@ -20,8 +20,8 @@
   "template_id": "l2_bcc80_001",
   "is_independent_template": false,
   "keep_reason": "工程方向/镜像变体(与V5_S001关联同一模板)",
-  "split": "val",
-  "split_group_id": "CL0661",
+  "split": "train",
+  "split_group_id": "CL0789",
   "original_aspect": 5.2398,
   "foreground_bbox": [
     64,
@@ -33,6 +33,8 @@
   "transform_info": null,
   "sha256": "6e19877f6d8af864a758ccae5c93e560d35f9c64e8b868900c6e18233a09fd64",
   "quality_metrics": {
+    "mean_stroke_width_px": 4.05,
+    "stroke_width_bucket": "medium",
     "bbox_ink_density": 0.041,
     "vis_512_px": 1779,
     "vis_256_px": 735,

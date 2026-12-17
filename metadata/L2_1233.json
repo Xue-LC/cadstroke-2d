@@ -1,0 +1,50 @@
+{
+  "id": "L2_1233",
+  "legacy_id": "DI026",
+  "image": "dataset/L2_工程符号/阀门符号/L2_1233.png",
+  "sidecar": "dataset/L2_工程符号/阀门符号/L2_1233.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L2",
+  "domain": "给排水与暖通",
+  "category": "阀门符号",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/valves.xml#Butterfly Valve 2",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l2_d3d73_014",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0843",
+  "original_aspect": 1.6261,
+  "foreground_bbox": [
+    64,
+    236,
+    960,
+    787
+  ],
+  "foreground_area_ratio": 0.025093,
+  "transform_info": null,
+  "sha256": "d19d52323b8913d0156598b7029334897b3dd6fbb2b64952196810454ed2df78",
+  "quality_metrics": {
+    "mean_stroke_width_px": 6.33,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0533,
+    "vis_512_px": 7522,
+    "vis_256_px": 2134,
+    "vis_128_px": 833,
+    "min_gray_128": 2,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

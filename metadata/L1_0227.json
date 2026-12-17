@@ -19,8 +19,8 @@
   "template_id": "l1_spiral_log",
   "is_independent_template": true,
   "keep_reason": "独立模板",
-  "split": "train",
-  "split_group_id": "CL0103",
+  "split": "val",
+  "split_group_id": "CL0102",
   "original_aspect": 1.3433,
   "foreground_bbox": [
     64,
@@ -32,6 +32,8 @@
   "transform_info": null,
   "sha256": "cefda7a50dc3ec46c8d6f677a328f290007588eaf52e00e72576b20dfcb947ce",
   "quality_metrics": {
+    "mean_stroke_width_px": 5.95,
+    "stroke_width_bucket": "medium",
     "bbox_ink_density": 0.0357,
     "vis_512_px": 6146,
     "vis_256_px": 1835,

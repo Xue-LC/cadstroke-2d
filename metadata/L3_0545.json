@@ -1,0 +1,50 @@
+{
+  "id": "L3_0545",
+  "legacy_id": "DM008",
+  "image": "dataset/L3_完整构件/楼梯/L3_0545.png",
+  "sidecar": "dataset/L3_完整构件/楼梯/L3_0545.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "楼梯",
+  "subtype": "带转台楼梯",
+  "source": "DrawIO_mxFloorplan",
+  "source_member": "shapes/mxFloorplan.js#mxgraph.floorplan.stairsRest",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95a6a_009",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0473",
+  "original_aspect": 1.4382,
+  "foreground_bbox": [
+    64,
+    200,
+    960,
+    823
+  ],
+  "foreground_area_ratio": 0.071955,
+  "transform_info": null,
+  "sha256": "317b7b12205224fbeb18b615a4dbb99c63e4033627d0924e0a7ed3c9d47d3e69",
+  "quality_metrics": {
+    "mean_stroke_width_px": 9.11,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.1352,
+    "vis_512_px": 20702,
+    "vis_256_px": 5712,
+    "vis_128_px": 2027,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

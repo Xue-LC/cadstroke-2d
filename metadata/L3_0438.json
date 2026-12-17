@@ -1,0 +1,49 @@
+{
+  "id": "L3_0438",
+  "legacy_id": "DX014",
+  "image": "dataset/L3_完整构件/输送与起重设备/L3_0438.png",
+  "sidecar": "dataset/L3_完整构件/输送与起重设备/L3_0438.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "输送与起重设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Bucket Elevator",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_0a769_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0497",
+  "original_aspect": 0.3304,
+  "foreground_bbox": [
+    364,
+    64,
+    660,
+    960
+  ],
+  "foreground_area_ratio": 0.015108,
+  "transform_info": null,
+  "sha256": "e84a26d124d351220b6e66e49e16743e2be492f1edddc53b83b95a7f992ab9b3",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.66,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0597,
+    "vis_512_px": 4531,
+    "vis_256_px": 1400,
+    "vis_128_px": 552,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

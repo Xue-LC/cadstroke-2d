@@ -1,0 +1,49 @@
+{
+  "id": "L3_0486",
+  "legacy_id": "DX004",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0486.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0486.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Air Separator",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_033",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0490",
+  "original_aspect": 0.6205,
+  "foreground_bbox": [
+    234,
+    64,
+    790,
+    960
+  ],
+  "foreground_area_ratio": 0.022738,
+  "transform_info": null,
+  "sha256": "4ca5465fdd3a0d7c63b122a38a7eef8378005d71769dce4208b1248e12e712e8",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.57,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.0479,
+    "vis_512_px": 6676,
+    "vis_256_px": 2181,
+    "vis_128_px": 784,
+    "min_gray_128": 25,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 3,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

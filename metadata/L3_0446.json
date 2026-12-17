@@ -1,0 +1,49 @@
+{
+  "id": "L3_0446",
+  "legacy_id": "DX037",
+  "image": "dataset/L3_完整构件/输送与起重设备/L3_0446.png",
+  "sidecar": "dataset/L3_完整构件/输送与起重设备/L3_0446.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "输送与起重设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Crane",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_0a769_010",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0034",
+  "original_aspect": 1.0,
+  "foreground_bbox": [
+    64,
+    64,
+    960,
+    960
+  ],
+  "foreground_area_ratio": 0.029114,
+  "transform_info": null,
+  "sha256": "62d864dc60f33f35da84e928de935ee2e5f3c1f5444d7c3a4625c2e098c6fcc8",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.66,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.038,
+    "vis_512_px": 8693,
+    "vis_256_px": 2236,
+    "vis_128_px": 1055,
+    "min_gray_128": 43,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 2,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

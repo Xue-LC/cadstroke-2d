@@ -1,0 +1,49 @@
+{
+  "id": "L3_0513",
+  "legacy_id": "FP043",
+  "image": "dataset/L3_完整构件/壁炉/L3_0513.png",
+  "sidecar": "dataset/L3_完整构件/壁炉/L3_0513.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "壁炉",
+  "subtype": "燃气壁炉",
+  "source": "FloorPlanner_CC0",
+  "source_member": "furnishings/gas_fireplace.svg",
+  "license": "CC0-1.0 (pjm4github/FloorPlanner furnishings)",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_e7c86_002",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0561",
+  "original_aspect": 2.482,
+  "foreground_bbox": [
+    64,
+    331,
+    960,
+    692
+  ],
+  "foreground_area_ratio": 0.04021,
+  "transform_info": null,
+  "sha256": "f70ad6552062ea2f3defd59d734c0427b8c38374cdef8bf466000c898c23fba3",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.59,
+    "stroke_width_bucket": "thick",
+    "bbox_ink_density": 0.1304,
+    "vis_512_px": 12075,
+    "vis_256_px": 3472,
+    "vis_128_px": 1369,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 4,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

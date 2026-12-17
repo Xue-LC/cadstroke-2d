@@ -1,0 +1,49 @@
+{
+  "id": "L3_0487",
+  "legacy_id": "DX009",
+  "image": "dataset/L3_完整构件/过滤与分离设备/L3_0487.png",
+  "sidecar": "dataset/L3_完整构件/过滤与分离设备/L3_0487.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "工业设备",
+  "category": "过滤与分离设备",
+  "subtype": null,
+  "source": "DrawIO_PID",
+  "source_member": "stencils/pid/misc.xml#Belt Skimmer",
+  "license": "Apache-2.0",
+  "license_tier": "main",
+  "geometry_features": [
+    "工程线条组合"
+  ],
+  "template_id": "l3_51557_034",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0492",
+  "original_aspect": 0.7165,
+  "foreground_bbox": [
+    191,
+    64,
+    833,
+    960
+  ],
+  "foreground_area_ratio": 0.026968,
+  "transform_info": null,
+  "sha256": "759cb0eceff4aac536378401e8ac512c66f1dcb231992213a434ac614a589b4f",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.32,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0492,
+    "vis_512_px": 8087,
+    "vis_256_px": 2348,
+    "vis_128_px": 944,
+    "min_gray_128": 0,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

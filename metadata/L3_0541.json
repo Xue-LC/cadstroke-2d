@@ -1,0 +1,50 @@
+{
+  "id": "L3_0541",
+  "legacy_id": "AP043",
+  "image": "dataset/L3_完整构件/楼梯/L3_0541.png",
+  "sidecar": "dataset/L3_完整构件/楼梯/L3_0541.json",
+  "width": 1024,
+  "height": 1024,
+  "level": "L3",
+  "domain": "建筑平面",
+  "category": "楼梯",
+  "subtype": "紧凑折跑楼梯",
+  "source": "ArcadaPlanner",
+  "source_member": "stairs-small-sq.svg",
+  "license": "MIT",
+  "license_tier": "main",
+  "geometry_features": [
+    "直线",
+    "圆弧"
+  ],
+  "template_id": "l3_95a6a_005",
+  "is_independent_template": true,
+  "keep_reason": "独立模板",
+  "split": "train",
+  "split_group_id": "CL0314",
+  "original_aspect": 1.1712,
+  "foreground_bbox": [
+    64,
+    129,
+    960,
+    894
+  ],
+  "foreground_area_ratio": 0.050253,
+  "transform_info": null,
+  "sha256": "b3ea5a4baa06f400b04fe35fa3b7e9fdd6b8bbb0f2432bd48561576eb54a1fbd",
+  "quality_metrics": {
+    "mean_stroke_width_px": 7.48,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.0769,
+    "vis_512_px": 15268,
+    "vis_256_px": 4424,
+    "vis_128_px": 1600,
+    "min_gray_128": 2,
+    "thin_vanish_128": false,
+    "thin_weak_128": false,
+    "high_density_flag": false,
+    "cc_256": 1,
+    "tiny_specks_256": 0,
+    "border_clipped": false
+  }
+}

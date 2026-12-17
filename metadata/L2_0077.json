@@ -1,6 +1,6 @@
 {
   "id": "L2_0077",
-  "legacy_id": "E207",
+  "legacy_id": "E206",
   "image": "dataset/L2_工程符号/弱电与安防符号/L2_0077.png",
   "sidecar": "dataset/L2_工程符号/弱电与安防符号/L2_0077.json",
   "width": 1024,
@@ -10,17 +10,17 @@
   "category": "弱电与安防符号",
   "subtype": "信息传感",
   "source": "QCAD_Architecture",
-  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/konsento/02ct2.dxf",
+  "source_member": "Architecture/Electrics/JISC_0303_0617/plans/konsento/02ct1.dxf",
   "license": "Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/)",
   "license_tier": "main",
   "geometry_features": [
     "工程线条组合"
   ],
-  "template_id": "l2_f1744_014",
+  "template_id": "l2_f1744_013",
   "is_independent_template": true,
   "keep_reason": "独立模板",
   "split": "train",
-  "split_group_id": "CL0582",
+  "split_group_id": "CL0711",
   "original_aspect": 1.0,
   "foreground_bbox": [
     64,
@@ -28,19 +28,21 @@
     960,
     960
   ],
-  "foreground_area_ratio": 0.016363,
+  "foreground_area_ratio": 0.017628,
   "transform_info": null,
-  "sha256": "a077acc5750b25b333a952a5b5ffd895b990074ae2eb263f6ec011925df4ee98",
+  "sha256": "8f78f617d3259f34ebbee343bb2646c1f8107854209c3083743a15795c8563e7",
   "quality_metrics": {
-    "bbox_ink_density": 0.0214,
-    "vis_512_px": 5220,
-    "vis_256_px": 1842,
-    "vis_128_px": 800,
+    "mean_stroke_width_px": 3.34,
+    "stroke_width_bucket": "medium",
+    "bbox_ink_density": 0.023,
+    "vis_512_px": 5923,
+    "vis_256_px": 2038,
+    "vis_128_px": 936,
     "min_gray_128": 112,
     "thin_vanish_128": false,
     "thin_weak_128": false,
     "high_density_flag": false,
-    "cc_256": 5,
+    "cc_256": 1,
     "tiny_specks_256": 0,
     "border_clipped": false
   }
